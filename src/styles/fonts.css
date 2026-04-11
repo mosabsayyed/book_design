@@ -37,3 +37,69 @@
 [class*="font-['Space_Grotesk:"] {
 	font-family: 'Space Grotesk' !important;
 }
+
+/* Preserve Figma token emphasis semantics (bold/italic/light). */
+[class*="font-['Inria_Serif:Bold_Italic"] {
+	font-weight: 700 !important;
+	font-style: italic !important;
+}
+
+[class*="font-['Inria_Serif:Bold"] {
+	font-weight: 700 !important;
+	font-style: normal !important;
+}
+
+[class*="font-['Inria_Serif:Italic"] {
+	font-weight: 400 !important;
+	font-style: italic !important;
+}
+
+[class*="font-['Inria_Serif:Regular"] {
+	font-weight: 400 !important;
+	font-style: normal !important;
+}
+
+[class*="font-['Inter:Bold_Italic"] {
+	font-weight: 700 !important;
+	font-style: italic !important;
+}
+
+[class*="font-['Inter:Black"] {
+	font-weight: 900 !important;
+	font-style: normal !important;
+}
+
+[class*="font-['Inter:Bold"] {
+	font-weight: 700 !important;
+	font-style: normal !important;
+}
+
+[class*="font-['Inter:Medium"] {
+	font-weight: 500 !important;
+	font-style: normal !important;
+}
+
+[class*="font-['Inter:Italic"] {
+	font-weight: 400 !important;
+	font-style: italic !important;
+}
+
+[class*="font-['Inter:Regular"] {
+	font-weight: 400 !important;
+	font-style: normal !important;
+}
+
+[class*="font-['Rajdhani:Bold"] {
+	font-weight: 700 !important;
+	font-style: normal !important;
+}
+
+[class*="font-['Playfair_Display:Regular"] {
+	font-weight: 400 !important;
+	font-style: normal !important;
+}
+
+[class*="font-['Public_Sans:Regular"] {
+	font-weight: 400 !important;
+	font-style: normal !important;
+}
