@@ -7,90 +7,33 @@
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
 
 /*
- * Figma-exported components use arbitrary font tokens such as
- * font-['Inria_Serif:Bold',sans-serif]. Map those aliases to real
- * loaded families so typography stays consistent across all pages.
+ * Figma exports font tokens like font-['Inria_Serif:Bold',sans-serif].
+ * Map those class tokens to the loaded Google font families.
  */
-@font-face {
-	font-family: 'Inria_Serif:Regular';
-	src: local('Inria Serif');
-	font-style: normal;
-	font-weight: 400;
+[class*="font-['Inria_Serif:"] {
+	font-family: 'Inria Serif', serif !important;
 }
 
-@font-face {
-	font-family: 'Inria_Serif:Bold';
-	src: local('Inria Serif Bold');
-	font-style: normal;
-	font-weight: 700;
+[class*="font-['Inter:"] {
+	font-family: 'Inter', sans-serif !important;
 }
 
-@font-face {
-	font-family: 'Inria_Serif:Italic';
-	src: local('Inria Serif Italic');
-	font-style: italic;
-	font-weight: 400;
+[class*="font-['Rajdhani:"] {
+	font-family: 'Rajdhani', sans-serif !important;
 }
 
-@font-face {
-	font-family: 'Inria_Serif:Bold_Italic';
-	src: local('Inria Serif Bold Italic');
-	font-style: italic;
-	font-weight: 700;
+[class*="font-['Playfair_Display:"] {
+	font-family: 'Playfair Display', serif !important;
 }
 
-@font-face {
-	font-family: 'Inter:Regular';
-	src: local('Inter');
-	font-style: normal;
-	font-weight: 400;
+[class*="font-['Source_Sans_Pro:"] {
+	font-family: 'Source Sans Pro', sans-serif !important;
 }
 
-@font-face {
-	font-family: 'Inter:Medium';
-	src: local('Inter Medium');
-	font-style: normal;
-	font-weight: 500;
+[class*="font-['Public_Sans:"] {
+	font-family: 'Public Sans', sans-serif !important;
 }
 
-@font-face {
-	font-family: 'Inter:Bold';
-	src: local('Inter Bold');
-	font-style: normal;
-	font-weight: 700;
-}
-
-@font-face {
-	font-family: 'Inter:Black';
-	src: local('Inter Black');
-	font-style: normal;
-	font-weight: 900;
-}
-
-@font-face {
-	font-family: 'Inter:Italic';
-	src: local('Inter Italic');
-	font-style: italic;
-	font-weight: 400;
-}
-
-@font-face {
-	font-family: 'Inter:Bold_Italic';
-	src: local('Inter Bold Italic');
-	font-style: italic;
-	font-weight: 700;
-}
-
-@font-face {
-	font-family: 'Rajdhani:Bold';
-	src: local('Rajdhani Bold');
-	font-style: normal;
-	font-weight: 700;
-}
-
-@font-face {
-	font-family: 'Playfair_Display:Regular';
-	src: local('Playfair Display');
-	font-style: normal;
-	font-weight: 400;
+[class*="font-['Space_Grotesk:"] {
+	font-family: 'Space Grotesk', sans-serif !important;
 }
