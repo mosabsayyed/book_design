@@ -35,12 +35,6 @@ export default function InsertAppendixACont() {
           </table>
         </div>
       </div>
-
-      <div className="absolute bottom-[14px] left-[40px] w-[340px] border-t border-[#d9e0ea] pt-1">
-        <p className="text-[7px] tracking-[0.3px] text-[#6883ac]" style={{ fontFamily: "Inter" }}>
-          National AI Operating System
-        </p>
-      </div>
     </div>
   );
 }
