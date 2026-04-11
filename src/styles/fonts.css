@@ -11,29 +11,29 @@
  * Map those class tokens to the loaded Google font families.
  */
 [class*="font-['Inria_Serif:"] {
-	font-family: 'Inria Serif', serif !important;
+	font-family: 'Inria Serif' !important;
 }
 
 [class*="font-['Inter:"] {
-	font-family: 'Inter', sans-serif !important;
+	font-family: 'Inter' !important;
 }
 
 [class*="font-['Rajdhani:"] {
-	font-family: 'Rajdhani', sans-serif !important;
+	font-family: 'Rajdhani' !important;
 }
 
 [class*="font-['Playfair_Display:"] {
-	font-family: 'Playfair Display', serif !important;
+	font-family: 'Playfair Display' !important;
 }
 
 [class*="font-['Source_Sans_Pro:"] {
-	font-family: 'Source Sans Pro', sans-serif !important;
+	font-family: 'Source Sans Pro' !important;
 }
 
 [class*="font-['Public_Sans:"] {
-	font-family: 'Public Sans', sans-serif !important;
+	font-family: 'Public Sans' !important;
 }
 
 [class*="font-['Space_Grotesk:"] {
-	font-family: 'Space Grotesk', sans-serif !important;
+	font-family: 'Space Grotesk' !important;
 }
