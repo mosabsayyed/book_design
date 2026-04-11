@@ -10,10 +10,7 @@ export default function InsertTacticalRoadmap() {
         </h2>
       </div>
 
-      <div
-        className="absolute left-[40px] top-[92px] h-[470px] w-[340px] overflow-y-auto pr-2 text-[10px] leading-[13px] text-[#111827]"
-        style={{ fontFamily: "Inria Serif" }}
-      >
+      <div className="absolute left-[40px] top-[92px] h-[470px] w-[340px] pr-2 text-[10px] leading-[13px] text-[#111827]" style={{ fontFamily: "Inria Serif" }}>
         <p className="mb-3">
           Understanding the necessity of a National AI OS is insufficient. Leaders must lock this strategy into
           institutional contracts immediately. Because procurement cycles are rigid, change must begin inside the RFP

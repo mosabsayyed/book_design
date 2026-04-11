@@ -10,17 +10,14 @@ export default function InsertAppendixA() {
         </h2>
       </div>
 
-      <div
-        className="absolute left-[40px] top-[92px] h-[470px] w-[340px] overflow-y-auto pr-2 text-[10px] leading-[13px] text-[#111827]"
-        style={{ fontFamily: "Inria Serif" }}
-      >
+      <div className="absolute left-[40px] top-[92px] h-[470px] w-[340px] pr-2 text-[10px] leading-[13px] text-[#111827]" style={{ fontFamily: "Inria Serif" }}>
         <p className="mb-3 italic text-[9px]">
           Adapted from the National Artificial Intelligence Index (NAII) model by SDAIA and contextualized for the
           National AI Operating System.
         </p>
 
         <div className="overflow-hidden rounded border border-[#c8d2dc]">
-          <table className="w-full border-collapse text-[8.5px] leading-[11px]" style={{ fontFamily: "Inter" }}>
+          <table className="w-full border-collapse text-[8px] leading-[10px]" style={{ fontFamily: "Inter" }}>
             <thead>
               <tr className="bg-[#005a5a] text-white">
                 <th className="border border-[#c8d2dc] p-1 text-left">Level</th>
@@ -49,19 +46,12 @@ export default function InsertAppendixA() {
                 <td className="border border-[#c8d2dc] p-1">Competence</td>
                 <td className="border border-[#c8d2dc] p-1">Alignment with national semantics and mandated interoperability in procurement.</td>
               </tr>
-              <tr>
-                <td className="border border-[#c8d2dc] p-1">4</td>
-                <td className="border border-[#c8d2dc] p-1">Excellence</td>
-                <td className="border border-[#c8d2dc] p-1">Real-time cross-ministry logic via Binding Layer with automated permissions.</td>
-              </tr>
-              <tr className="bg-[#f9f9f9]">
-                <td className="border border-[#c8d2dc] p-1">5</td>
-                <td className="border border-[#c8d2dc] p-1">Pioneer</td>
-                <td className="border border-[#c8d2dc] p-1">Compounding intelligence with predictive governance and proactive services.</td>
-              </tr>
             </tbody>
           </table>
         </div>
+        <p className="mt-2 text-[8px] italic text-[#6883ac]" style={{ fontFamily: "Inter" }}>
+          Matrix continues on next page.
+        </p>
       </div>
     </div>
   );

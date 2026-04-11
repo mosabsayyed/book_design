@@ -10,10 +10,7 @@ export default function InsertDataJourney() {
         </h2>
       </div>
 
-      <div
-        className="absolute left-[40px] top-[92px] h-[470px] w-[340px] overflow-y-auto pr-2 text-[10px] leading-[13px] text-[#111827]"
-        style={{ fontFamily: "Inria Serif" }}
-      >
+      <div className="absolute left-[40px] top-[92px] h-[470px] w-[340px] pr-2 text-[10px] leading-[13px] text-[#111827]" style={{ fontFamily: "Inria Serif" }}>
         <p className="mb-3">
           Before examining the specific institutional disciplines required to govern this architecture, we must
           understand how these conceptual layers interact dynamically. Let us walk through a single, end-to-end

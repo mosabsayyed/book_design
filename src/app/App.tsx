@@ -91,13 +91,33 @@ import P88Ch16P6 from "../imports/P88Ch16P6/P88Ch16P6";
 import P89Ch16P7 from "../imports/P89Ch16P7/P89Ch16P7";
 import P90Ch16P8 from "../imports/P90Ch16P8/P90Ch16P8";
 import InsertAppendixA from "../imports/InsertAppendixA/InsertAppendixA";
+import InsertAppendixACont from "../imports/InsertAppendixACont/InsertAppendixACont";
 import InsertAppendixB from "../imports/InsertAppendixB/InsertAppendixB";
 import P91SourceNotes from "../imports/P91SourceNotes/P91SourceNotes";
 import P92BackCover from "../imports/P92BackCover/P92BackCover";
 import { BookNav } from "./components/BookNav";
 
+type PageComponent = () => JSX.Element;
+
+interface PageEntry {
+  component: PageComponent;
+  name: string;
+}
+
+// Groups pages under one logical section and auto-generates continuation labels.
+function flowSection(baseName: string, components: PageComponent[]): PageEntry[] {
+  if (components.length <= 1) {
+    return [{ component: components[0], name: baseName }];
+  }
+
+  return components.map((component, index) => ({
+    component,
+    name: `${baseName} (${index + 1}/${components.length})`,
+  }));
+}
+
 // High-quality pages exported individually from Figma
-const pages = [
+const pages: PageEntry[] = [
   { component: Coverpage, name: "Cover" },
   { component: P2Toc, name: "Table of Contents" },
   { component: P3Preface1, name: "Preface - Page 1" },
@@ -106,7 +126,7 @@ const pages = [
   { component: P6P0102, name: "Part I - Executive Brief" },
   { component: P7Ch1P2, name: "Chapter 1 - Page 1" },
   { component: P8Ch1P3, name: "Chapter 1 - Page 2" },
-  { component: InsertCaseStudy, name: "Chapter 1 - Case Study Insert" },
+  ...flowSection("Chapter 1 - Case Study Insert", [InsertCaseStudy]),
   { component: P9Ch1P4, name: "Chapter 1 - Page 3" },
   { component: P10Ch1P5, name: "Chapter 1 - Page 4" },
   { component: P11Ch1P6, name: "Chapter 1 - Page 5" },
@@ -140,7 +160,7 @@ const pages = [
   { component: P42Ch7P3, name: "Chapter 7 - Page 3" },
   { component: P43Ch7P4, name: "Chapter 7 - Page 4" },
   { component: P44Ch7P5, name: "Chapter 7 - Page 5" },
-  { component: InsertDataJourney, name: "Part III - Data Journey Insert" },
+  ...flowSection("Part III - Data Journey Insert", [InsertDataJourney]),
   { component: P45Ch8P1, name: "Chapter 8 - Page 1" },
   { component: P46Ch8P2, name: "Chapter 8 - Page 2" },
   { component: P47Ch8P3, name: "Chapter 8 - Page 3" },
@@ -178,9 +198,9 @@ const pages = [
   { component: P79Ch15P4, name: "Chapter 15 - Page 4" },
   { component: P80Ch15P5, name: "Chapter 15 - Page 5" },
   { component: P81Ch15P6, name: "Chapter 15 - Page 6" },
-  { component: InsertRegionalAdvantage, name: "Chapter 15 - Regional Advantage Insert" },
+  ...flowSection("Chapter 15 - Regional Advantage Insert", [InsertRegionalAdvantage]),
   { component: P82Ch15P7, name: "Chapter 15 - Page 7" },
-  { component: InsertTacticalRoadmap, name: "Tactical Roadmap Insert" },
+  ...flowSection("Tactical Roadmap Insert", [InsertTacticalRoadmap]),
   { component: P83Ch16P1, name: "Chapter 16 - Page 1" },
   { component: P84Ch16P2, name: "Chapter 16 - Page 2" },
   { component: P85Ch16P3, name: "Chapter 16 - Page 3" },
@@ -189,8 +209,8 @@ const pages = [
   { component: P88Ch16P6, name: "Chapter 16 - Page 6" },
   { component: P89Ch16P7, name: "Chapter 16 - Page 7" },
   { component: P90Ch16P8, name: "Chapter 16 - Page 8" },
-  { component: InsertAppendixA, name: "Appendix A" },
-  { component: InsertAppendixB, name: "Appendix B" },
+  ...flowSection("Appendix A", [InsertAppendixA, InsertAppendixACont]),
+  ...flowSection("Appendix B", [InsertAppendixB]),
   { component: P91SourceNotes, name: "Source Notes" },
   { component: P92BackCover, name: "Back Cover" },
 ];

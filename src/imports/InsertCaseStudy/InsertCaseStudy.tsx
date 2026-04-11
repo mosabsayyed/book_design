@@ -10,10 +10,7 @@ export default function InsertCaseStudy() {
         </h2>
       </div>
 
-      <div
-        className="absolute left-[40px] top-[92px] h-[470px] w-[340px] overflow-y-auto pr-2 text-[10px] leading-[13px] text-[#111827]"
-        style={{ fontFamily: "Inria Serif" }}
-      >
+      <div className="absolute left-[40px] top-[92px] h-[470px] w-[340px] pr-2 text-[10px] leading-[13px] text-[#111827]" style={{ fontFamily: "Inria Serif" }}>
         <div className="border-l-4 border-[#d9534f] bg-[#f9f9f9] p-3">
           <p className="mb-3">
             To understand the critical danger of fragmented AI, consider a scenario that appears, on paper, to
