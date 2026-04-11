@@ -11,7 +11,7 @@ export default function InsertCaseStudy() {
       </div>
 
       <div className="absolute left-[40px] top-[92px] h-[470px] w-[340px] pr-2 text-[10px] leading-[13px] text-[#111827] text-justify" style={{ fontFamily: "Inria Serif" }}>
-        <div className="border-l-4 border-[#d9534f] bg-[#f9f9f9] p-3">
+        <div className="border-l-4 border-[#3366b3] bg-[#f5f8fc] p-3">
           <p className="mb-3">
             To understand the critical danger of fragmented AI, consider a scenario that appears, on paper, to
             be a technological triumph: the automation of municipal permits.

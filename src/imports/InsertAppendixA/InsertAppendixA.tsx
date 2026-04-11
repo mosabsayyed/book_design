@@ -16,45 +16,45 @@ export default function InsertAppendixA() {
           National AI Operating System.
         </p>
 
-        <div className="overflow-hidden rounded border border-[#c8d2dc]">
-          <table className="w-full border-collapse text-[8px] leading-[10px]" style={{ fontFamily: "Inter" }}>
+        <div className="overflow-hidden border border-[#d3dce8]">
+          <table className="w-full border-collapse text-[8px] leading-[10px]" style={{ fontFamily: "Inria Serif" }}>
             <thead>
-              <tr className="bg-[#005a5a] text-white">
-                <th className="border border-[#c8d2dc] p-1 text-left">Level</th>
-                <th className="border border-[#c8d2dc] p-1 text-left">NAII Stage</th>
-                <th className="border border-[#c8d2dc] p-1 text-left">Characteristics</th>
+              <tr className="bg-[#27375a] text-white">
+                <th className="border border-[#d3dce8] p-1 text-left uppercase tracking-[0.4px]" style={{ fontFamily: "Public Sans" }}>Level</th>
+                <th className="border border-[#d3dce8] p-1 text-left uppercase tracking-[0.4px]" style={{ fontFamily: "Public Sans" }}>NAII Stage</th>
+                <th className="border border-[#d3dce8] p-1 text-left uppercase tracking-[0.4px]" style={{ fontFamily: "Public Sans" }}>Public Sector / Agency OS Characteristics</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td className="border border-[#c8d2dc] p-1">0</td>
-                <td className="border border-[#c8d2dc] p-1">Absence</td>
-                <td className="border border-[#c8d2dc] p-1">No AI strategy, fragmented data, no shared architecture readiness.</td>
+                <td className="border border-[#d3dce8] p-1 text-center" style={{ fontFamily: "Public Sans", fontWeight: 700 }}>0</td>
+                <td className="border border-[#d3dce8] p-1" style={{ fontWeight: 700 }}>Absence of Capabilities</td>
+                <td className="border border-[#d3dce8] p-1">No formalized AI strategy. Data is highly fragmented, localized, and undocumented. No readiness for integration with shared national architecture.</td>
               </tr>
-              <tr className="bg-[#f9f9f9]">
-                <td className="border border-[#c8d2dc] p-1">1</td>
-                <td className="border border-[#c8d2dc] p-1">Building</td>
-                <td className="border border-[#c8d2dc] p-1">Independent tool purchases, lock-in risk, no cross-ministry semantics.</td>
-              </tr>
-              <tr>
-                <td className="border border-[#c8d2dc] p-1">2</td>
-                <td className="border border-[#c8d2dc] p-1">Activation</td>
-                <td className="border border-[#c8d2dc] p-1">Manual API bridges and baseline data infrastructure with semantic conflicts.</td>
-              </tr>
-              <tr className="bg-[#f9f9f9]">
-                <td className="border border-[#c8d2dc] p-1">3</td>
-                <td className="border border-[#c8d2dc] p-1">Competence</td>
-                <td className="border border-[#c8d2dc] p-1">Alignment with national semantics and mandated interoperability in procurement.</td>
+              <tr className="bg-[#f5f8fc]">
+                <td className="border border-[#d3dce8] p-1 text-center" style={{ fontFamily: "Public Sans", fontWeight: 700 }}>1</td>
+                <td className="border border-[#d3dce8] p-1" style={{ fontWeight: 700 }}>Building</td>
+                <td className="border border-[#d3dce8] p-1">Agencies procure AI tools independently with high lock-in risk. Governance awareness starts, but shared semantics are absent.</td>
               </tr>
               <tr>
-                <td className="border border-[#c8d2dc] p-1">4</td>
-                <td className="border border-[#c8d2dc] p-1">Excellence</td>
-                <td className="border border-[#c8d2dc] p-1">AI systems operate seamlessly on the National AI OS with real-time cross-ministry logic and automated permissions.</td>
+                <td className="border border-[#d3dce8] p-1 text-center" style={{ fontFamily: "Public Sans", fontWeight: 700 }}>2</td>
+                <td className="border border-[#d3dce8] p-1" style={{ fontWeight: 700 }}>Activation</td>
+                <td className="border border-[#d3dce8] p-1">Point-to-point API bridges emerge and infrastructure matures, but conflicting definitions still create cross-agency errors.</td>
               </tr>
-              <tr className="bg-[#f9f9f9]">
-                <td className="border border-[#c8d2dc] p-1">5</td>
-                <td className="border border-[#c8d2dc] p-1">Pioneer</td>
-                <td className="border border-[#c8d2dc] p-1">Government behaves as a compounding intelligence system with proactive governance and near-frictionless services.</td>
+              <tr className="bg-[#f5f8fc]">
+                <td className="border border-[#d3dce8] p-1 text-center" style={{ fontFamily: "Public Sans", fontWeight: 700 }}>3</td>
+                <td className="border border-[#d3dce8] p-1" style={{ fontWeight: 700 }}>Competence</td>
+                <td className="border border-[#d3dce8] p-1">Agency aligns with the national Semantic Constitution. Procurement mandates interoperability and governance compliance.</td>
+              </tr>
+              <tr>
+                <td className="border border-[#d3dce8] p-1 text-center" style={{ fontFamily: "Public Sans", fontWeight: 700 }}>4</td>
+                <td className="border border-[#d3dce8] p-1" style={{ fontWeight: 700 }}>Excellence</td>
+                <td className="border border-[#d3dce8] p-1">AI systems operate on the National AI OS. Binding-layer federation and permission logic are consistently enforced.</td>
+              </tr>
+              <tr className="bg-[#f5f8fc]">
+                <td className="border border-[#d3dce8] p-1 text-center" style={{ fontFamily: "Public Sans", fontWeight: 700 }}>5</td>
+                <td className="border border-[#d3dce8] p-1" style={{ fontWeight: 700 }}>Pioneer</td>
+                <td className="border border-[#d3dce8] p-1">Government functions as a compounding intelligence system with predictive governance and near-zero-friction services.</td>
               </tr>
             </tbody>
           </table>
