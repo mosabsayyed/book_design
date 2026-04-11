@@ -10,7 +10,7 @@ export default function InsertDataJourney() {
         </h2>
       </div>
 
-      <div className="absolute left-[40px] top-[92px] h-[470px] w-[340px] pr-2 text-[10px] leading-[13px] text-[#111827]" style={{ fontFamily: "Inria Serif" }}>
+      <div className="absolute left-[40px] top-[92px] h-[470px] w-[340px] pr-2 text-[10px] leading-[13px] text-[#111827] text-justify" style={{ fontFamily: "Inria Serif" }}>
         <p className="mb-3">
           Before examining the specific institutional disciplines required to govern this architecture, we must
           understand how these conceptual layers interact dynamically. Let us walk through a single, end-to-end
@@ -49,6 +49,12 @@ export default function InsertDataJourney() {
         <p className="mt-3 italic">
           The architecture is not merely a data lake; it is a live, reasoning ecosystem where permissions, meaning,
           and analytics operate in milliseconds.
+        </p>
+      </div>
+
+      <div className="absolute bottom-[14px] left-[40px] w-[340px] border-t border-[#d9e0ea] pt-1">
+        <p className="text-[7px] tracking-[0.3px] text-[#6883ac]" style={{ fontFamily: "Inter" }}>
+          National AI Operating System
         </p>
       </div>
     </div>

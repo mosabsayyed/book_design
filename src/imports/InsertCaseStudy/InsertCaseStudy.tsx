@@ -10,7 +10,7 @@ export default function InsertCaseStudy() {
         </h2>
       </div>
 
-      <div className="absolute left-[40px] top-[92px] h-[470px] w-[340px] pr-2 text-[10px] leading-[13px] text-[#111827]" style={{ fontFamily: "Inria Serif" }}>
+      <div className="absolute left-[40px] top-[92px] h-[470px] w-[340px] pr-2 text-[10px] leading-[13px] text-[#111827] text-justify" style={{ fontFamily: "Inria Serif" }}>
         <div className="border-l-4 border-[#d9534f] bg-[#f9f9f9] p-3">
           <p className="mb-3">
             To understand the critical danger of fragmented AI, consider a scenario that appears, on paper, to
@@ -39,6 +39,12 @@ export default function InsertCaseStudy() {
             faster, smarter silos that run straight through the state&apos;s operational fuse boxes.
           </p>
         </div>
+      </div>
+
+      <div className="absolute bottom-[14px] left-[40px] w-[340px] border-t border-[#d9e0ea] pt-1">
+        <p className="text-[7px] tracking-[0.3px] text-[#6883ac]" style={{ fontFamily: "Inter" }}>
+          National AI Operating System
+        </p>
       </div>
     </div>
   );

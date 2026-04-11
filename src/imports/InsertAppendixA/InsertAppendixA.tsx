@@ -10,7 +10,7 @@ export default function InsertAppendixA() {
         </h2>
       </div>
 
-      <div className="absolute left-[40px] top-[92px] h-[470px] w-[340px] pr-2 text-[10px] leading-[13px] text-[#111827]" style={{ fontFamily: "Inria Serif" }}>
+      <div className="absolute left-[40px] top-[92px] h-[470px] w-[340px] pr-2 text-[10px] leading-[13px] text-[#111827] text-justify" style={{ fontFamily: "Inria Serif" }}>
         <p className="mb-3 italic text-[9px]">
           Adapted from the National Artificial Intelligence Index (NAII) model by SDAIA and contextualized for the
           National AI Operating System.
@@ -51,6 +51,12 @@ export default function InsertAppendixA() {
         </div>
         <p className="mt-2 text-[8px] italic text-[#6883ac]" style={{ fontFamily: "Inter" }}>
           Matrix continues on next page.
+        </p>
+      </div>
+
+      <div className="absolute bottom-[14px] left-[40px] w-[340px] border-t border-[#d9e0ea] pt-1">
+        <p className="text-[7px] tracking-[0.3px] text-[#6883ac]" style={{ fontFamily: "Inter" }}>
+          National AI Operating System
         </p>
       </div>
     </div>

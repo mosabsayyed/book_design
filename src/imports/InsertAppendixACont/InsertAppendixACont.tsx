@@ -10,7 +10,7 @@ export default function InsertAppendixACont() {
         </h2>
       </div>
 
-      <div className="absolute left-[40px] top-[92px] h-[470px] w-[340px] pr-2 text-[10px] leading-[13px] text-[#111827]" style={{ fontFamily: "Inria Serif" }}>
+      <div className="absolute left-[40px] top-[92px] h-[470px] w-[340px] pr-2 text-[10px] leading-[13px] text-[#111827] text-justify" style={{ fontFamily: "Inria Serif" }}>
         <div className="overflow-hidden rounded border border-[#c8d2dc]">
           <table className="w-full border-collapse text-[8px] leading-[10px]" style={{ fontFamily: "Inter" }}>
             <thead>
@@ -34,6 +34,12 @@ export default function InsertAppendixACont() {
             </tbody>
           </table>
         </div>
+      </div>
+
+      <div className="absolute bottom-[14px] left-[40px] w-[340px] border-t border-[#d9e0ea] pt-1">
+        <p className="text-[7px] tracking-[0.3px] text-[#6883ac]" style={{ fontFamily: "Inter" }}>
+          National AI Operating System
+        </p>
       </div>
     </div>
   );

@@ -10,7 +10,7 @@ export default function InsertRegionalAdvantage() {
         </h2>
       </div>
 
-      <div className="absolute left-[40px] top-[92px] h-[470px] w-[340px] pr-2 text-[10px] leading-[13px] text-[#111827]" style={{ fontFamily: "Inria Serif" }}>
+      <div className="absolute left-[40px] top-[92px] h-[470px] w-[340px] pr-2 text-[10px] leading-[13px] text-[#111827] text-justify" style={{ fontFamily: "Inria Serif" }}>
         <p className="mb-3">
           The implementation of a National AI Operating System requires an immense amount of structural alignment and
           centralized authority. It is here that the Middle East, and specifically frameworks like Saudi Arabia&apos;s
@@ -35,6 +35,12 @@ export default function InsertRegionalAdvantage() {
           overcome bureaucratic inertia. The institutional will exists to enforce a unified Binding Layer and a
           Semantic Constitution at the state level. This elevates the region from merely a geographical setting to a
           strategic launchpad uniquely primed for the compounding intelligence model.
+        </p>
+      </div>
+
+      <div className="absolute bottom-[14px] left-[40px] w-[340px] border-t border-[#d9e0ea] pt-1">
+        <p className="text-[7px] tracking-[0.3px] text-[#6883ac]" style={{ fontFamily: "Inter" }}>
+          National AI Operating System
         </p>
       </div>
     </div>
