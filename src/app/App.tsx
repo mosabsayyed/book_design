@@ -7,6 +7,7 @@ import P5P0101 from "../imports/P5P0101/P5P0101";
 import P6P0102 from "../imports/P6P0102/P6P0102";
 import P7Ch1P2 from "../imports/P7Ch1P2/P7Ch1P2";
 import P8Ch1P3 from "../imports/P8Ch1P3/P8Ch1P3";
+import InsertCaseStudy from "../imports/InsertCaseStudy/InsertCaseStudy";
 import P9Ch1P4 from "../imports/P9Ch1P4/P9Ch1P4";
 import P10Ch1P5 from "../imports/P10Ch1P5/P10Ch1P5";
 import P11Ch1P6 from "../imports/P11Ch1P6-1/P11Ch1P6";
@@ -40,6 +41,7 @@ import P38Ch6P5 from "../imports/P38Ch6P5/P38Ch6P5";
 import P42Ch7P3 from "../imports/P42Ch7P3/P42Ch7P3";
 import P43Ch7P4 from "../imports/P43Ch7P4/P43Ch7P4";
 import P44Ch7P5 from "../imports/P44Ch7P5/P44Ch7P5";
+import InsertDataJourney from "../imports/InsertDataJourney/InsertDataJourney";
 import P45Ch8P1 from "../imports/P45Ch8P1/P45Ch8P1";
 import P46Ch8P2 from "../imports/P46Ch8P2/P46Ch8P2";
 import P47Ch8P3 from "../imports/P47Ch8P3/P47Ch8P3";
@@ -77,7 +79,9 @@ import P78Ch15P3 from "../imports/P78Ch15P3/P78Ch15P3";
 import P79Ch15P4 from "../imports/P79Ch15P4/P79Ch15P4";
 import P80Ch15P5 from "../imports/P80Ch15P5/P80Ch15P5";
 import P81Ch15P6 from "../imports/P81Ch15P6/P81Ch15P6";
+import InsertRegionalAdvantage from "../imports/InsertRegionalAdvantage/InsertRegionalAdvantage";
 import P82Ch15P7 from "../imports/P82Ch15P7/P82Ch15P7";
+import InsertTacticalRoadmap from "../imports/InsertTacticalRoadmap/InsertTacticalRoadmap";
 import P83Ch16P1 from "../imports/P83Ch16P1/P83Ch16P1";
 import P84Ch16P2 from "../imports/P84Ch16P2/P84Ch16P2";
 import P85Ch16P3 from "../imports/P85Ch16P3/P85Ch16P3";
@@ -86,6 +90,8 @@ import P87Ch16P5 from "../imports/P87Ch16P5/P87Ch16P5";
 import P88Ch16P6 from "../imports/P88Ch16P6/P88Ch16P6";
 import P89Ch16P7 from "../imports/P89Ch16P7/P89Ch16P7";
 import P90Ch16P8 from "../imports/P90Ch16P8/P90Ch16P8";
+import InsertAppendixA from "../imports/InsertAppendixA/InsertAppendixA";
+import InsertAppendixB from "../imports/InsertAppendixB/InsertAppendixB";
 import P91SourceNotes from "../imports/P91SourceNotes/P91SourceNotes";
 import P92BackCover from "../imports/P92BackCover/P92BackCover";
 import { BookNav } from "./components/BookNav";
@@ -100,6 +106,7 @@ const pages = [
   { component: P6P0102, name: "Part I - Executive Brief" },
   { component: P7Ch1P2, name: "Chapter 1 - Page 1" },
   { component: P8Ch1P3, name: "Chapter 1 - Page 2" },
+  { component: InsertCaseStudy, name: "Chapter 1 - Case Study Insert" },
   { component: P9Ch1P4, name: "Chapter 1 - Page 3" },
   { component: P10Ch1P5, name: "Chapter 1 - Page 4" },
   { component: P11Ch1P6, name: "Chapter 1 - Page 5" },
@@ -133,6 +140,7 @@ const pages = [
   { component: P42Ch7P3, name: "Chapter 7 - Page 3" },
   { component: P43Ch7P4, name: "Chapter 7 - Page 4" },
   { component: P44Ch7P5, name: "Chapter 7 - Page 5" },
+  { component: InsertDataJourney, name: "Part III - Data Journey Insert" },
   { component: P45Ch8P1, name: "Chapter 8 - Page 1" },
   { component: P46Ch8P2, name: "Chapter 8 - Page 2" },
   { component: P47Ch8P3, name: "Chapter 8 - Page 3" },
@@ -170,7 +178,9 @@ const pages = [
   { component: P79Ch15P4, name: "Chapter 15 - Page 4" },
   { component: P80Ch15P5, name: "Chapter 15 - Page 5" },
   { component: P81Ch15P6, name: "Chapter 15 - Page 6" },
+  { component: InsertRegionalAdvantage, name: "Chapter 15 - Regional Advantage Insert" },
   { component: P82Ch15P7, name: "Chapter 15 - Page 7" },
+  { component: InsertTacticalRoadmap, name: "Tactical Roadmap Insert" },
   { component: P83Ch16P1, name: "Chapter 16 - Page 1" },
   { component: P84Ch16P2, name: "Chapter 16 - Page 2" },
   { component: P85Ch16P3, name: "Chapter 16 - Page 3" },
@@ -179,6 +189,8 @@ const pages = [
   { component: P88Ch16P6, name: "Chapter 16 - Page 6" },
   { component: P89Ch16P7, name: "Chapter 16 - Page 7" },
   { component: P90Ch16P8, name: "Chapter 16 - Page 8" },
+  { component: InsertAppendixA, name: "Appendix A" },
+  { component: InsertAppendixB, name: "Appendix B" },
   { component: P91SourceNotes, name: "Source Notes" },
   { component: P92BackCover, name: "Back Cover" },
 ];

@@ -1,0 +1,68 @@
+export default function InsertAppendixA() {
+  return (
+    <div className="relative size-full bg-white">
+      <div className="absolute left-[40px] top-[28px] w-[340px]">
+        <p className="text-[7px] tracking-[0.8px] uppercase text-[#6883ac]" style={{ fontFamily: "Inter" }}>
+          Appendices
+        </p>
+        <h2 className="mt-2 text-[15px] leading-[19px] text-[#27375a]" style={{ fontFamily: "Inria Serif", fontWeight: 700 }}>
+          Appendix A: Public Sector AI Maturity Matrix (NAII Aligned)
+        </h2>
+      </div>
+
+      <div
+        className="absolute left-[40px] top-[92px] h-[470px] w-[340px] overflow-y-auto pr-2 text-[10px] leading-[13px] text-[#111827]"
+        style={{ fontFamily: "Inria Serif" }}
+      >
+        <p className="mb-3 italic text-[9px]">
+          Adapted from the National Artificial Intelligence Index (NAII) model by SDAIA and contextualized for the
+          National AI Operating System.
+        </p>
+
+        <div className="overflow-hidden rounded border border-[#c8d2dc]">
+          <table className="w-full border-collapse text-[8.5px] leading-[11px]" style={{ fontFamily: "Inter" }}>
+            <thead>
+              <tr className="bg-[#005a5a] text-white">
+                <th className="border border-[#c8d2dc] p-1 text-left">Level</th>
+                <th className="border border-[#c8d2dc] p-1 text-left">NAII Stage</th>
+                <th className="border border-[#c8d2dc] p-1 text-left">Characteristics</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td className="border border-[#c8d2dc] p-1">0</td>
+                <td className="border border-[#c8d2dc] p-1">Absence</td>
+                <td className="border border-[#c8d2dc] p-1">No AI strategy, fragmented data, no shared architecture readiness.</td>
+              </tr>
+              <tr className="bg-[#f9f9f9]">
+                <td className="border border-[#c8d2dc] p-1">1</td>
+                <td className="border border-[#c8d2dc] p-1">Building</td>
+                <td className="border border-[#c8d2dc] p-1">Independent tool purchases, lock-in risk, no cross-ministry semantics.</td>
+              </tr>
+              <tr>
+                <td className="border border-[#c8d2dc] p-1">2</td>
+                <td className="border border-[#c8d2dc] p-1">Activation</td>
+                <td className="border border-[#c8d2dc] p-1">Manual API bridges and baseline data infrastructure with semantic conflicts.</td>
+              </tr>
+              <tr className="bg-[#f9f9f9]">
+                <td className="border border-[#c8d2dc] p-1">3</td>
+                <td className="border border-[#c8d2dc] p-1">Competence</td>
+                <td className="border border-[#c8d2dc] p-1">Alignment with national semantics and mandated interoperability in procurement.</td>
+              </tr>
+              <tr>
+                <td className="border border-[#c8d2dc] p-1">4</td>
+                <td className="border border-[#c8d2dc] p-1">Excellence</td>
+                <td className="border border-[#c8d2dc] p-1">Real-time cross-ministry logic via Binding Layer with automated permissions.</td>
+              </tr>
+              <tr className="bg-[#f9f9f9]">
+                <td className="border border-[#c8d2dc] p-1">5</td>
+                <td className="border border-[#c8d2dc] p-1">Pioneer</td>
+                <td className="border border-[#c8d2dc] p-1">Compounding intelligence with predictive governance and proactive services.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  );
+}
