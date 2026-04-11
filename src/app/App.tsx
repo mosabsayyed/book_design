@@ -231,6 +231,7 @@ export default function App() {
   };
 
   const CurrentPageComponent = pages[currentPage].component;
+  const headerRightText = pages[currentPage].name.replace(/ - Page \d+$/, "").toUpperCase();
 
   return (
     <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-neutral-800 via-neutral-700 to-neutral-900 p-8">
@@ -238,6 +239,35 @@ export default function App() {
         {/* Book Container */}
         <div className="w-[420px] h-[595px] shadow-[0_20px_60px_rgba(0,0,0,0.6)] bg-white relative overflow-hidden">
           <CurrentPageComponent />
+
+          {/* Hide legacy per-page chrome so global frame is authoritative */}
+          <div className="pointer-events-none absolute left-0 top-0 z-20 h-[36px] w-full bg-white" />
+          <div className="pointer-events-none absolute left-0 top-[560px] z-20 h-[35px] w-full bg-white" />
+
+          {/* Global Header/Footer frame aligned to page-24 style */}
+          <div className="pointer-events-none absolute inset-0 z-30">
+            <p
+              className="absolute left-[40px] top-[21px] h-[11px] text-[6px] leading-[normal] text-[#808080]"
+              style={{ fontFamily: "Public Sans" }}
+            >
+              NATIONAL AI OPERATING SYSTEM
+            </p>
+            <p
+              className="absolute left-[380px] top-[21px] h-[12px] w-[150px] -translate-x-full text-right text-[6px] italic leading-[normal] text-[#808080]"
+              style={{ fontFamily: "Inria Serif" }}
+            >
+              {headerRightText}
+            </p>
+            <div className="absolute left-[40px] top-[30px] h-px w-[340px] bg-[rgba(17,24,39,0.15)]" />
+
+            <div className="absolute left-[40px] top-[567px] h-px w-[340px] bg-[rgba(17,24,39,0.15)]" />
+            <p
+              className="absolute left-[375px] top-[572px] whitespace-nowrap text-[8px] leading-[normal] text-[#27375a]"
+              style={{ fontFamily: "Public Sans" }}
+            >
+              {currentPage + 1}
+            </p>
+          </div>
         </div>
         
         {/* Navigation */}
