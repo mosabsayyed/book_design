@@ -121,6 +121,39 @@ function shouldShowGlobalChrome(page: PageEntry): boolean {
   return !HIDE_GLOBAL_CHROME_FOR_PAGES.has(page.name);
 }
 
+const CHAPTER_TITLES: Record<number, string> = {
+  1: "The New Public-Sector AI Reality",
+  2: "The Rise of the Intelligent Silo",
+  3: "When Caution Becomes the Risk",
+  4: "A Nation's Operating System",
+  5: "The Sixth Pillar of National Independence",
+  6: "The Semantic Constitution of the State",
+  7: "Accountability Built In, Not Bolted On",
+  8: "Context: Legitimate Intelligence",
+  9: "One Truth, Many Lenses",
+  10: "When Sectors Speak to Each Other",
+  11: "The National Advantage of Compounding Intelligence",
+  12: "Guided Acceleration: Five Phases",
+  13: "Architecture Succeeds Through Institutional Will",
+  14: "Locking Strategy into Contract",
+  15: "A Ten-Point Agenda for Public-Sector AI",
+  16: "A Decade Later: What Becomes Possible",
+};
+
+function getHeaderRightText(pageName: string): string {
+  const chapterMatch = pageName.match(/Chapter\s+(\d+)/i);
+
+  if (chapterMatch) {
+    const chapterNumber = Number(chapterMatch[1]);
+    const title = CHAPTER_TITLES[chapterNumber];
+    if (title) {
+      return title.toUpperCase();
+    }
+  }
+
+  return pageName.replace(/ - Page \d+$/i, "").toUpperCase();
+}
+
 // Groups pages under one logical section and auto-generates continuation labels.
 function flowSection(baseName: string, components: PageComponent[]): PageEntry[] {
   if (components.length <= 1) {
@@ -250,7 +283,7 @@ export default function App() {
   const CurrentPageComponent = pages[currentPage].component;
   const currentPageEntry = pages[currentPage];
   const showGlobalChrome = shouldShowGlobalChrome(currentPageEntry);
-  const headerRightText = pages[currentPage].name.replace(/ - Page \d+$/, "").toUpperCase();
+  const headerRightText = getHeaderRightText(currentPageEntry.name);
 
   return (
     <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-neutral-800 via-neutral-700 to-neutral-900 p-8">
