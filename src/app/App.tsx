@@ -108,9 +108,13 @@ const HIDE_GLOBAL_CHROME_FOR_PAGES = new Set<string>([
   "Cover",
   "Back Cover",
   "Part I - Divider",
+  "Part I - Executive Brief",
   "Part II - Divider",
+  "Part II - Executive Brief",
   "Part IV - Divider",
+  "Part IV - Executive Brief",
   "Part V - Divider",
+  "Part V - Executive Brief",
 ]);
 
 function shouldShowGlobalChrome(page: PageEntry): boolean {
