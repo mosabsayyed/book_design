@@ -91,7 +91,6 @@ import P88Ch16P6 from "../imports/P88Ch16P6/P88Ch16P6";
 import P89Ch16P7 from "../imports/P89Ch16P7/P89Ch16P7";
 import P90Ch16P8 from "../imports/P90Ch16P8/P90Ch16P8";
 import InsertAppendixA from "../imports/InsertAppendixA/InsertAppendixA";
-import InsertAppendixACont from "../imports/InsertAppendixACont/InsertAppendixACont";
 import InsertAppendixB from "../imports/InsertAppendixB/InsertAppendixB";
 import P91SourceNotes from "../imports/P91SourceNotes/P91SourceNotes";
 import P92BackCover from "../imports/P92BackCover/P92BackCover";
@@ -259,7 +258,7 @@ const pages: PageEntry[] = [
   { component: P88Ch16P6, name: "Chapter 16 - Page 6" },
   { component: P89Ch16P7, name: "Chapter 16 - Page 7" },
   { component: P90Ch16P8, name: "Chapter 16 - Page 8" },
-  ...flowSection("Appendix A", [InsertAppendixA, InsertAppendixACont]),
+  ...flowSection("Appendix A", [InsertAppendixA]),
   ...flowSection("Appendix B", [InsertAppendixB]),
   { component: P91SourceNotes, name: "Source Notes" },
   { component: P92BackCover, name: "Back Cover" },

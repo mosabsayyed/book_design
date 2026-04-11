@@ -46,12 +46,19 @@ export default function InsertAppendixA() {
                 <td className="border border-[#c8d2dc] p-1">Competence</td>
                 <td className="border border-[#c8d2dc] p-1">Alignment with national semantics and mandated interoperability in procurement.</td>
               </tr>
+              <tr>
+                <td className="border border-[#c8d2dc] p-1">4</td>
+                <td className="border border-[#c8d2dc] p-1">Excellence</td>
+                <td className="border border-[#c8d2dc] p-1">AI systems operate seamlessly on the National AI OS with real-time cross-ministry logic and automated permissions.</td>
+              </tr>
+              <tr className="bg-[#f9f9f9]">
+                <td className="border border-[#c8d2dc] p-1">5</td>
+                <td className="border border-[#c8d2dc] p-1">Pioneer</td>
+                <td className="border border-[#c8d2dc] p-1">Government behaves as a compounding intelligence system with proactive governance and near-frictionless services.</td>
+              </tr>
             </tbody>
           </table>
         </div>
-        <p className="mt-2 text-[8px] italic text-[#6883ac]" style={{ fontFamily: "Inter" }}>
-          Matrix continues on next page.
-        </p>
       </div>
     </div>
   );
