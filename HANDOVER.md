@@ -47,6 +47,104 @@ A digital book reader for **"National AI Operating System - A Practical Handbook
 
 ---
 
+## Enhancement Execution Plan (Current Sprint)
+
+This plan tracks the active enhancement stream already started in this repository (content inserts, typography fixes, and global page chrome behavior).
+
+### Goal
+
+Stabilize the enhanced reader experience while preserving the original book visual language.
+
+### Scope (In Order)
+
+1. **Typography fidelity hardening**
+- Confirm all Figma font tokens resolve correctly in `src/styles/fonts.css`.
+- Ensure emphasis semantics are preserved (`Bold`, `Black`, `Italic`, `Bold_Italic`).
+- Validate key chapter pages for visible emphasis in headings and inline strong text.
+
+2. **Global header/footer governance**
+- Keep global overlay as the single source of header/footer rendering.
+- Maintain exception rules for pages where chrome must be hidden:
+  - Cover
+  - Back Cover
+  - Part divider pages
+  - Part executive-brief pages
+- Keep right-side header text mapped to chapter titles (not chapter/page labels).
+
+3. **Inserted content normalization**
+- Keep inserted directive pages integrated through `flowSection(...)` in `src/app/App.tsx`.
+- Ensure inserted content uses book palette (blue family), not ad-hoc red/green styles.
+- Keep body text justified across inserted manuscript-style pages.
+
+4. **Appendix formatting convergence**
+- Keep Appendix A collapsed to a single page unless content overflow is proven.
+- Preserve manuscript-like table styling (book blues, serif body, restrained borders).
+
+5. **Flow and numbering verification**
+- Verify total page count and insert placement after each content update.
+- Verify Source Notes and Back Cover indices after any inserted-page changes.
+
+### Validation Checklist (Run Every Update)
+
+1. Start app with `npm run dev`.
+2. Verify no Vite transform/runtime errors.
+3. Manually check representative pages:
+  - Cover
+  - One standard chapter page (e.g., Chapter 4)
+  - One inserted page (Case Study)
+  - Appendix A
+  - Back Cover
+4. Confirm header/footer behavior:
+  - Visible where expected
+  - Hidden on exception pages
+5. Confirm emphasis behavior:
+  - Bold and italic text visibly distinct on body and headings.
+
+### Git / Release Discipline
+
+1. Keep commits narrowly scoped (one visual/behavioral concern per commit).
+2. Use explicit commit messages, e.g.:
+  - `Fix Figma token bold/italic mapping`
+  - `Adjust global chrome exceptions for part openers`
+  - `Restyle Appendix A table to book palette`
+3. Push to `main` only after manual validation checklist passes.
+
+### Out of Scope for This Sprint
+
+- New interactive feature development from Phase 1+ (search, bookmarks, etc.).
+- Structural rewrite of imported Figma page components.
+- Re-theming away from current book visual identity.
+
+### Current Known Decisions (Single Source of Truth)
+
+1. **Global chrome policy**
+- Global header/footer overlay is active for standard pages.
+- Overlay is hidden for:
+  - Cover
+  - Back Cover
+  - Part divider pages
+  - Part executive-brief pages
+
+2. **Header right label rule**
+- Right-side header uses canonical chapter title text (not `Chapter X - Page Y`).
+
+3. **Typography rule**
+- `src/styles/fonts.css` maps Figma font tokens to project fonts.
+- Bold/italic emphasis is preserved via explicit token-variant mapping.
+
+4. **Inserted-content styling rule**
+- Inserted sections use book blue palette (no red/green accents).
+- Body text is justified for manuscript-style inserted pages.
+
+5. **Appendix A pagination rule**
+- Appendix A is currently one page (no continuation page in flow).
+
+6. **Book flow rule**
+- Inserted sections are integrated through `flowSection(...)` in `src/app/App.tsx`.
+- Any future multi-page insert should be represented as one logical section with explicit sequence entries.
+
+---
+
 ## Critical Information for Continuity
 
 ### 1. File & Asset Import Rules ⚠️
