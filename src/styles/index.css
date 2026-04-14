@@ -1,0 +1,69 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+/* ============================================================
+   BOOK PAGE TYPOGRAPHY ENHANCEMENTS
+   Scoped to #book-page-content — applied globally to all pages.
+   Uses attribute-token selectors so zero page files need editing.
+   ============================================================ */
+
+/* --- Bold lead paragraphs --------------------------------
+   Standalone <p> with Inria Serif Bold that are direct children
+   of the flowing text block (identified by Tailwind's leading-[0]).
+   These are section-opener / key-statement sentences.
+   Uses box-shadow inset for the left bar (no layout shift).
+   --------------------------------------------------------- */
+#book-page-content [class~="leading-[0]"] > p[class*="Inria_Serif:Bold"] {
+  box-shadow: inset 3px 0 0 #c8a227;
+  padding-left: 5px;
+  color: #1a2e4a;
+  background-color: rgba(200, 162, 39, 0.04);
+  border-radius: 0 2px 2px 0;
+}
+
+/* --- List bullet markers ---------------------------------
+   Replace plain disc with a branded navy triangle marker.
+   ::marker is spec-compliant and does not shift content.
+   --------------------------------------------------------- */
+#book-page-content ul li::marker {
+  content: "▸ ";
+  color: #3366B3;
+  font-size: 7px;
+}
+
+/* Remove the Tailwind disc so our marker isn't doubled */
+#book-page-content ul li {
+  list-style-type: "▸ ";
+}
+
+/* --- Inline key terms (bold spans within body paragraphs) ----
+   e.g. "Binary Stack", "cognitive sovereignty" — subtle gold
+   underline to distinguish from surrounding body text.
+   --------------------------------------------------------- */
+#book-page-content [class~="leading-[0]"] p > span[class*="Inria_Serif:Bold"],
+#book-page-content [class~="leading-[0]"] p > span[class*="Inria_Serif:Bold"] * {
+  color: #1a2e4a;
+  text-decoration-line: underline;
+  text-decoration-color: rgba(200, 162, 39, 0.55);
+  text-underline-offset: 2px;
+}
+
+/* --- Pull-quote helper class (opt-in per page) -----------
+   Add className="book-pull-quote" to any bold paragraph
+   to get the stronger editorial callout treatment.
+   --------------------------------------------------------- */
+#book-page-content .book-pull-quote {
+  box-shadow: none;
+  padding-left: 0;
+  background: transparent;
+  border-top: 1px solid rgba(200, 162, 39, 0.35);
+  border-bottom: 1px solid rgba(200, 162, 39, 0.35);
+  padding-top: 2px;
+  padding-bottom: 2px;
+  font-style: italic;
+  font-size: 10.5px !important;
+  color: #1a2e4a;
+  text-align: left !important;
+  letter-spacing: 0.01em;
+}

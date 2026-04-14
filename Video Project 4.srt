@@ -1,0 +1,599 @@
+1
+00:00:00,300 --> 00:00:02,799
+Welcome to our final installment on AI in
+
+2
+00:00:02,799 --> 00:00:04,985
+government. You know, we've spent a lot
+
+3
+00:00:04,985 --> 00:00:07,796
+of time on the what and the why. We've
+
+4
+00:00:07,796 --> 00:00:10,295
+looked at the risks, we've looked at the
+
+5
+00:00:10,295 --> 00:00:12,794
+architecture. But now, now we get to the
+
+6
+00:00:12,794 --> 00:00:15,292
+how. This is the playbook. It's how we
+
+7
+00:00:15,292 --> 00:00:17,791
+turn all that theory into a brand new
+
+8
+00:00:17,791 --> 00:00:19,665
+reality for statecraft. And this quote
+
+9
+00:00:19,665 --> 00:00:21,895
+just perfectly. That's the stage for our
+
+10
+00:00:21,895 --> 00:00:23,400
+whole conversation. For any government,
+
+11
+00:00:23,400 --> 00:00:25,809
+especially one in the middle of a huge
+
+12
+00:00:25,809 --> 00:00:27,314
+national transformation, The real win
+
+13
+00:00:27,314 --> 00:00:29,722
+with AI isn't about being the first one
+
+14
+00:00:29,722 --> 00:00:31,830
+across the finish line, it's about being
+
+15
+00:00:31,830 --> 00:00:33,937
+the most coherent. So here's what we're
+
+16
+00:00:33,937 --> 00:00:36,345
+going to cover. We'll start with the big
+
+17
+00:00:36,345 --> 00:00:38,152
+challenge leaders are up against. Then
+
+18
+00:00:38,152 --> 00:00:40,259
+we'll dive into a strategic 10 point
+
+19
+00:00:40,259 --> 00:00:42,892
+plan. To tackle it after that, we'll look
+
+20
+00:00:42,892 --> 00:00:45,153
+at the incredible long term payoffs of
+
+21
+00:00:45,153 --> 00:00:47,738
+this approach and we'll end with a vision
+
+22
+00:00:47,738 --> 00:00:49,676
+of what government could actually look
+
+23
+00:00:49,676 --> 00:00:52,261
+like a decade from now. OK, let's get
+
+24
+00:00:52,261 --> 00:00:54,845
+into it. OK, first U the biggest risk,
+
+25
+00:00:54,845 --> 00:00:57,107
+and it's a subtle one. When every
+
+26
+00:00:57,107 --> 00:00:59,368
+ministry or department adopts AI on its
+
+27
+00:00:59,368 --> 00:01:01,630
+own, it well, it looks like progress.
+
+28
+00:01:01,720 --> 00:01:03,723
+Right. It creates this very sophisticated
+
+29
+00:01:03,723 --> 00:01:05,391
+modern looking illusion. But what's
+
+30
+00:01:05,391 --> 00:01:07,394
+really happening under the surface is
+
+31
+00:01:07,394 --> 00:01:09,397
+that the nation's ability to coordinate
+
+32
+00:01:09,397 --> 00:01:11,399
+is actually getting weaker. This slide
+
+33
+00:01:11,399 --> 00:01:14,070
+really gets to the core of the strategic
+
+34
+00:01:14,070 --> 00:01:16,406
+pivot that's needed. Leaders have to stop
+
+35
+00:01:16,406 --> 00:01:19,076
+asking the old question on the left, hey,
+
+36
+00:01:19,076 --> 00:01:21,746
+where can we use a little AI? The
+
+37
+00:01:21,746 --> 00:01:24,727
+real?Game changing question is the one on
+
+38
+00:01:24,727 --> 00:01:27,235
+the right. What kind of environment, what
+
+39
+00:01:27,235 --> 00:01:30,100
+operating system do we need to build so
+
+40
+00:01:30,100 --> 00:01:32,607
+that all our AI acts coherently together
+
+41
+00:01:32,607 --> 00:01:34,756
+across the entire government? That's the
+
+42
+00:01:34,756 --> 00:01:37,622
+leap from just using tools to creating a
+
+43
+00:01:37,622 --> 00:01:40,129
+true operating model. So how do you
+
+44
+00:01:40,129 --> 00:01:42,830
+actually build that operating model?Well,
+
+45
+00:01:42,830 --> 00:01:45,633
+this is where it gets really practical.
+
+46
+00:01:45,633 --> 00:01:48,436
+The source material lays out a brilliant,
+
+47
+00:01:48,436 --> 00:01:50,838
+super clear and actionable playbook. This
+
+48
+00:01:50,838 --> 00:01:53,641
+isn't just high level theory, it's a
+
+49
+00:01:53,641 --> 00:01:56,043
+strategic 10 point agenda that national
+
+50
+00:01:56,043 --> 00:01:58,846
+leaders can actually use. The whole thing
+
+51
+00:01:58,846 --> 00:02:01,648
+starts with a huge mindset shift. First,
+
+52
+00:02:01,648 --> 00:02:04,329
+this idea of common. Meaning a shared
+
+53
+00:02:04,329 --> 00:02:06,683
+language for data and decisions. You have
+
+54
+00:02:06,683 --> 00:02:08,701
+to treat that like critical national
+
+55
+00:02:08,701 --> 00:02:11,056
+infrastructure, just like a highway or a
+
+56
+00:02:11,056 --> 00:02:13,746
+power grid. And then you have to seek
+
+57
+00:02:13,746 --> 00:02:15,764
+governance, not as a roadblock to
+
+58
+00:02:15,764 --> 00:02:17,782
+innovation, but as the very foundation
+
+59
+00:02:17,782 --> 00:02:20,137
+that gives you the legitimacy and the
+
+60
+00:02:20,137 --> 00:02:22,491
+stability you need to scale. Next, you
+
+61
+00:02:22,491 --> 00:02:24,944
+move from the. Big ideas to actually
+
+62
+00:02:24,944 --> 00:02:27,611
+getting it done, and it rests on these
+
+63
+00:02:27,611 --> 00:02:29,945
+three pillars. You have to prove the
+
+64
+00:02:29,945 --> 00:02:32,280
+value early with what the source calls
+
+65
+00:02:32,280 --> 00:02:34,280
+thin slices. These are small focus
+
+66
+00:02:34,280 --> 00:02:35,947
+projects that cut across different
+
+67
+00:02:35,947 --> 00:02:37,948
+government departments. You also have to
+
+68
+00:02:37,948 --> 00:02:40,282
+grow your own in-house talent and this
+
+69
+00:02:40,282 --> 00:02:42,283
+last one is so important. Your
+
+70
+00:02:42,283 --> 00:02:44,385
+procurement has to be architecture. Where
+
+71
+00:02:44,385 --> 00:02:46,515
+every contract needs to build coherence,
+
+72
+00:02:46,515 --> 00:02:48,1000
+not create yet another data silo. And
+
+73
+00:02:48,1000 --> 00:02:51,130
+finally, this agenda forces us to
+
+74
+00:02:51,130 --> 00:02:52,905
+completely rethink how we measure
+
+75
+00:02:52,905 --> 00:02:55,035
+success. It's not about vanity metrics.
+
+76
+00:02:55,035 --> 00:02:57,875
+You know, like how many chat bots you've
+
+77
+00:02:57,875 --> 00:03:00,360
+launched. Real success is measured by two
+
+78
+00:03:00,360 --> 00:03:02,845
+things. Are you getting rid of those
+
+79
+00:03:02,845 --> 00:03:04,620
+dangerous blind spots between agencies?
+
+80
+00:03:04,910 --> 00:03:07,356
+And is public trust growing steadily and
+
+81
+00:03:07,356 --> 00:03:09,803
+without question? Now, if you follow this
+
+82
+00:03:09,803 --> 00:03:11,550
+playbook, you're not just avoiding
+
+83
+00:03:11,550 --> 00:03:13,298
+problems, you're actually creating a
+
+84
+00:03:13,298 --> 00:03:14,696
+powerful compounding advantage. You're
+
+85
+00:03:14,696 --> 00:03:16,792
+building a unique national asset that
+
+86
+00:03:16,792 --> 00:03:18,540
+gets stronger and stronger overtime,
+
+87
+00:03:18,540 --> 00:03:20,287
+something that becomes almost impossible
+
+88
+00:03:20,287 --> 00:03:23,083
+for anyone else to copy. And this just
+
+89
+00:03:23,083 --> 00:03:25,740
+shows you the payoff so clearly. Think
+
+90
+00:03:25,740 --> 00:03:28,702
+of it like a flywheel. As the government
+
+91
+00:03:28,702 --> 00:03:31,293
+operates in this shared way, it starts
+
+92
+00:03:31,293 --> 00:03:33,144
+learning from itself. It accumulates
+
+93
+00:03:33,144 --> 00:03:35,365
+context. It understands its own history,
+
+94
+00:03:35,365 --> 00:03:37,216
+its exceptions, its successes and
+
+95
+00:03:37,216 --> 00:03:38,697
+failures. Institutional memory stops
+
+96
+00:03:38,697 --> 00:03:41,288
+being something that gets lost in old
+
+97
+00:03:41,288 --> 00:03:43,509
+emails and becomes a living, breathing
+
+98
+00:03:43,509 --> 00:03:45,730
+operational asset. So let's Fast forward.
+
+99
+00:03:45,870 --> 00:03:48,342
+If a government really sticks to this
+
+100
+00:03:48,342 --> 00:03:50,814
+agenda, what could it actually look and
+
+101
+00:03:50,814 --> 00:03:53,286
+feel like in a decade? Well, the
+
+102
+00:03:53,286 --> 00:03:54,346
+possibilities are genuinely
+
+103
+00:03:54,346 --> 00:03:56,112
+transformative. The journey happens in
+
+104
+00:03:56,112 --> 00:03:58,937
+about 3 phases. It starts on the inside,
+
+105
+00:03:58,937 --> 00:04:01,056
+with the government just making better,
+
+106
+00:04:01,056 --> 00:04:02,822
+smarter decisions. That solid foundation
+
+107
+00:04:02,822 --> 00:04:05,294
+then allows for a total transformation in
+
+108
+00:04:05,294 --> 00:04:07,079
+how government. Actually operates and
+
+109
+00:04:07,079 --> 00:04:09,409
+serves people. And that leads to the
+
+110
+00:04:09,409 --> 00:04:11,073
+final phase, deepening the state's
+
+111
+00:04:11,073 --> 00:04:12,738
+variability to think strategically about
+
+112
+00:04:12,738 --> 00:04:15,068
+its own future. Think about what this
+
+113
+00:04:15,068 --> 00:04:17,731
+means in the real world. First, you get
+
+114
+00:04:17,731 --> 00:04:19,395
+to end what's called institutional
+
+115
+00:04:19,395 --> 00:04:22,058
+amnesia. You know when a new leader comes
+
+116
+00:04:22,058 --> 00:04:24,721
+in and all the history and context just
+
+117
+00:04:24,721 --> 00:04:27,485
+gets wiped out?That stops new leaders
+
+118
+00:04:27,485 --> 00:04:29,925
+inherit the full picture, the why behind
+
+119
+00:04:29,925 --> 00:04:32,715
+every big decision, not just the what. I
+
+120
+00:04:32,715 --> 00:04:35,504
+mean that alone is a revolution in how
+
+121
+00:04:35,504 --> 00:04:37,596
+government works. And then things get
+
+122
+00:04:37,596 --> 00:04:38,991
+really interesting. Government services
+
+123
+00:04:38,991 --> 00:04:41,431
+start to become proactive. The system can
+
+124
+00:04:41,431 --> 00:04:43,872
+anticipate major life events, like a new
+
+125
+00:04:43,872 --> 00:04:46,313
+baby being born or someone getting ready
+
+126
+00:04:46,313 --> 00:04:49,094
+to retire. So instead of you having to
+
+127
+00:04:49,094 --> 00:04:51,165
+navigate a bureaucratic maze to apply for
+
+128
+00:04:51,165 --> 00:04:52,643
+something, the government just initiates
+
+129
+00:04:52,643 --> 00:04:54,713
+it for you automatically. For millions of
+
+130
+00:04:54,713 --> 00:04:57,079
+people, the whole idea of filling out an
+
+131
+00:04:57,079 --> 00:04:58,854
+application just fades away. And where
+
+132
+00:04:58,854 --> 00:05:01,515
+does all this lead? It leads to a state
+
+133
+00:05:01,515 --> 00:05:03,881
+that truly owns the logic of how it
+
+134
+00:05:03,881 --> 00:05:05,360
+thinks. Its core intelligence isn't
+
+135
+00:05:05,360 --> 00:05:07,430
+locked up with one single tech vendor.
+
+136
+00:05:07,520 --> 00:05:10,147
+For one fragile system, this is what the
+
+137
+00:05:10,147 --> 00:05:11,789
+source calls true cognitive sovereignty.
+
+138
+00:05:11,789 --> 00:05:14,745
+Which brings us right to the end, to the
+
+139
+00:05:14,745 --> 00:05:16,715
+ultimate take away from this entire
+
+140
+00:05:16,715 --> 00:05:19,342
+series. It's the final Test. It's the one
+
+141
+00:05:19,342 --> 00:05:21,641
+question that every single leader in the
+
+142
+00:05:21,641 --> 00:05:23,611
+public sector should be asking themselves
+
+143
+00:05:23,611 --> 00:05:25,910
+right now. Because look, the goal was
+
+144
+00:05:25,910 --> 00:05:28,503
+never just to make government faster. It
+
+145
+00:05:28,503 --> 00:05:31,488
+was always to make it wiser, to deepen
+
+146
+00:05:31,488 --> 00:05:33,727
+its capacity for sound judgment, for
+
+147
+00:05:33,727 --> 00:05:35,593
+coherent action, and for genuine
+
+148
+00:05:35,593 --> 00:05:38,205
+long-term learning. That is the true and
+
+149
+00:05:38,205 --> 00:05:40,817
+the most profound promise of AI and
+
+150
+00:05:40,817 --> 00:05:41,190
+government.

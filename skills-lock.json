@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "skills": {
+    "audio-producer": {
+      "source": "daffy0208/ai-dev-standards",
+      "sourceType": "github",
+      "computedHash": "ca51a944b6a971007acb9cc7a22b6ab8318740110ea71e7865cbcf06087baf40"
+    },
+    "generating-ebooks-and-lead-magnets": {
+      "source": "wesleysmits/agent-skills",
+      "sourceType": "github",
+      "computedHash": "1ac7e42bb2b42c5546b53ccc5222bb7836608589965b4c619389096883a6185d"
+    },
+    "gsap-scrolltrigger": {
+      "source": "bbeierle12/skill-mcp-claude",
+      "sourceType": "github",
+      "computedHash": "fd5b97f6c8b60d5d3373d9edc07802a5bbb4da931d8502656561f6009623e960"
+    },
+    "notebooklm-ppt-designer": {
+      "source": "orangon/learning2peak",
+      "sourceType": "github",
+      "computedHash": "a9f1618ca4a72cc4fd49cf738fed0f7d098d0d57190b81d70f9f55b59e97df93"
+    },
+    "penpot-uiux-design": {
+      "source": "github/awesome-copilot",
+      "sourceType": "github",
+      "computedHash": "cd29e08bb7d2d4b9212582bcd9b70823619fbc6397078b8ba853962054ba4230"
+    },
+    "publication": {
+      "source": "bergside/awesome-design-skills",
+      "sourceType": "github",
+      "computedHash": "a65f99818d8130708083776e1c1dde79dcd2826500e10e7f503a221616718631"
+    },
+    "react-performance-optimization": {
+      "source": "nickcrew/claude-ctx-plugin",
+      "sourceType": "github",
+      "computedHash": "841fb99740109cd8b77606c9402fbb81e44a5f8c5fc6b3dc010e9397218e33cb"
+    },
+    "react-three-fiber": {
+      "source": "freshtechbro/claudedesignskills",
+      "sourceType": "github",
+      "computedHash": "d672dfba48620140185d451bc9b6841833eed4306277776efab2e2a82c7b8fbf"
+    },
+    "ui-ux-pro-max": {
+      "source": "kimny1143/claude-code-template",
+      "sourceType": "github",
+      "computedHash": "e122b7731727f01dfa62f24151fa8265f65aa5573524dab4a4f343e12783c5a3"
+    },
+    "wcag-accessibility-audit": {
+      "source": "mastepanoski/claude-skills",
+      "sourceType": "github",
+      "computedHash": "dbf9f85d025630e0ecf0a9e37f08639b5c759ea1662b48dd9b1001b720050c02"
+    }
+  }
+}
