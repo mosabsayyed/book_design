@@ -4,7 +4,7 @@ function TocEntry({ title, page, y }: { title: string; page: string; y: number }
       className="absolute flex items-baseline left-[51px] right-[39px]"
       style={{ top: `${y}px` }}
     >
-      <span className="font-['Inria_Serif:Regular',sans-serif] text-[9px] leading-[17px] text-[#111827] whitespace-nowrap shrink-0">
+      <span className="font-['Inria_Serif:Regular',sans-serif] text-[9px] leading-[17px] text-[#000000] whitespace-nowrap shrink-0">
         {title}
       </span>
       <div
@@ -34,7 +34,7 @@ export default function IAMNOTAPAGENUMBER002() {
     <div className="bg-[#f8f9fa] relative size-full" data-name="P2 TOC">
       <div className="relative size-full">
         {/* CONTENTS header */}
-        <p className="absolute font-['Source_Sans_Pro:Bold',sans-serif] h-[25px] leading-[normal] left-[40px] not-italic text-[#111827] text-[20px] top-[44px] tracking-[3px] w-[116px]">
+        <p className="absolute font-['Source_Sans_Pro:Bold',sans-serif] h-[25px] leading-[normal] left-[40px] not-italic text-[#000000] text-[20px] top-[44px] tracking-[3px] w-[116px]">
           CONTENTS
         </p>
 

@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 334 340" fill="none">
+  <style>
+    text { font-family: 'Inter', 'Helvetica Neue', sans-serif; }
+    .title { font-size: 6.5px; font-weight: 700; fill: #1e3455; letter-spacing: 0.8px; }
+    .subtitle { font-size: 4.5px; font-weight: 400; fill: #5a7898; }
+    .step-num { font-size: 6px; font-weight: 700; fill: white; opacity: 0.3; }
+    .step-title { font-size: 4.8px; font-weight: 700; fill: white; }
+    .step-desc { font-size: 3.8px; font-weight: 400; fill: white; opacity: 0.85; }
+    .arrow-color { fill: #728eaa; }
+    .row-label { font-size: 3.5px; font-weight: 700; fill: #728eaa; letter-spacing: 1px; }
+  </style>
+
+  <!-- Title -->
+  <text x="167" y="16" text-anchor="middle" class="title">INTELLIGENCE IN ACTION: THE COMPOSED WORKFLOW</text>
+  <text x="167" y="26" text-anchor="middle" class="subtitle">Six steps from detection to human-authorized resolution</text>
+
+  <!-- ROW 1 -->
+
+  <!-- Step 1: Trigger -->
+  <rect x="12" y="46" width="90" height="80" rx="4" fill="#1e3455"/>
+  <text x="22" y="60" class="step-num">01</text>
+  <text x="22" y="72" class="step-title">Trigger</text>
+  <line x1="22" y1="76" x2="62" y2="76" stroke="white" stroke-width="0.4" opacity="0.3"/>
+  <text x="22" y="85" class="step-desc">PMO system detects</text>
+  <text x="22" y="91" class="step-desc">a critical project</text>
+  <text x="22" y="97" class="step-desc">milestone slip</text>
+
+  <!-- Arrow 1->2 -->
+  <polygon points="106,86 113,82 113,90" class="arrow-color"/>
+  <line x1="102" y1="86" x2="112" y2="86" stroke="#728eaa" stroke-width="0.8"/>
+
+  <!-- Step 2: Dependency Reasoning -->
+  <rect x="117" y="46" width="90" height="80" rx="4" fill="#2c4766"/>
+  <text x="127" y="60" class="step-num">02</text>
+  <text x="127" y="72" class="step-title">Dependency</text>
+  <text x="127" y="79" class="step-title">Reasoning</text>
+  <line x1="127" y1="83" x2="177" y2="83" stroke="white" stroke-width="0.4" opacity="0.3"/>
+  <text x="127" y="92" class="step-desc">AI OS identifies</text>
+  <text x="127" y="98" class="step-desc">downstream programs</text>
+  <text x="127" y="104" class="step-desc">directly affected</text>
+
+  <!-- Arrow 2->3 -->
+  <polygon points="211,86 218,82 218,90" class="arrow-color"/>
+  <line x1="207" y1="86" x2="217" y2="86" stroke="#728eaa" stroke-width="0.8"/>
+
+  <!-- Step 3: Risk Detection -->
+  <rect x="222" y="46" width="100" height="80" rx="4" fill="#3f5c7a"/>
+  <text x="232" y="60" class="step-num">03</text>
+  <text x="232" y="72" class="step-title">Risk Detection</text>
+  <line x1="232" y1="76" x2="282" y2="76" stroke="white" stroke-width="0.4" opacity="0.3"/>
+  <text x="232" y="85" class="step-desc">Estimates historical and</text>
+  <text x="232" y="91" class="step-desc">service delivery</text>
+  <text x="232" y="97" class="step-desc">consequences of the delay</text>
+
+  <!-- Connecting arrow from Row 1 to Row 2 (curved down) -->
+  <path d="M 312,126 L 312,148 Q 312,158 302,158 L 114,158 Q 104,158 104,168 L 104,176" stroke="#728eaa" stroke-width="0.8" fill="none"/>
+  <polygon points="104,176 101,170 107,170" class="arrow-color"/>
+
+  <!-- ROW 2 -->
+
+  <!-- Step 4: Pattern Matching -->
+  <rect x="12" y="176" width="90" height="80" rx="4" fill="#5a7898"/>
+  <text x="22" y="190" class="step-num">04</text>
+  <text x="22" y="202" class="step-title">Pattern</text>
+  <text x="22" y="209" class="step-title">Matching</text>
+  <line x1="22" y1="213" x2="62" y2="213" stroke="white" stroke-width="0.4" opacity="0.3"/>
+  <text x="22" y="222" class="step-desc">Highlights a historically</text>
+  <text x="22" y="228" class="step-desc">similar failure pattern</text>
+  <text x="22" y="234" class="step-desc">in another region</text>
+
+  <!-- Arrow 4->5 -->
+  <polygon points="106,216 113,212 113,220" class="arrow-color"/>
+  <line x1="102" y1="216" x2="112" y2="216" stroke="#728eaa" stroke-width="0.8"/>
+
+  <!-- Step 5: Drafting Service -->
+  <rect x="117" y="176" width="90" height="80" rx="4" fill="#728eaa"/>
+  <text x="127" y="190" class="step-num">05</text>
+  <text x="127" y="202" class="step-title">Drafting</text>
+  <text x="127" y="209" class="step-title">Service</text>
+  <line x1="127" y1="213" x2="177" y2="213" stroke="white" stroke-width="0.4" opacity="0.3"/>
+  <text x="127" y="222" class="step-desc">Automatically prepares an</text>
+  <text x="127" y="228" class="step-desc">exception notice citing</text>
+  <text x="127" y="234" class="step-desc">verified dependency data</text>
+
+  <!-- Arrow 5->6 -->
+  <polygon points="211,216 218,212 218,220" class="arrow-color"/>
+  <line x1="207" y1="216" x2="217" y2="216" stroke="#728eaa" stroke-width="0.8"/>
+
+  <!-- Step 6: Human Authority (gold border) -->
+  <rect x="222" y="176" width="100" height="80" rx="4" fill="#1e3455"/>
+  <rect x="222" y="176" width="100" height="80" rx="4" fill="none" stroke="#d4af37" stroke-width="1.2"/>
+  <text x="232" y="190" class="step-num">06</text>
+  <text x="232" y="202" class="step-title">Human</text>
+  <text x="232" y="209" class="step-title">Authority</text>
+  <line x1="232" y1="213" x2="292" y2="213" stroke="#d4af37" stroke-width="0.4" opacity="0.5"/>
+  <text x="232" y="222" class="step-desc">Human owner reviews the</text>
+  <text x="232" y="228" class="step-desc">evidence trail, validates the</text>
+  <text x="232" y="234" class="step-desc">recommendation, and resolves</text>
+  <text x="232" y="240" class="step-desc">the escalation</text>
+
+  <!-- Gold star/badge on step 6 -->
+  <circle cx="314" cy="184" r="5" fill="#d4af37" opacity="0.2"/>
+  <circle cx="314" cy="184" r="3" fill="#d4af37" opacity="0.4"/>
+
+  <!-- Bottom flow label -->
+  <line x1="18" y1="275" x2="316" y2="275" stroke="#728eaa" stroke-width="0.5"/>
+  <polygon points="316,275 310,272 310,278" fill="#728eaa"/>
+  <text x="18" y="271" class="row-label">AUTOMATED INTELLIGENCE</text>
+  <text x="262" y="271" class="row-label">HUMAN DECISION</text>
+
+  <!-- Bottom context -->
+  <text x="167" y="292" text-anchor="middle" class="subtitle">Each step operates on governed, traceable data from the AI OS.</text>
+  <text x="167" y="300" text-anchor="middle" class="subtitle">The human never loses authority; the machine never acts without evidence.</text>
+</svg>

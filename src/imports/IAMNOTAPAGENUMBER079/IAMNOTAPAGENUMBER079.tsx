@@ -3,7 +3,7 @@ export default function IAMNOTAPAGENUMBER079() {
     <div className="bg-[#f8f9fa] relative size-full">
       <div className="relative size-full">
         <div className="absolute bg-[rgba(17,24,39,0.15)] h-px left-[40px] top-[30px] w-[340px]" />
-        <div className="absolute font-['Inria_Serif:Regular',sans-serif] leading-[0] left-[40px] not-italic text-[#111827] text-[10px] text-justify top-[55px] w-[340px] whitespace-pre-wrap">
+        <div className="absolute font-['Inria_Serif:Regular',sans-serif] leading-[0] left-[40px] not-italic text-[#000000] text-[10px] text-justify top-[55px] w-[340px] whitespace-pre-wrap">
           <p className="leading-[13px] mb-0"><span className="font-['Inria_Serif:Bold',sans-serif] font-bold">3. Strategic Vendor Selection &amp; Tailored Criteria</span></p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
           <p className="leading-[13px] mb-0">Vendor selection must be engineered strategically. If the architecture requires three major blocks, procurement might explicitly dictate that the vendor who wins Block 1 is excluded from bidding on Blocks 2 and 3 — preventing monopolies and deep vendor lock-in before they form.</p>
@@ -16,7 +16,7 @@ export default function IAMNOTAPAGENUMBER079() {
         </div>
         <div className="absolute h-0 left-[40px] top-[567px] w-[340px]">
           <div className="absolute inset-[-1px_0_0_0]">
-            <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 340 1"><line stroke="var(--stroke-0, #111827)" strokeOpacity="0.15" x2="340" y1="0.5" y2="0.5" /></svg>
+            <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 340 1"><line stroke="var(--stroke-0, #000000)" strokeOpacity="0.15" x2="340" y1="0.5" y2="0.5" /></svg>
           </div>
         </div>
         <p className="absolute font-['Public_Sans:Regular',sans-serif] font-normal leading-[normal] left-[40px] text-[#808080] text-[6px] top-[20px] whitespace-nowrap">NATIONAL AI OPERATING SYSTEM</p>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 334 310" fill="none">
+  <style>
+    text { font-family: 'Inter', 'Helvetica Neue', sans-serif; }
+    .title { font-size: 6px; font-weight: 700; fill: #1e3455; letter-spacing: 0.8px; }
+    .bar-label { font-size: 4.8px; font-weight: 700; fill: white; }
+    .bar-desc { font-size: 3.8px; font-weight: 400; fill: #5a7898; }
+    .step-num { font-size: 3.8px; font-weight: 700; fill: white; opacity: 0.6; }
+    .arrow-label { font-size: 3.8px; font-weight: 600; fill: #d4af37; }
+  </style>
+
+  <!-- Title -->
+  <text x="167" y="14" text-anchor="middle" class="title">THE FIVE SOURCES OF COMPOUNDING MEMORY</text>
+
+  <!-- ============================================ -->
+  <!-- Each row: bar on left with label, description text on right -->
+  <!-- Bars ascend from widest (bottom) to shortest (top) -->
+  <!-- ============================================ -->
+
+  <!-- Bar 1 (top, shortest bar) -->
+  <rect x="18" y="32" width="88" height="42" rx="2" fill="#1e3455"/>
+  <text x="26" y="44" class="step-num">01</text>
+  <text x="26" y="51" class="bar-label">Accumulated</text>
+  <text x="26" y="58" class="bar-label">Governance Practice</text>
+  <text x="114" y="47" class="bar-desc">Institutional learning regarding where human</text>
+  <text x="114" y="54" class="bar-desc">approval matters most and where evidence</text>
+  <text x="114" y="61" class="bar-desc">quality typically breaks down</text>
+
+  <!-- Bar 2 -->
+  <rect x="18" y="84" width="118" height="42" rx="2" fill="#2c4766"/>
+  <text x="26" y="96" class="step-num">02</text>
+  <text x="26" y="103" class="bar-label">Accumulated</text>
+  <text x="26" y="110" class="bar-label">Outcome Learning</text>
+  <text x="144" y="99" class="bar-desc">Continuously comparing predicted effects</text>
+  <text x="144" y="106" class="bar-desc">with actual outcomes to improve future</text>
+  <text x="144" y="113" class="bar-desc">AI interpretation</text>
+
+  <!-- Bar 3 -->
+  <rect x="18" y="136" width="150" height="42" rx="2" fill="#3f5c7a"/>
+  <text x="26" y="148" class="step-num">03</text>
+  <text x="26" y="155" class="bar-label">Accumulated</text>
+  <text x="26" y="162" class="bar-label">Exception Handling</text>
+  <text x="176" y="151" class="bar-desc">Preserving lessons from unusual or</text>
+  <text x="176" y="158" class="bar-desc">difficult edge-cases instead of letting</text>
+  <text x="176" y="165" class="bar-desc">them disappear</text>
+
+  <!-- Bar 4 -->
+  <rect x="18" y="188" width="184" height="42" rx="2" fill="#5a7898"/>
+  <text x="26" y="200" class="step-num">04</text>
+  <text x="26" y="207" class="bar-label">Accumulated</text>
+  <text x="26" y="214" class="bar-label">Evidence History</text>
+  <text x="210" y="203" class="bar-desc">Permanent visibility into how past</text>
+  <text x="210" y="210" class="bar-desc">issues were validated, challenged,</text>
+  <text x="210" y="217" class="bar-desc">and resolved</text>
+
+  <!-- Bar 5 (bottom, widest) -->
+  <rect x="18" y="240" width="220" height="42" rx="2" fill="#728eaa"/>
+  <text x="26" y="252" class="step-num">05</text>
+  <text x="26" y="259" class="bar-label">Accumulated</text>
+  <text x="26" y="266" class="bar-label">Dependency Knowledge</text>
+  <text x="246" y="255" class="bar-desc">Deepening understanding of</text>
+  <text x="246" y="262" class="bar-desc">how projects, assets, and</text>
+  <text x="246" y="269" class="bar-desc">services affect one another</text>
+
+  <!-- Ascending arrow on right side -->
+  <line x1="322" y1="272" x2="322" y2="38" stroke="#d4af37" stroke-width="0.8"/>
+  <polygon points="322,38 319,44 325,44" fill="#d4af37"/>
+  <text x="318" y="180" class="arrow-label" transform="rotate(-90, 318, 180)">COMPOUNDING VALUE</text>
+</svg>

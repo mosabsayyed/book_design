@@ -1,0 +1,107 @@
+- generic [ref=e4]:
+  - generic [ref=e6]:
+    - button "Bookmark" [ref=e7]:
+      - img [ref=e8]
+      - text: Bookmark
+    - button "Go To" [ref=e10]:
+      - img [ref=e11]
+      - text: Go To
+    - button "Search" [ref=e13]:
+      - img [ref=e14]
+      - text: Search
+  - generic [ref=e17]:
+    - generic [ref=e18]:
+      - generic [ref=e19]:
+        - generic [ref=e21]:
+          - paragraph [ref=e23]: "42"
+          - generic [ref=e24]:
+            - paragraph [ref=e25]: And the Singapore Model AI Governance Framework (2019, updated 2024) offers a practical, pro-innovation governance model particularly relevant to Gulf states seeking to balance ambition with responsibility.
+            - paragraph [ref=e26]
+            - paragraph [ref=e27]: "A practical governance model usually includes seven control domains: identity and access; data and source governance; semantic governance; evidence governance; workflow governance; model and prompt governance; and accountability governance. Together, these domains determine what a user can read, write, approve, or delegate; which definitions are official; what counts as sufficient support for a recommendation; which actions require review and which can be automated; and who owns the outcome and who can override the system."
+            - paragraph [ref=e28]
+            - paragraph [ref=e29]: The most important mindset shift is that governance should enable use, not merely restrict it. Poor governance is often bureaucratic and generic. Good governance is embedded and specific.
+          - img [ref=e31]
+          - paragraph [ref=e32]: NATIONAL AI OPERATING SYSTEM
+          - paragraph [ref=e33]: ACCOUNTABILITY BUILT IN, NOT BOLTED ON
+          - generic [ref=e34]:
+            - generic [ref=e35]:
+              - paragraph [ref=e36]: Figure
+              - paragraph [ref=e37]: "9"
+            - paragraph [ref=e38]: "Seven governance control domains: identity, data, semantics, evidence, workflow, model/prompt, and accountability."
+          - generic [ref=e40]:
+            - paragraph [ref=e41]: GOVERNANCE FRAMEWORK
+            - img [ref=e43]
+            - img [ref=e46]
+            - img [ref=e49]
+            - generic [ref=e51]:
+              - paragraph [ref=e52]: AI OS
+              - paragraph [ref=e53]: Operations
+            - paragraph [ref=e54]: Identity
+            - paragraph [ref=e55]: Data
+            - paragraph [ref=e56]: Semantic
+            - paragraph [ref=e57]: Evidence
+            - paragraph [ref=e58]: Workflow
+            - generic [ref=e59]:
+              - paragraph [ref=e60]: Model &
+              - paragraph [ref=e61]: Prompt
+            - paragraph [ref=e62]: Account-ability
+            - img [ref=e65]
+            - img [ref=e69]
+            - img [ref=e73]
+            - img [ref=e77]
+            - img [ref=e81]
+            - img [ref=e85]
+            - img [ref=e88]
+        - generic [ref=e90]:
+          - generic:
+            - generic: ⊕ Zoom
+      - generic:
+        - paragraph: CHAPTER 7
+        - paragraph: ACCOUNTABILITY BUILT IN, NOT BOLTED ON
+        - paragraph: NATIONAL AI OPERATING SYSTEM
+        - paragraph: "42"
+    - generic [ref=e91]:
+      - button "Marks" [ref=e92]:
+        - img [ref=e93]
+        - generic [ref=e96]: Marks
+      - button "Notes" [ref=e97]:
+        - img [ref=e98]
+        - generic [ref=e101]: Notes
+    - generic [ref=e102]:
+      - button "Theme" [ref=e103]:
+        - img [ref=e104]
+        - generic [ref=e110]: Theme
+      - button "Size" [ref=e111]:
+        - img [ref=e112]
+        - generic [ref=e114]: Size
+      - button "Line" [ref=e115]:
+        - img [ref=e116]
+        - generic [ref=e117]: Line
+      - button "Font" [ref=e118]:
+        - img [ref=e119]
+        - generic [ref=e121]: Font
+      - button "Mode" [ref=e122]:
+        - img [ref=e123]
+        - generic [ref=e127]: Mode
+      - button "View" [ref=e128]:
+        - img [ref=e129]
+        - generic [ref=e132]: View
+      - button "Read" [ref=e133]:
+        - img [ref=e134]
+        - generic [ref=e138]: Read
+  - generic [ref=e140]:
+    - button "Prev" [ref=e141]:
+      - img [ref=e142]
+      - text: Prev
+    - button "TOC" [ref=e144]:
+      - img [ref=e145]
+      - text: TOC
+    - button "Zoom" [ref=e146]:
+      - img [ref=e147]
+      - text: Zoom
+    - button "Media" [ref=e150]:
+      - img [ref=e151]
+      - text: Media
+    - button "Next" [ref=e156]:
+      - text: Next
+      - img [ref=e157]

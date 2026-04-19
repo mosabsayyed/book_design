@@ -11,7 +11,7 @@ export default function IAMNOTAPAGENUMBER101() {
         </div>
       </div>
 
-      <div className="absolute left-[40px] top-[92px] w-[340px] pr-2 text-[10px] leading-[13px] text-[#111827] text-justify" style={{ fontFamily: "Inria Serif" }}>
+      <div className="absolute left-[40px] top-[92px] w-[340px] pr-2 text-[10px] leading-[13px] text-[#000000] text-justify" style={{ fontFamily: "Inria Serif" }}>
         <p className="mb-3 italic text-[9px]">
           Adapted from the National Artificial Intelligence Index (NAII) model by SDAIA and contextualized for the
           National AI Operating System.

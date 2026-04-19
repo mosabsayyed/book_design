@@ -1,0 +1,56 @@
+- generic [ref=e4]:
+  - generic [ref=e6]:
+    - button "Bookmark" [ref=e7]:
+      - img [ref=e8]
+      - text: Bookmark
+    - button "Search" [ref=e10]:
+      - img [ref=e11]
+      - text: Search
+    - button "TOC" [ref=e14]:
+      - img [ref=e15]
+      - text: TOC
+    - button "Media" [ref=e16]:
+      - img [ref=e17]
+      - text: Media
+  - generic [ref=e23]:
+    - generic [ref=e26]:
+      - generic [ref=e28]:
+        - paragraph [ref=e29]: how engineering, procurement, and regulation interact across interdependent facilities. In health, it reasons across facility readiness, population shifts, and referral pathways to identify capacity failures before they become crises.
+        - paragraph [ref=e30]
+        - paragraph [ref=e31]: In education and human capability, it connects school construction with demographic trends and employment pathways. In labor and workforce policy, it links investment pipelines, training programs, and regional development plans. In social protection and citizen services, it sees the full citizen situation to reduce documentation burden and improve agency referrals. In regulation, it shows how policy changes affect operations, staff, and compliance burden in real time. In PMO and transformation oversight, it validates evidence and pursues missing information linked to institutional context. And in public safety and resilience, it improves situational awareness while preserving strict governance over sensitive information.
+        - paragraph [ref=e32]
+        - paragraph [ref=e33]: Across these examples, the pattern is consistent. The value of the AI OS does not come from replacing sector expertise. It comes from giving sector expertise the ability to operate in cross-sector context.
+        - paragraph [ref=e34]
+        - paragraph [ref=e35]: "Leaders often ask where to begin. The best starting points usually share three features: they already suffer from cross-organizational fragmentation, they create executive pain when dependencies are hidden, and they have accessible operational data or workflow evidence. That is why investment delivery, PMO oversight, municipal coordination, and policy implementation are often strong early candidates."
+        - paragraph [ref=e36]
+        - paragraph [ref=e37]: "A practical way to frame the sector question is this: What recurring public problem looks like many separate issues today, but is actually one connected system? That is where shared intelligence creates the most value."
+        - paragraph [ref=e38]
+        - paragraph [ref=e39]: An AI OS is not a technology waiting for a sector. It is a public-sector operating capability that can improve many sectors once shared context exists. Governments should therefore resist building sector pilots that deepen semantic fragmentation. Sector value should become the proving ground for institutional coherence.
+      - paragraph [ref=e40]: "53"
+      - generic [ref=e41]:
+        - img [ref=e42]
+        - paragraph [ref=e43]: End of Chapter Ten
+      - img [ref=e45]
+      - paragraph [ref=e46]: NATIONAL AI OPERATING SYSTEM
+      - paragraph [ref=e47]: WHEN SECTORS SPEAK TO EACH OTHER
+    - generic:
+      - paragraph: CHAPTER 10
+      - paragraph: WHEN SECTORS SPEAK TO EACH OTHER
+      - paragraph: NATIONAL AI OPERATING SYSTEM
+      - paragraph: "53"
+  - generic [ref=e49]:
+    - button "Prev" [ref=e50]:
+      - img [ref=e51]
+      - text: Prev
+    - button "Settings" [ref=e53]:
+      - img [ref=e54]
+      - text: Settings
+    - button "Listen" [ref=e57]:
+      - img [ref=e58]
+      - text: Listen
+    - button "Engage" [ref=e60]:
+      - img [ref=e61]
+      - text: Engage
+    - button "Next" [ref=e66]:
+      - text: Next
+      - img [ref=e67]

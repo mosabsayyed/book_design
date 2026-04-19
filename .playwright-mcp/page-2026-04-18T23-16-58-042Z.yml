@@ -1,0 +1,90 @@
+- generic [ref=e4]:
+  - generic [ref=e6]:
+    - button "Bookmark" [ref=e7]:
+      - img [ref=e8]
+      - text: Bookmark
+    - button "Go To" [ref=e10]:
+      - img [ref=e11]
+      - text: Go To
+    - button "Search" [ref=e13]:
+      - img [ref=e14]
+      - text: Search
+  - generic [ref=e17]:
+    - generic [ref=e18]:
+      - generic [ref=e21]:
+        - paragraph [ref=e23]: "26"
+        - generic [ref=e24]:
+          - paragraph [ref=e25]: The AI OS would give them a common environment in which their intelligence can be interpreted together.
+          - paragraph [ref=e26]
+          - paragraph [ref=e27]: The Six Layers of a Government AI OS
+          - paragraph [ref=e28]
+          - list [ref=e29]:
+            - list [ref=e30]:
+              - listitem [ref=e31]: "Integration layer: Connects existing systems and normalizes important signals into the shared environment."
+              - listitem [ref=e32]: "Common reference model: Defines the entities government must reason across consistently."
+              - listitem [ref=e33]: "Governance and policy layer: Controls access, evidence standards, and accountability triggers."
+              - listitem [ref=e34]: "Intelligence services layer: Includes reasoning models and agents operating within governed shared context."
+              - listitem [ref=e35]: "User layer: Supports role-specific experiences built on the same foundation."
+              - listitem [ref=e36]: "Developer and ecosystem layer: Allows specialized tools to be built without creating new semantic silos."
+          - paragraph [ref=e37]
+          - paragraph [ref=e38]: What does that structure actually do? A government AI OS performs five essential jobs.
+          - paragraph [ref=e39]
+          - list [ref=e40]:
+            - listitem [ref=e41]: "Creates a common language: It provides the governed mapping needed for shared reasoning across ministries and institutions."
+            - listitem [ref=e42]: "Reveals dependencies: It can show what policies, assets, and outcomes depend on a given project or decision."
+            - listitem [ref=e43]: "Enforces policy: It helps ensure official outputs remain within public-sector rules and constraints."
+            - listitem [ref=e44]: "Improves evidence quality: It allows outputs to be traced back to sources and reviewed by humans."
+            - listitem [ref=e45]: "Builds institutional memory: It accumulates decisions, exceptions, and patterns over time."
+        - img [ref=e47]
+        - paragraph [ref=e48]: NATIONAL AI OPERATING SYSTEM
+        - paragraph [ref=e49]: A NATION’S OPERATING SYSTEM
+      - generic:
+        - paragraph: CHAPTER 4
+        - paragraph: A NATION'S OPERATING SYSTEM
+        - paragraph: NATIONAL AI OPERATING SYSTEM
+        - paragraph: "26"
+    - generic [ref=e50]:
+      - button "Marks" [ref=e51]:
+        - img [ref=e52]
+        - generic [ref=e55]: Marks
+      - button "Notes" [ref=e56]:
+        - img [ref=e57]
+        - generic [ref=e60]: Notes
+    - generic [ref=e61]:
+      - button "Theme" [ref=e62]:
+        - img [ref=e63]
+        - generic [ref=e69]: Theme
+      - button "Size" [ref=e70]:
+        - img [ref=e71]
+        - generic [ref=e73]: Size
+      - button "Line" [ref=e74]:
+        - img [ref=e75]
+        - generic [ref=e76]: Line
+      - button "Font" [ref=e77]:
+        - img [ref=e78]
+        - generic [ref=e80]: Font
+      - button "Mode" [ref=e81]:
+        - img [ref=e82]
+        - generic [ref=e86]: Mode
+      - button "View" [ref=e87]:
+        - img [ref=e88]
+        - generic [ref=e91]: View
+      - button "Read" [ref=e92]:
+        - img [ref=e93]
+        - generic [ref=e97]: Read
+  - generic [ref=e99]:
+    - button "Prev" [ref=e100]:
+      - img [ref=e101]
+      - text: Prev
+    - button "TOC" [ref=e103]:
+      - img [ref=e104]
+      - text: TOC
+    - button "Zoom" [ref=e105]:
+      - img [ref=e106]
+      - text: Zoom
+    - button "Media" [ref=e109]:
+      - img [ref=e110]
+      - text: Media
+    - button "Next" [ref=e115]:
+      - text: Next
+      - img [ref=e116]

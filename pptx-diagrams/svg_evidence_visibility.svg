@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 334 310" fill="none">
+  <style>
+    text { font-family: 'Inter', 'Helvetica Neue', sans-serif; }
+    .title { font-size: 6px; font-weight: 700; fill: #1e3455; letter-spacing: 0.8px; }
+    .subtitle { font-size: 4.5px; font-weight: 400; fill: #5a7898; }
+    .stage-label { font-size: 5px; font-weight: 700; fill: white; }
+    .stage-sublabel { font-size: 3.8px; font-weight: 400; fill: white; opacity: 0.85; }
+    .stage-desc { font-size: 3.8px; font-weight: 400; fill: #5a7898; }
+    .spectrum-label { font-size: 4.5px; font-weight: 600; fill: #1e3455; letter-spacing: 0.5px; }
+    .box-title { font-size: 5px; font-weight: 700; fill: #1e3455; }
+    .box-text { font-size: 3.8px; font-weight: 400; fill: #3f5c7a; }
+    .box-emphasis { font-size: 3.8px; font-weight: 600; fill: #1e3455; }
+    .arrow-connector { stroke: #d4af37; stroke-width: 0.6; }
+  </style>
+
+  <!-- Title -->
+  <text x="167" y="14" text-anchor="middle" class="title">EVIDENCE VISIBILITY AND ACCOUNTABLE WORKFLOWS</text>
+  <text x="167" y="24" text-anchor="middle" class="subtitle">Government does not just need generated insight. It needs accountable insight.</text>
+
+  <!-- Spectrum label -->
+  <text x="167" y="44" text-anchor="middle" class="spectrum-label">EVIDENCE QUALITY SPECTRUM</text>
+
+  <!-- Horizontal arrow background bar -->
+  <defs>
+    <linearGradient id="spectrumGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#728eaa"/>
+      <stop offset="50%" stop-color="#3f5c7a"/>
+      <stop offset="100%" stop-color="#1e3455"/>
+    </linearGradient>
+  </defs>
+  <rect x="18" y="50" width="298" height="4" rx="2" fill="url(#spectrumGrad)"/>
+
+  <!-- Arrow head on the right -->
+  <polygon points="316,52 310,47 310,57" fill="#1e3455"/>
+
+  <!-- Stage 1 (left, lightest) -->
+  <rect x="18" y="62" width="92" height="60" rx="3" fill="#728eaa"/>
+  <text x="64" y="78" text-anchor="middle" class="stage-label">Draft Inference</text>
+  <line x1="38" y1="84" x2="90" y2="84" stroke="white" stroke-width="0.3" opacity="0.4"/>
+  <text x="64" y="94" text-anchor="middle" class="stage-sublabel">Unverified AI generation</text>
+  <text x="64" y="132" text-anchor="middle" class="stage-desc">Stage 1</text>
+
+  <!-- Connector arrow 1-2 -->
+  <line x1="112" y1="92" x2="120" y2="92" class="arrow-connector"/>
+  <polygon points="120,92 116,90 116,94" fill="#d4af37"/>
+
+  <!-- Stage 2 (middle) -->
+  <rect x="122" y="62" width="92" height="60" rx="3" fill="#3f5c7a"/>
+  <text x="168" y="74" text-anchor="middle" class="stage-label">Low-Confidence Claim /</text>
+  <text x="168" y="82" text-anchor="middle" class="stage-label">Unresolved Contradiction</text>
+  <line x1="142" y1="88" x2="194" y2="88" stroke="white" stroke-width="0.3" opacity="0.4"/>
+  <text x="168" y="98" text-anchor="middle" class="stage-sublabel">Flagged for review</text>
+  <text x="168" y="132" text-anchor="middle" class="stage-desc">Stage 2</text>
+
+  <!-- Connector arrow 2-3 -->
+  <line x1="216" y1="92" x2="224" y2="92" class="arrow-connector"/>
+  <polygon points="224,92 220,90 220,94" fill="#d4af37"/>
+
+  <!-- Stage 3 (right, darkest) -->
+  <rect x="226" y="62" width="90" height="60" rx="3" fill="#1e3455"/>
+  <text x="271" y="78" text-anchor="middle" class="stage-label">Established Fact</text>
+  <line x1="246" y1="84" x2="296" y2="84" stroke="white" stroke-width="0.3" opacity="0.4"/>
+  <text x="271" y="94" text-anchor="middle" class="stage-sublabel">Directly supported by</text>
+  <text x="271" y="101" text-anchor="middle" class="stage-sublabel">authoritative sources</text>
+  <text x="271" y="132" text-anchor="middle" class="stage-desc">Stage 3</text>
+
+  <!-- Downward connector to Action Layer -->
+  <line x1="167" y1="138" x2="167" y2="152" stroke="#d4af37" stroke-width="0.8"/>
+  <polygon points="167,152 164,148 170,148" fill="#d4af37"/>
+
+  <!-- Action Layer box -->
+  <rect x="18" y="158" width="298" height="16" rx="3" fill="#1e3455"/>
+  <text x="167" y="169" text-anchor="middle" style="font-family:'Inter',sans-serif; font-size:4.8px; font-weight:700; fill:white; letter-spacing:0.5px;">ACTION LAYER --- Mandatory Human-in-the-Loop Interventions</text>
+
+  <!-- Action Layer content box -->
+  <rect x="18" y="178" width="298" height="52" rx="3" fill="none" stroke="#1e3455" stroke-width="0.6"/>
+
+  <text x="28" y="192" class="box-text">Final approval for public release, overrides of evidence status,</text>
+  <text x="28" y="199" class="box-text">and consequential recommendations</text>
+
+  <line x1="28" y1="206" x2="306" y2="206" stroke="#e0e4e8" stroke-width="0.4"/>
+
+  <text x="28" y="216" class="box-emphasis">The Accountability Test:</text>
+  <text x="115" y="216" class="box-text">If the system makes a mistake, who is</text>
+  <text x="28" y="223" class="box-text">publicly accountable? That workflow must make that named official visible.</text>
+</svg>

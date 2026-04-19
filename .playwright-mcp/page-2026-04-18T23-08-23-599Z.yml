@@ -1,0 +1,83 @@
+- generic [ref=e4]:
+  - generic [ref=e6]:
+    - button "Bookmark" [ref=e7]:
+      - img [ref=e8]
+      - text: Bookmark
+    - button "Go To" [ref=e10]:
+      - img [ref=e11]
+      - text: Go To
+    - button "Search" [ref=e13]:
+      - img [ref=e14]
+      - text: Search
+  - generic [ref=e17]:
+    - generic [ref=e18]:
+      - generic [ref=e21]:
+        - paragraph [ref=e23]: "9"
+        - generic [ref=e24]:
+          - paragraph [ref=e25]: The Ministry of Transport uses AI to optimize traffic flows.
+          - paragraph [ref=e26]
+          - paragraph [ref=e27]: Each model works well inside its own domain. But if they rely on different assumptions about population movement, project timing, or geography, they will collectively mislead the state. Government will be making decisions from parallel realities.
+          - paragraph [ref=e28]
+          - paragraph [ref=e29]: That is what makes this moment different from earlier phases of digital government. In the past, fragmentation usually showed up as missing integration or inconsistent reporting. Now it can show up as sophisticated intelligence. The more polished the output becomes, the easier it is to mistake local optimization for national coherence. Public-sector leaders therefore need to shift the core question.
+          - paragraph [ref=e30]
+          - paragraph [ref=e31]: The core question is no longer, "Where can we use AI?" It is now, "What kind of operating environment must exist so AI behaves coherently across government?"
+          - paragraph [ref=e32]
+          - paragraph [ref=e33]: That is a very different question.
+          - paragraph [ref=e34]
+          - paragraph [ref=e35]: It moves the conversation away from isolated use cases and toward architecture, away from pilots and toward operating model, and away from disconnected tools and toward shared public-sector intelligence.
+          - paragraph [ref=e36]
+          - paragraph [ref=e37]: This is especially critical in Saudi Arabia, where strategic direction is centralized, but execution is distributed across ministries, regions, and delivery programs. In that setting, AI can either multiply coherence or multiply divergence.
+          - paragraph [ref=e38]: "To respond well, leaders must understand AI across four layers:"
+        - img [ref=e40]
+        - paragraph [ref=e41]: NATIONAL AI OPERATING SYSTEM
+        - paragraph [ref=e42]: THE NEW PUBLIC-SECTOR AI REALITY
+      - generic:
+        - paragraph: CHAPTER 1
+        - paragraph: THE NEW PUBLIC-SECTOR AI REALITY
+        - paragraph: NATIONAL AI OPERATING SYSTEM
+        - paragraph: "9"
+    - generic [ref=e43]:
+      - button "Marks" [ref=e44]:
+        - img [ref=e45]
+        - generic [ref=e48]: Marks
+      - button "Notes" [ref=e49]:
+        - img [ref=e50]
+        - generic [ref=e53]: Notes
+    - generic [ref=e54]:
+      - button "Theme" [ref=e55]:
+        - img [ref=e56]
+        - generic [ref=e62]: Theme
+      - button "Size" [ref=e63]:
+        - img [ref=e64]
+        - generic [ref=e66]: Size
+      - button "Line" [ref=e67]:
+        - img [ref=e68]
+        - generic [ref=e69]: Line
+      - button "Font" [ref=e70]:
+        - img [ref=e71]
+        - generic [ref=e73]: Font
+      - button "Mode" [ref=e74]:
+        - img [ref=e75]
+        - generic [ref=e79]: Mode
+      - button "View" [ref=e80]:
+        - img [ref=e81]
+        - generic [ref=e84]: View
+      - button "Read" [ref=e85]:
+        - img [ref=e86]
+        - generic [ref=e90]: Read
+  - generic [ref=e92]:
+    - button "Prev" [ref=e93]:
+      - img [ref=e94]
+      - text: Prev
+    - button "TOC" [ref=e96]:
+      - img [ref=e97]
+      - text: TOC
+    - button "Zoom" [ref=e98]:
+      - img [ref=e99]
+      - text: Zoom
+    - button "Media" [ref=e102]:
+      - img [ref=e103]
+      - text: Media
+    - button "Next" [ref=e108]:
+      - text: Next
+      - img [ref=e109]

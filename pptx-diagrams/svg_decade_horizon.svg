@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 334 300" fill="none">
+  <style>
+    text { font-family: 'Inter', 'Helvetica Neue', sans-serif; }
+    .title { font-size: 6px; font-weight: 700; fill: #1e3455; letter-spacing: 0.8px; }
+    .subtitle { font-size: 4.5px; font-weight: 400; fill: #5a7898; }
+    .axis-label { font-size: 4px; font-weight: 600; fill: #5a7898; }
+    .axis-tick { font-size: 3.8px; font-weight: 400; fill: #5a7898; }
+    .phase-label { font-size: 5px; font-weight: 700; fill: #1e3455; }
+    .phase-desc { font-size: 3.8px; font-weight: 400; fill: #5a7898; }
+    .callout { font-size: 4.2px; font-weight: 600; fill: #1e3455; }
+    .callout-italic { font-size: 4.2px; font-weight: 400; fill: #5a7898; font-style: italic; }
+  </style>
+
+  <!-- Title -->
+  <text x="167" y="14" text-anchor="middle" class="title">THE DECADE HORIZON</text>
+  <text x="167" y="23" text-anchor="middle" class="subtitle">Returns from an AI OS compound over time</text>
+
+  <!-- Y-axis -->
+  <line x1="45" y1="195" x2="45" y2="40" stroke="#5a7898" stroke-width="0.6"/>
+  <polygon points="45,40 42,46 48,46" fill="#5a7898"/>
+  <text x="40" y="120" text-anchor="middle" class="axis-label" transform="rotate(-90, 40, 120)">State Capability</text>
+
+  <!-- X-axis -->
+  <line x1="45" y1="195" x2="310" y2="195" stroke="#5a7898" stroke-width="0.6"/>
+  <polygon points="310,195 304,192 304,198" fill="#5a7898"/>
+  <text x="177" y="206" text-anchor="middle" class="axis-label">Time (10 Years)</text>
+
+  <!-- X-axis ticks -->
+  <line x1="75" y1="195" x2="75" y2="198" stroke="#5a7898" stroke-width="0.5"/>
+  <text x="75" y="204" text-anchor="middle" class="axis-tick">Year 1</text>
+
+  <line x1="130" y1="195" x2="130" y2="198" stroke="#5a7898" stroke-width="0.5"/>
+  <text x="130" y="204" text-anchor="middle" class="axis-tick">Year 3</text>
+
+  <line x1="195" y1="195" x2="195" y2="198" stroke="#5a7898" stroke-width="0.5"/>
+  <text x="195" y="204" text-anchor="middle" class="axis-tick">Year 5</text>
+
+  <line x1="295" y1="195" x2="295" y2="198" stroke="#5a7898" stroke-width="0.5"/>
+  <text x="295" y="204" text-anchor="middle" class="axis-tick">Year 10</text>
+
+  <!-- S-curve path -->
+  <path d="M 55,188 C 75,186 95,182 115,172 C 135,160 145,140 160,115 C 175,90 190,72 210,60 C 230,50 260,47 295,46" stroke="#1e3455" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+
+  <!-- Phase region dividers (subtle dashed vertical lines) -->
+  <line x1="130" y1="42" x2="130" y2="193" stroke="#d4af37" stroke-width="0.4" stroke-dasharray="2,3"/>
+  <line x1="230" y1="42" x2="230" y2="193" stroke="#d4af37" stroke-width="0.4" stroke-dasharray="2,3"/>
+
+  <!-- Phase 1 annotation -->
+  <rect x="55" y="212" width="70" height="42" rx="2" fill="#1e3455" opacity="0.06"/>
+  <text x="90" y="222" text-anchor="middle" class="phase-label">Phase 1</text>
+  <text x="90" y="229" text-anchor="middle" class="phase-desc" style="font-weight:600; fill:#2c4766;">Compound Returns</text>
+  <text x="90" y="237" text-anchor="middle" class="phase-desc">Halting institutional amnesia</text>
+  <text x="90" y="243" text-anchor="middle" class="phase-desc">and establishing national</text>
+  <text x="90" y="249" text-anchor="middle" class="phase-desc">cognitive learning</text>
+
+  <!-- Phase 2 annotation -->
+  <rect x="135" y="212" width="90" height="42" rx="2" fill="#1e3455" opacity="0.06"/>
+  <text x="180" y="222" text-anchor="middle" class="phase-label">Phase 2</text>
+  <text x="180" y="229" text-anchor="middle" class="phase-desc" style="font-weight:600; fill:#2c4766;">Service Transformation</text>
+  <text x="180" y="237" text-anchor="middle" class="phase-desc">Policy coherence, predictive</text>
+  <text x="180" y="243" text-anchor="middle" class="phase-desc">governance, and predictive</text>
+  <text x="180" y="249" text-anchor="middle" class="phase-desc">infrastructure</text>
+
+  <!-- Phase 3 annotation -->
+  <rect x="230" y="212" width="82" height="42" rx="2" fill="#1e3455" opacity="0.06"/>
+  <text x="271" y="222" text-anchor="middle" class="phase-label">Phase 3</text>
+  <text x="271" y="229" text-anchor="middle" class="phase-desc" style="font-weight:600; fill:#2c4766;">Sovereign Intelligence</text>
+  <text x="271" y="237" text-anchor="middle" class="phase-desc">Algorithmic legislative evaluation</text>
+  <text x="271" y="243" text-anchor="middle" class="phase-desc">and true cognitive</text>
+  <text x="271" y="249" text-anchor="middle" class="phase-desc">sovereignty</text>
+
+  <!-- Bottom callout -->
+  <rect x="28" y="268" width="278" height="20" rx="3" fill="none" stroke="#d4af37" stroke-width="0.8"/>
+  <text x="167" y="277" text-anchor="middle" class="callout">Most technology is judged on 3-5 year cycles.</text>
+  <text x="167" y="284" text-anchor="middle" class="callout-italic">An AI OS requires a decade horizon.</text>
+</svg>

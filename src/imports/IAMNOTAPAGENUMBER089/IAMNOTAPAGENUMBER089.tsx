@@ -12,7 +12,7 @@ export default function IAMNOTAPAGENUMBER089() {
         </div>
       </div>
 
-      <div className="absolute left-[40px] top-[92px] h-[470px] w-[340px] pr-2 text-[10px] leading-[13px] text-[#111827] text-justify" style={{ fontFamily: "Inria Serif" }}>
+      <div className="absolute left-[40px] top-[92px] h-[470px] w-[340px] pr-2 text-[10px] leading-[13px] text-[#000000] text-justify" style={{ fontFamily: "Inria Serif" }}>
         <p className="mb-3">
           The implementation of a National AI Operating System requires an immense amount of structural
           alignment. It is here that the Middle East, and specifically frameworks like Saudi Arabia&apos;s

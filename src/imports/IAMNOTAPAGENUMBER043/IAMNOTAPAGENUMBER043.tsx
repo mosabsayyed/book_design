@@ -17,7 +17,7 @@ export default function IAMNOTAPAGENUMBER043() {
           </div>
         </div>
         {/* Body text */}
-        <div className="absolute font-['Inria_Serif:Regular',sans-serif] leading-[0] left-[40px] not-italic text-[#111827] text-[10px] text-justify top-[95px] w-[340px] whitespace-pre-wrap">
+        <div className="absolute font-['Inria_Serif:Regular',sans-serif] leading-[0] left-[40px] not-italic text-[#000000] text-[10px] text-justify top-[95px] w-[340px] whitespace-pre-wrap">
           <p className="leading-[13px] mb-0">In many AI programs, governance appears late. A tool is selected, a pilot is launched, users start experimenting, and only after concerns arise do teams begin discussing approvals, audit, human review, model risk, or evidence standards. In the private sector this is already risky. In government it is unacceptable.</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
           <p className="leading-[13px] mb-0">Public-sector AI cannot be governed as an afterthought because government operates through authority. Public decisions must be lawful, reviewable, attributable, and contestable where necessary. A system that is useful but not governable is not mature. It is a liability. This is why governance in a public-sector AI OS must be part of the core architecture, not a wrapper around it.</p>
@@ -30,7 +30,7 @@ export default function IAMNOTAPAGENUMBER043() {
         <div className="absolute h-0 left-[40px] top-[567px] w-[340px]" data-name="Footer Divider">
           <div className="absolute inset-[-1px_0_0_0]">
             <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 340 1">
-              <line stroke="#111827" strokeOpacity="0.15" x2="340" y1="0.5" y2="0.5" />
+              <line stroke="#000000" strokeOpacity="0.15" x2="340" y1="0.5" y2="0.5" />
             </svg>
           </div>
         </div>

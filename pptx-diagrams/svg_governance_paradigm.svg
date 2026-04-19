@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 334 320" fill="none">
+  <style>
+    text { font-family: 'Inter', 'Helvetica Neue', sans-serif; }
+    .title { font-size: 6px; font-weight: 700; fill: #1e3455; letter-spacing: 0.8px; }
+    .subtitle { font-size: 4.5px; font-weight: 400; fill: #5a7898; }
+    .col-header-left { font-size: 5.2px; font-weight: 700; fill: #1e3455; }
+    .col-header-right { font-size: 5.2px; font-weight: 700; fill: white; }
+    .row-label { font-size: 4.5px; font-weight: 700; fill: #1e3455; }
+    .cell-text { font-size: 3.8px; font-weight: 400; fill: #3f5c7a; }
+    .cell-text-right { font-size: 3.8px; font-weight: 400; fill: white; }
+    .row-divider { stroke: #e0e4e8; stroke-width: 0.4; }
+  </style>
+
+  <!-- Title -->
+  <text x="167" y="14" text-anchor="middle" class="title">THE GOVERNANCE PARADIGM SHIFT</text>
+  <text x="167" y="24" text-anchor="middle" class="subtitle">Committees matter, but they are not enough. Governance must be executable.</text>
+
+  <!-- Column headers -->
+  <!-- Left column header: Bolted-On Governance -->
+  <rect x="18" y="36" width="146" height="22" rx="2" fill="#f0f2f5"/>
+  <text x="91" y="50" text-anchor="middle" class="col-header-left">Bolted-On Governance</text>
+
+  <!-- Right column header: Built-In Governance -->
+  <rect x="170" y="36" width="146" height="22" rx="2" fill="#1e3455"/>
+  <text x="243" y="50" text-anchor="middle" class="col-header-right">Built-In Governance</text>
+
+  <!-- Row 1: Timing -->
+  <!-- Row label bar spanning both columns -->
+  <rect x="18" y="64" width="298" height="14" rx="0" fill="#e8ecf0"/>
+  <text x="167" y="74" text-anchor="middle" class="row-label">TIMING</text>
+
+  <!-- Left cell -->
+  <rect x="18" y="80" width="146" height="48" rx="0" fill="#f8f9fa"/>
+  <text x="28" y="96" class="cell-text">Arrives late, after pilots launch</text>
+  <text x="28" y="104" class="cell-text">and concerns emerge</text>
+
+  <!-- Connector arrow -->
+  <line x1="160" y1="98" x2="172" y2="98" stroke="#d4af37" stroke-width="0.6"/>
+  <polygon points="172,98 168,96 168,100" fill="#d4af37"/>
+
+  <!-- Right cell -->
+  <rect x="170" y="80" width="146" height="48" rx="0" fill="#2c4766"/>
+  <text x="180" y="96" class="cell-text-right">Designed into the core</text>
+  <text x="180" y="104" class="cell-text-right">architecture from day one</text>
+
+  <!-- Row 2: Mechanism -->
+  <rect x="18" y="132" width="298" height="14" rx="0" fill="#e8ecf0"/>
+  <text x="167" y="142" text-anchor="middle" class="row-label">MECHANISM</text>
+
+  <!-- Left cell -->
+  <rect x="18" y="148" width="146" height="48" rx="0" fill="#f0f2f5"/>
+  <text x="28" y="164" class="cell-text">After-the-fact committee review</text>
+  <text x="28" y="172" class="cell-text">and manual approvals</text>
+
+  <!-- Connector arrow -->
+  <line x1="160" y1="166" x2="172" y2="166" stroke="#d4af37" stroke-width="0.6"/>
+  <polygon points="172,166 168,164 168,168" fill="#d4af37"/>
+
+  <!-- Right cell -->
+  <rect x="170" y="148" width="146" height="48" rx="0" fill="#3f5c7a"/>
+  <text x="180" y="164" class="cell-text-right">Executable rules embedded in</text>
+  <text x="180" y="172" class="cell-text-right">permissions, workflow states,</text>
+  <text x="180" y="180" class="cell-text-right">and event logs</text>
+
+  <!-- Row 3: Result -->
+  <rect x="18" y="200" width="298" height="14" rx="0" fill="#e8ecf0"/>
+  <text x="167" y="210" text-anchor="middle" class="row-label">RESULT</text>
+
+  <!-- Left cell -->
+  <rect x="18" y="216" width="146" height="68" rx="0" fill="#f8f9fa"/>
+  <text x="28" y="232" class="cell-text">Generic, bureaucratic, and</text>
+  <text x="28" y="240" class="cell-text">disconnected from actual workflow.</text>
+  <text x="28" y="252" class="cell-text">Slows adoption due to fear of</text>
+  <text x="28" y="260" class="cell-text">unmanaged consequences</text>
+
+  <!-- Connector arrow -->
+  <line x1="160" y1="246" x2="172" y2="246" stroke="#d4af37" stroke-width="0.6"/>
+  <polygon points="172,246 168,244 168,248" fill="#d4af37"/>
+
+  <!-- Right cell -->
+  <rect x="170" y="216" width="146" height="68" rx="0" fill="#5a7898"/>
+  <text x="180" y="232" class="cell-text-right">Proportional control. Enables</text>
+  <text x="180" y="240" class="cell-text-right">high-speed low-risk activity while</text>
+  <text x="180" y="248" class="cell-text-right">enforcing strict human review for</text>
+  <text x="180" y="256" class="cell-text-right">high-stakes decisions</text>
+
+  <!-- Bottom border accent -->
+  <line x1="170" y1="290" x2="316" y2="290" stroke="#d4af37" stroke-width="1.2"/>
+</svg>

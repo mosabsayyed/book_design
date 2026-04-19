@@ -5,7 +5,7 @@ export default function P3Preface() {
         <p className="absolute font-['Public_Sans:Bold',sans-serif] font-bold h-[14px] leading-[normal] left-[40px] text-[#27375a] text-[6px] top-[18px] tracking-[1px] w-[129px]">NATIONAL AI OPERATING SYSTEM</p>
         <p className="absolute font-['Inria_Serif:Italic',sans-serif] h-[14px] italic leading-[normal] left-[351px] text-[#27375a] text-[8px] top-[18px] w-[28px]">Preface</p>
         <div className="absolute bg-[#27375a] h-[0.5px] left-[40px] opacity-15 top-[30px] w-[340px]" data-name="Rectangle" />
-        <div className="absolute font-['Inria_Serif:Regular',sans-serif] h-[454px] leading-[0] left-[40px] not-italic text-[#111827] text-[0px] text-justify top-[95px] w-[340px] whitespace-pre-wrap">
+        <div className="absolute font-['Inria_Serif:Regular',sans-serif] h-[454px] leading-[0] left-[40px] not-italic text-[#000000] text-[0px] text-justify top-[95px] w-[340px] whitespace-pre-wrap">
           <div className="w-fit">
             <p className="font-['Inria_Serif:Bold',sans-serif] text-[13px] leading-[16px] mb-0 not-italic whitespace-nowrap">Who This Book Is For</p>
             <div className="h-px bg-[#d4af37] mt-[2px]" />

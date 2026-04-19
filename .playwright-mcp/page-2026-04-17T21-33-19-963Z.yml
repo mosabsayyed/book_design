@@ -1,0 +1,111 @@
+- generic [ref=e4]:
+  - generic [ref=e6]:
+    - button "Bookmark" [ref=e7]:
+      - img [ref=e8]
+      - text: Bookmark
+    - button "Search" [ref=e10]:
+      - img [ref=e11]
+      - text: Search
+    - button "TOC" [ref=e14]:
+      - img [ref=e15]
+      - text: TOC
+    - button "Media" [ref=e16]:
+      - img [ref=e17]
+      - text: Media
+  - generic [ref=e23]:
+    - generic [ref=e24]:
+      - generic [ref=e26]:
+        - paragraph [ref=e28]: "28"
+        - generic [ref=e29]:
+          - paragraph [ref=e30]: sharing, and infrastructure. Portals organize access to services. The AI OS sits above those layers. Its purpose is to turn data into governed operational context.
+          - paragraph [ref=e31]
+          - paragraph [ref=e32]: That is why a mature AI OS should be explained as an accountability architecture. It does not remove human authority. It makes machine assistance more governable. It reduces hidden assumptions, improves traceability, and allows leaders to ask not only what the system says, but why it says it, what it knows, and what it does not know.
+          - paragraph [ref=e33]
+          - paragraph [ref=e34]: That is what serious public-sector AI requires. Not bigger tools. Better operating conditions.
+          - paragraph [ref=e35]
+          - paragraph [ref=e36]: The Saudi case is especially relevant because the Kingdom already works through national references for digital government and enterprise
+        - generic [ref=e37]:
+          - img [ref=e38]
+          - paragraph [ref=e39]: End of Chapter Four
+        - img [ref=e41]
+        - paragraph [ref=e42]: NATIONAL AI OPERATING SYSTEM
+        - paragraph [ref=e43]: A NATION’S OPERATING SYSTEM
+        - generic [ref=e44]:
+          - generic [ref=e45]:
+            - paragraph [ref=e46]: Figure
+            - paragraph [ref=e47]: "6"
+          - paragraph [ref=e48]: "Five core functions of a government AI OS: common language, dependency visibility, policy enforcement, evidence quality, and institutional memory."
+        - generic [ref=e49]:
+          - img [ref=e52]
+          - img [ref=e55]
+          - img [ref=e58]
+          - img [ref=e64]
+          - img [ref=e70]
+          - img [ref=e73]
+          - generic [ref=e75]:
+            - generic [ref=e77]:
+              - paragraph [ref=e78]: COMMON
+              - paragraph [ref=e79]: LANGUAGE
+            - generic [ref=e80]:
+              - paragraph [ref=e81]: Shared entities and
+              - paragraph [ref=e82]: definitions across all
+              - paragraph [ref=e83]: ministries
+          - generic [ref=e84]:
+            - generic [ref=e86]:
+              - paragraph [ref=e87]: POLICY
+              - paragraph [ref=e88]: ENFORCEMENT
+            - generic [ref=e89]:
+              - paragraph [ref=e90]: AI outputs remain
+              - paragraph [ref=e91]: bounded by public-
+              - paragraph [ref=e92]: sector rules
+          - generic [ref=e93]:
+            - generic [ref=e95]:
+              - paragraph [ref=e96]: DEPENDENCY
+              - paragraph [ref=e97]: VISIBILITY
+            - generic [ref=e98]:
+              - paragraph [ref=e99]: Real-time view of how
+              - paragraph [ref=e100]: programs, risks, and
+              - paragraph [ref=e101]: services are connected
+          - generic [ref=e103]:
+            - generic [ref=e105]:
+              - paragraph [ref=e106]: EVIDENCE
+              - paragraph [ref=e107]: QUALITY
+            - generic [ref=e108]:
+              - paragraph [ref=e109]: Every output is traceable
+              - paragraph [ref=e110]: to a source, reviewable
+              - paragraph [ref=e111]: by a human
+          - generic [ref=e113]:
+            - generic [ref=e114]:
+              - paragraph [ref=e115]: INSTITUTIONAL
+              - paragraph [ref=e116]: MEMORY
+            - generic [ref=e117]:
+              - paragraph [ref=e118]: Decisions, exceptions,
+              - paragraph [ref=e119]: and patterns preserved
+              - paragraph [ref=e120]: over time
+          - generic [ref=e121]:
+            - paragraph [ref=e122]: GOVERNMENT
+            - paragraph [ref=e123]: AI OS
+      - generic [ref=e125]:
+        - generic:
+          - generic: ⊕ Zoom
+    - generic:
+      - paragraph: CHAPTER 4
+      - paragraph: A NATION'S OPERATING SYSTEM
+      - paragraph: NATIONAL AI OPERATING SYSTEM
+      - paragraph: "28"
+  - generic [ref=e127]:
+    - button "Prev" [ref=e128]:
+      - img [ref=e129]
+      - text: Prev
+    - button "Settings" [ref=e131]:
+      - img [ref=e132]
+      - text: Settings
+    - button "Listen" [ref=e135]:
+      - img [ref=e136]
+      - text: Listen
+    - button "Engage" [ref=e138]:
+      - img [ref=e139]
+      - text: Engage
+    - button "Next" [ref=e144]:
+      - text: Next
+      - img [ref=e145]

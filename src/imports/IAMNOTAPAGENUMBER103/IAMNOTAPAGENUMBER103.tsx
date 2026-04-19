@@ -25,7 +25,7 @@ function GlossaryEntry({ term }: { term: GlossaryTerm }) {
           fontFamily: "Inria Serif",
           fontSize: "6.5px",
           lineHeight: "9px",
-          color: "#111827",
+          color: "#000000",
           margin: "1px 0",
         }}
       >

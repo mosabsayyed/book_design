@@ -5,7 +5,7 @@ export default function P45Ch8P() {
         <p className="absolute font-['Public_Sans:Regular',sans-serif] font-normal h-[12px] leading-[normal] left-[40px] text-[#808080] text-[7px] top-[20px] w-[127px]">NATIONAL AI OPERATING SYSTEM</p>
         <p className="-translate-x-full absolute font-['Inria_Serif:Italic',sans-serif] h-[12px] italic leading-[normal] left-[380px] text-[#808080] text-[6px] text-right top-[20px] w-[168px]">CONTEXT: THE LEGITIMATE INTELLIGENCE</p>
         <div className="absolute bg-[rgba(17,24,39,0.15)] h-px left-[40px] top-[30px] w-[340px]" data-name="Rectangle" />
-        <div className="absolute font-['Inria_Serif:Regular',sans-serif] h-[460px] leading-[0] left-[40px] not-italic text-[#111827] text-[10px] text-justify top-[95px] w-[340px] whitespace-pre-wrap">
+        <div className="absolute font-['Inria_Serif:Regular',sans-serif] h-[460px] leading-[0] left-[40px] not-italic text-[#000000] text-[10px] text-justify top-[95px] w-[340px] whitespace-pre-wrap">
           <p className="leading-[13px] mb-0">Once a government has integration, a common reference model, and strong governance, the next question is straightforward: what should the intelligence layer actually do?</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
           <p className="leading-[13px] mb-0">This layer is where many AI conversations begin, but in a mature public-sector architecture it should come after shared context and policy design. Intelligence without context is eloquent guesswork. Intelligence in context becomes operationally useful.</p>
@@ -23,7 +23,7 @@ export default function P45Ch8P() {
         <div className="absolute h-0 left-[40px] top-[567px] w-[340px]" data-name="Footer Divider">
           <div className="absolute inset-[-1px_0_0_0]">
             <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 340 1">
-              <line id="Footer Divider" stroke="var(--stroke-0, #111827)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} x2="340" y1="0.5" y2="0.5" />
+              <line id="Footer Divider" stroke="var(--stroke-0, #000000)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} x2="340" y1="0.5" y2="0.5" />
             </svg>
           </div>
         </div>

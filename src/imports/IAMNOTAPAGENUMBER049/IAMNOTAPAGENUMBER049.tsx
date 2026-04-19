@@ -2,7 +2,7 @@ export default function P46Ch8P() {
   return (
     <div className="bg-[#f8f9fa] relative size-full" data-name="P46 Ch8 p2">
       <div className="relative size-full">
-        <div className="absolute font-['Inria_Serif:Regular',sans-serif] h-[497px] leading-[0] left-[40px] not-italic text-[#111827] text-[10px] text-justify top-[55px] w-[340px] whitespace-pre-wrap">
+        <div className="absolute font-['Inria_Serif:Regular',sans-serif] h-[497px] leading-[0] left-[40px] not-italic text-[#000000] text-[10px] text-justify top-[55px] w-[340px] whitespace-pre-wrap">
           <p className="leading-[13px] mb-0">{` how delayed permits or policy reforms affect related programs; scenario analysis that tests consequences of project delays or demand shifts before they materialize; anomaly and risk detection that surfaces patterns like repeated complaints or conflicting milestone updates; recommendation support that suggests next actions with evidence and confidence scores for human review; and drafting and workflow support that accelerates preparation of memos and reports using accepted evidence.`}</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
           <p className="leading-[13px] mb-0">The power of these services increases when they are composed. Consider a realistic operating sequence. A PMO detects a milestone slip. Dependency reasoning identifies related programs and service impacts. Scenario analysis estimates likely downstream consequences. Risk detection highlights a similar pattern seen in another region. The drafting service prepares an exception note for review. A human owner validates the recommendation and escalates. That is not one AI feature. It is an intelligence workflow. This is why governments should think in service composition, not isolated prompts.</p>
@@ -18,7 +18,7 @@ export default function P46Ch8P() {
         <div className="absolute h-0 left-[40px] top-[567px] w-[340px]" data-name="Footer Divider">
           <div className="absolute inset-[-1px_0_0_0]">
             <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 340 1">
-              <line id="Footer Divider" stroke="var(--stroke-0, #111827)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} x2="340" y1="0.5" y2="0.5" />
+              <line id="Footer Divider" stroke="var(--stroke-0, #000000)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} x2="340" y1="0.5" y2="0.5" />
             </svg>
           </div>
         </div>

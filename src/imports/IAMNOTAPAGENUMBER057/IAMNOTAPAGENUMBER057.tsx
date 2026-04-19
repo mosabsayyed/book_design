@@ -3,7 +3,7 @@ export default function P53Ch10P() {
     <div className="bg-[#f8f9fa] relative size-full" data-name="P53 Ch10 p2">
       <div className="relative size-full">
         <div className="absolute bg-[rgba(17,24,39,0.15)] h-px left-[40px] top-[30px] w-[340px]" data-name="Rectangle" />
-        <div className="absolute font-['Inria_Serif:Regular',sans-serif] leading-[0] left-[40px] not-italic text-[#111827] text-[10px] text-justify top-[55px] w-[340px] whitespace-pre-wrap">
+        <div className="absolute font-['Inria_Serif:Regular',sans-serif] leading-[0] left-[40px] not-italic text-[#000000] text-[10px] text-justify top-[55px] w-[340px] whitespace-pre-wrap">
           <p className="leading-[13px] mb-0">how engineering, procurement, and regulation interact across interdependent facilities. In health, it reasons across facility readiness, population shifts, and referral pathways to identify capacity failures before they become crises.</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
           <p className="leading-[13px] mb-0">In education and human capability, it connects school construction with demographic trends and employment pathways. In labor and workforce policy, it links investment pipelines, training programs, and regional development plans. In social protection and citizen services, it sees the full citizen situation to reduce documentation burden and improve agency referrals. In regulation, it shows how policy changes affect operations, staff, and compliance burden in real time. In PMO and transformation oversight, it validates evidence and pursues missing information linked to institutional context. And in public safety and resilience, it improves situational awareness while preserving strict governance over sensitive information.</p>
@@ -24,7 +24,7 @@ export default function P53Ch10P() {
         <div className="absolute h-0 left-[40px] top-[567px] w-[340px]" data-name="Footer Divider">
           <div className="absolute inset-[-1px_0_0_0]">
             <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 340 1">
-              <line id="Footer Divider" stroke="var(--stroke-0, #111827)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} x2="340" y1="0.5" y2="0.5" />
+              <line id="Footer Divider" stroke="var(--stroke-0, #000000)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} x2="340" y1="0.5" y2="0.5" />
             </svg>
           </div>
         </div>

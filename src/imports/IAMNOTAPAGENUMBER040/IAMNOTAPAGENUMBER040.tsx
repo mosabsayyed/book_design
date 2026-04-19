@@ -1,7 +1,7 @@
 export default function IAMNOTAPAGENUMBER040() {
   return (
     <div className="relative size-full bg-white">
-      <div className="absolute left-[40px] top-[28px] w-[340px] text-[#111827]">
+      <div className="absolute left-[40px] top-[28px] w-[340px] text-[#000000]">
         <p className="text-[7px] tracking-[0.8px] uppercase text-[#6883ac]" style={{ fontFamily: "Inter" }}>
           Chapter 6 · Running Case Study — Callback
         </p>
@@ -13,7 +13,7 @@ export default function IAMNOTAPAGENUMBER040() {
       </div>
 
       <div className="absolute left-[40px] top-[86px] w-[340px]" style={{ fontFamily: "Inria Serif" }}>
-        <div className="border-l-[3px] border-[#27375a] bg-[rgba(39,55,90,0.04)] p-3 text-[10px] leading-[13px] text-[#111827] text-justify mb-[0px]">
+        <div className="border-l-[3px] border-[#27375a] bg-[rgba(39,55,90,0.04)] p-3 text-[10px] leading-[13px] text-[#000000] text-justify mb-[0px]">
           <p className="mb-3">
             Recall the municipal permit crisis from Chapter 1, where a localized zoning delay eventually
             caused local health clinics to overflow. How did the intelligence fail to cross departmental lines?

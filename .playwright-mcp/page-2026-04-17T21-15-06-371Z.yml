@@ -1,0 +1,54 @@
+- generic [ref=e4]:
+  - generic [ref=e6]:
+    - button "Bookmark" [ref=e7]:
+      - img [ref=e8]
+      - text: Bookmark
+    - button "Search" [ref=e10]:
+      - img [ref=e11]
+      - text: Search
+    - button "TOC" [ref=e14]:
+      - img [ref=e15]
+      - text: TOC
+    - button "Media" [ref=e16]:
+      - img [ref=e17]
+      - text: Media
+  - generic [ref=e23]:
+    - generic [ref=e26]:
+      - generic [ref=e28]:
+        - paragraph [ref=e29]: what is urgent, what is merely important, what is unresolved, and what should be delegated. Good design in this context is not about visual polish alone. It is about decision clarity.
+        - paragraph [ref=e30]
+        - paragraph [ref=e31]: Another important principle is conversational access with structured grounding. Users increasingly expect to ask questions naturally — and that is valuable. But conversation alone is not enough. A public-sector AI interface should translate conversational intent into structured institutional context. When a user asks “What is blocking this initiative?”, the system should know which initiative, which dependencies, which evidence, which risks, and which role permissions apply. In multilingual public sectors, the interface should also support natural language in Arabic and English while maintaining stable underlying entities and workflow logic — usability without semantic drift.
+        - paragraph [ref=e32]
+        - paragraph [ref=e33]: There is also a leadership question about centralization. Some worry that one environment means excessive uniformity. In practice, the opposite is true. A shared environment makes specialization easier because teams do not need to rebuild the basics. A regulator can have a highly specific interface without inventing new entities, permission logic, or audit behavior. A municipality can have a distinct operational screen without drifting into semantic isolation.
+        - paragraph [ref=e34]
+        - paragraph [ref=e35]: Governments should also design for the journey from strategy to execution. Too many systems support one level but not the bridge between levels. The minister sees strategic indicators. The operator sees transactions. The space between them remains weak. A well-designed AI OS allows leaders to move between strategic view, program view, project view, policy view, and operational evidence without crossing incompatible systems. This is particularly valuable in transformations that span multiple years. As leadership changes and teams rotate, the environment should preserve how issues were understood, escalated, and resolved. The user interface is not just a productivity surface. It is part of the state’s institutional memory.
+        - paragraph [ref=e36]
+        - paragraph [ref=e37]: Users should experience one institutional intelligence environment, not a marketplace of disconnected cleverness. That is how government moves from many tools to one operating model.
+      - paragraph [ref=e38]: "51"
+      - generic [ref=e39]:
+        - img [ref=e40]
+        - paragraph [ref=e41]: End of Chapter Nine
+      - img [ref=e43]
+      - paragraph [ref=e44]: NATIONAL AI OPERATING SYSTEM
+      - paragraph [ref=e45]: ONE TRUTH, MANY LENSES
+    - generic:
+      - paragraph: CHAPTER 9
+      - paragraph: ONE TRUTH, MANY LENSES
+      - paragraph: NATIONAL AI OPERATING SYSTEM
+      - paragraph: "51"
+  - generic [ref=e47]:
+    - button "Prev" [ref=e48]:
+      - img [ref=e49]
+      - text: Prev
+    - button "Settings" [ref=e51]:
+      - img [ref=e52]
+      - text: Settings
+    - button "Listen" [ref=e55]:
+      - img [ref=e56]
+      - text: Listen
+    - button "Engage" [ref=e58]:
+      - img [ref=e59]
+      - text: Engage
+    - button "Next" [ref=e64]:
+      - text: Next
+      - img [ref=e65]

@@ -1,0 +1,34 @@
+- generic [active] [ref=e1]:
+  - heading "SVG Diagrams â€” Book Style" [level=1] [ref=e2]
+  - generic [ref=e3]:
+    - heading "1. Fragmented vs Shared Intelligence" [level=3] [ref=e4]
+    - paragraph [ref=e5]: "Target: Ch2"
+    - img [ref=e7]
+  - generic [ref=e8]:
+    - heading "2. Six Layers of the AI OS" [level=3] [ref=e9]
+    - paragraph [ref=e10]: "Target: Ch4-5"
+    - img [ref=e12]
+  - generic [ref=e13]:
+    - heading "3. Hub-and-Spoke Tension" [level=3] [ref=e14]
+    - paragraph [ref=e15]: "Target: Ch2-3"
+    - img [ref=e17]
+  - generic [ref=e18]:
+    - heading "4. Composed Workflow" [level=3] [ref=e19]
+    - paragraph [ref=e20]: "Target: Ch9-10"
+    - img [ref=e22]
+  - generic [ref=e23]:
+    - heading "5. Five Sources of Compounding Memory" [level=3] [ref=e24]
+    - paragraph [ref=e25]: "Target: Ch11"
+    - img [ref=e27]
+  - generic [ref=e28]:
+    - heading "6. Decade Horizon S-curve" [level=3] [ref=e29]
+    - paragraph [ref=e30]: "Target: Ch16"
+    - img [ref=e32]
+  - generic [ref=e33]:
+    - heading "7. Governance Paradigm Shift" [level=3] [ref=e34]
+    - paragraph [ref=e35]: "Target: Ch7"
+    - img [ref=e37]
+  - generic [ref=e38]:
+    - heading "8. Evidence Visibility" [level=3] [ref=e39]
+    - paragraph [ref=e40]: "Target: Ch7-8"
+    - img [ref=e42]

@@ -1,0 +1,58 @@
+- generic [ref=e4]:
+  - generic [ref=e6]:
+    - button "Bookmark" [ref=e7]:
+      - img [ref=e8]
+      - text: Bookmark
+    - button "Search" [ref=e10]:
+      - img [ref=e11]
+      - text: Search
+    - button "TOC" [ref=e14]:
+      - img [ref=e15]
+      - text: TOC
+    - button "Media" [ref=e16]:
+      - img [ref=e17]
+      - text: Media
+  - generic [ref=e23]:
+    - generic [ref=e26]:
+      - paragraph [ref=e28]: "16"
+      - generic [ref=e29]:
+        - paragraph [ref=e30]: If those questions reveal recurring fragmentation, then the government does not have an AI capability problem. It has a coherence problem.
+        - paragraph [ref=e31]
+        - paragraph [ref=e32]: Empirical evidence increasingly supports this diagnosis. The Council on Foreign Relations documented in 2025 that the U.S. Department of Justice alone operated 240 AI systems across roughly 100 use cases, with fewer than 5 percent deployed department-wide and nearly 70 percent confined to a single bureau.
+        - paragraph [ref=e33]
+        - paragraph [ref=e34]: Deloitte’s Government Trends 2025 reported that only 1 percent of government respondents had scaled generative AI access to 60 percent or more of their workforce. In the Gulf, McKinsey’s 2025 survey found that 84 percent of organizations had adopted AI in some form, but only 31 percent had scaled beyond pilots and just 11 percent attributed 5 percent or more of earnings to AI. The problem, in other words, is usually not lack of experimentation. It is failure to connect experimentation to an operating model.
+        - paragraph [ref=e35]
+        - paragraph [ref=e36]: The solution is not to ban local intelligence. Ministries and agencies still need specialized tools. The solution is to build a layer that allows those tools to operate within governed shared context. In practice, that is how government distinguishes what is locally relevant from what is systemically important.
+        - paragraph [ref=e37]
+        - paragraph [ref=e38]: Saudi public institutions already have many dashboards. What they need is an intelligence environment.
+        - paragraph [ref=e39]
+        - paragraph [ref=e40]: "Once leaders understand the intelligent silo, they stop treating AI fragmentation as an accident. They begin to see it as the default result of unmanaged adoption. And once they see that, a more disciplined question becomes possible: what must be built so that intelligence becomes shared rather than scattered?"
+        - paragraph [ref=e41]
+        - paragraph [ref=e42]: One useful way to explain this to senior officials is through navigation. A department-level AI tool is like the dashboard in a government vehicle. It tells you fuel level, speed, local alerts, and engine condition. That matters.
+      - generic [ref=e43]:
+        - img [ref=e44]
+        - paragraph [ref=e45]: End of Chapter Two
+      - img [ref=e47]
+      - paragraph [ref=e48]: NATIONAL AI OPERATING SYSTEM
+      - paragraph [ref=e49]: THE RISE OF THE INTELLIGENT SILO
+    - generic:
+      - paragraph: CHAPTER 2
+      - paragraph: THE RISE OF THE INTELLIGENT SILO
+      - paragraph: NATIONAL AI OPERATING SYSTEM
+      - paragraph: "16"
+  - generic [ref=e51]:
+    - button "Prev" [ref=e52]:
+      - img [ref=e53]
+      - text: Prev
+    - button "Settings" [ref=e55]:
+      - img [ref=e56]
+      - text: Settings
+    - button "Listen" [ref=e59]:
+      - img [ref=e60]
+      - text: Listen
+    - button "Engage" [ref=e62]:
+      - img [ref=e63]
+      - text: Engage
+    - button "Next" [ref=e68]:
+      - text: Next
+      - img [ref=e69]

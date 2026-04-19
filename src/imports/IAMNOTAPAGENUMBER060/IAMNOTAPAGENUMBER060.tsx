@@ -71,7 +71,7 @@ export default function P56Ch11P() {
     <div className="bg-[#f8f9fa] relative size-full" data-name="P56 Ch11 p3">
       <div className="relative size-full">
         <div className="absolute bg-[rgba(17,24,39,0.15)] h-px left-[40px] top-[30px] w-[340px]" data-name="Rectangle" />
-        <div className="absolute font-['Inria_Serif:Regular',sans-serif] leading-[0] left-[40px] not-italic text-[#111827] text-[10px] top-[254px] w-[340px] whitespace-pre-wrap">
+        <div className="absolute font-['Inria_Serif:Regular',sans-serif] leading-[0] left-[40px] not-italic text-[#000000] text-[10px] top-[254px] w-[340px] whitespace-pre-wrap">
           <p className="leading-[13px] mb-0">Compounding intelligence also improves resilience. During crisis or rapid change, the public sector often struggles because relationships between systems and responsibilities are not sufficiently visible. A shared intelligence environment can shorten the time between signal and interpretation. It can help new leaders inherit context more quickly. It can make institutional response less dependent on a few experienced individuals.</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
           <p className="mb-0">
@@ -86,7 +86,7 @@ export default function P56Ch11P() {
         <div className="absolute h-0 left-[40px] top-[567px] w-[340px]" data-name="Footer Divider">
           <div className="absolute inset-[-1px_0_0_0]">
             <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 340 1">
-              <line id="Footer Divider" stroke="var(--stroke-0, #111827)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} x2="340" y1="0.5" y2="0.5" />
+              <line id="Footer Divider" stroke="var(--stroke-0, #000000)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} x2="340" y1="0.5" y2="0.5" />
             </svg>
           </div>
         </div>

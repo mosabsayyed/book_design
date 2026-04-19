@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 334 200" fill="none">
+  <style>
+    text { font-family: 'Inter', 'Helvetica Neue', sans-serif; }
+    .step-label { font-size: 5.5px; font-weight: 700; fill: white; }
+    .step-desc { font-size: 4.8px; font-weight: 400; fill: #5a7898; }
+    .step-num { font-size: 4.5px; font-weight: 700; fill: white; opacity: 0.6; }
+    .title { font-size: 6px; font-weight: 700; fill: #1e3455; letter-spacing: 0.8px; }
+    .subtitle { font-size: 4.5px; font-weight: 400; fill: #5a7898; }
+    .callout { font-size: 5px; font-weight: 600; fill: #1e3455; }
+    .arrow-label { font-size: 4.2px; font-weight: 700; fill: #1e3455; }
+  </style>
+
+  <!-- Title -->
+  <text x="167" y="14" text-anchor="middle" class="title">LOCK-IN ESCALATION LADDER</text>
+  <text x="167" y="23" text-anchor="middle" class="subtitle">Each layer of lock-in reinforces the next, making correction progressively harder</text>
+
+  <!-- Step 1 - Semantic Lock-In -->
+  <rect x="18" y="155" width="50" height="35" rx="2" fill="#1e3455"/>
+  <text x="43" y="168" text-anchor="middle" class="step-label">Semantic</text>
+  <text x="43" y="175" text-anchor="middle" class="step-label">Lock-In</text>
+  <text x="43" y="184" text-anchor="middle" class="step-num">Step 1</text>
+  <text x="43" y="197" text-anchor="middle" class="step-desc">Systems define own terms</text>
+
+  <!-- Step 2 - Vendor Lock-In -->
+  <rect x="78" y="135" width="50" height="55" rx="2" fill="#2c4766"/>
+  <text x="103" y="153" text-anchor="middle" class="step-label">Vendor</text>
+  <text x="103" y="160" text-anchor="middle" class="step-label">Lock-In</text>
+  <text x="103" y="169" text-anchor="middle" class="step-num">Step 2</text>
+  <text x="103" y="197" text-anchor="middle" class="step-desc">Teams trapped in stacks</text>
+
+  <!-- Step 3 - Workflow Lock-In -->
+  <rect x="138" y="115" width="50" height="75" rx="2" fill="#3f5c7a"/>
+  <text x="163" y="138" text-anchor="middle" class="step-label">Workflow</text>
+  <text x="163" y="145" text-anchor="middle" class="step-label">Lock-In</text>
+  <text x="163" y="154" text-anchor="middle" class="step-num">Step 3</text>
+  <text x="163" y="197" text-anchor="middle" class="step-desc">Routines built around silos</text>
+
+  <!-- Step 4 - Credibility Lock-In -->
+  <rect x="198" y="95" width="50" height="95" rx="2" fill="#5a7898"/>
+  <text x="223" y="123" text-anchor="middle" class="step-label">Credibility</text>
+  <text x="223" y="130" text-anchor="middle" class="step-label">Lock-In</text>
+  <text x="223" y="139" text-anchor="middle" class="step-num">Step 4</text>
+  <text x="223" y="197" text-anchor="middle" class="step-desc">Teams defend their tools</text>
+
+  <!-- Step 5 - Resource Lock-In -->
+  <rect x="258" y="75" width="58" height="115" rx="2" fill="#728eaa"/>
+  <text x="287" y="108" text-anchor="middle" class="step-label">Resource</text>
+  <text x="287" y="115" text-anchor="middle" class="step-label">Lock-In</text>
+  <text x="287" y="124" text-anchor="middle" class="step-num">Step 5</text>
+  <text x="287" y="197" text-anchor="middle" class="step-desc">Sunk costs block change</text>
+
+  <!-- Ascending arrow line -->
+  <line x1="18" y1="72" x2="316" y2="72" stroke="#1e3455" stroke-width="0.8"/>
+  <polygon points="316,72 310,69 310,75" fill="#1e3455"/>
+
+  <!-- Arrow labels -->
+  <text x="30" y="68" class="arrow-label">Month 1-6</text>
+  <text x="265" y="68" class="arrow-label">Year 2-3+</text>
+  <text x="303" y="68" class="subtitle">Time</text>
+
+  <!-- Bottom callout -->
+  <rect x="18" y="32" width="298" height="18" rx="3" fill="none" stroke="#d4af37" stroke-width="0.8"/>
+  <text x="167" y="43" text-anchor="middle" class="callout">Early AI pilots were forgettable. Operational AI becomes infrastructure.</text>
+</svg>

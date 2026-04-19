@@ -1,0 +1,53 @@
+- generic [ref=e4]:
+  - generic [ref=e6]:
+    - button "Bookmark" [ref=e7]:
+      - img [ref=e8]
+      - text: Bookmark
+    - button "Search" [ref=e10]:
+      - img [ref=e11]
+      - text: Search
+    - button "TOC" [ref=e14]:
+      - img [ref=e15]
+      - text: TOC
+    - button "Media" [ref=e16]:
+      - img [ref=e17]
+      - text: Media
+  - generic [ref=e23]:
+    - generic [ref=e26]:
+      - generic [ref=e28]:
+        - paragraph [ref=e29]: Several implementation mistakes should be avoided. Building a national architecture with no immediate operational use creates an abstract program that loses momentum. Allowing each early use case to invent its own semantics produces visible progress but structural regression. Underinvesting in governance because it seems to slow innovation is a particularly damaging error — in public-sector AI, weak governance slows scale far more than strong governance ever will. Confusing access to data with access to meaning produces raw integration without shared intelligence. And neglecting user experience means even strong architecture will fail if real officials cannot use it in the flow of work.
+        - paragraph [ref=e30]
+        - paragraph [ref=e31]: The most practical roadmap is one that is modest in early scope and expansive in long-term consequence. It does not try to transform all of government in one move. It proves the value of shared context in one real workflow, then makes that proof reusable. Each stage should leave behind assets that the next stage can inherit. Each use case should widen institutional confidence. Each integration should strengthen the common model. Each policy rule should make future adoption safer.
+        - paragraph [ref=e32]
+        - paragraph [ref=e33]: "Over time, what begins as a few connected use cases can become a coherent state capability. That is the true objective of the roadmap: not just to deploy AI, but to shape the conditions under which AI becomes governable, interoperable, and cumulatively valuable across government."
+      - generic [ref=e35]:
+        - paragraph [ref=e36]: "\"The most practical roadmap is modest in early scope and expansive in long-term consequence — not transforming all of government in one move, but proving value in one real workflow.\""
+        - paragraph [ref=e37]: Guided Acceleration
+      - paragraph [ref=e38]: "64"
+      - generic [ref=e39]:
+        - img [ref=e40]
+        - paragraph [ref=e41]: End of Chapter Twelve
+      - img [ref=e43]
+      - paragraph [ref=e44]: NATIONAL AI OPERATING SYSTEM
+      - paragraph [ref=e45]: "GUIDED ACCELERATION: FIVE PHASES TO NATIONAL CAPABILITY"
+    - generic:
+      - paragraph: CHAPTER 12
+      - paragraph: "GUIDED ACCELERATION: FIVE PHASES"
+      - paragraph: NATIONAL AI OPERATING SYSTEM
+      - paragraph: "64"
+  - generic [ref=e47]:
+    - button "Prev" [ref=e48]:
+      - img [ref=e49]
+      - text: Prev
+    - button "Settings" [ref=e51]:
+      - img [ref=e52]
+      - text: Settings
+    - button "Listen" [ref=e55]:
+      - img [ref=e56]
+      - text: Listen
+    - button "Engage" [ref=e58]:
+      - img [ref=e59]
+      - text: Engage
+    - button "Next" [ref=e64]:
+      - text: Next
+      - img [ref=e65]
