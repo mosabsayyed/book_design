@@ -112,8 +112,8 @@ import { videoContentData } from "./data/videoContent";
 import { FigureGallery } from "./components/diagrams/FigureGallery";
 import { FIGURE_PAGE_INDICES, FIGURE_BOUNDS, EXTRA_ZOOMABLE_IMAGES, EXTRA_ZOOM_PAGE_INDICES, getFigureForPage } from "./data/figureMetadata";
 import type { FigureMetadata } from "./data/figureMetadata";
-import { TableOfContents } from "./components/navigation/TableOfContents";
-import { BookmarksPanel } from "./components/navigation/BookmarksPanel";
+import { ContentsPanel } from "./components/navigation/ContentsPanel";
+import { NotebookPanel } from "./components/engagement/NotebookPanel";
 import { SearchModal } from "./components/navigation/SearchModal";
 import {
   Dialog,
@@ -132,12 +132,10 @@ import { useReadingSettings } from "./hooks/useReadingSettings";
 import { SearchService } from "./services/searchService";
 import { highlightService } from "./services/highlightService";
 import { noteService } from "./services/noteService";
-import { Highlighter, StickyNote, Palette, Eye, X, Type, AlignJustify, Baseline, BookOpen, Layers, Volume2, VolumeX, PlayCircle } from "lucide-react";
+import { Highlighter, StickyNote, Palette, Eye, X, Type, AlignJustify, Baseline, BookOpen, Layers, Volume2, VolumeX, PlayCircle, Sun, Moon, Coffee, ZoomIn, Accessibility } from "lucide-react";
 import { HighlightLayer } from "./components/engagement/HighlightLayer";
 import { NoteEditor } from "./components/engagement/NoteEditor";
-import { NotesPanel } from "./components/engagement/NotesPanel";
 
-import { ManagementDashboard } from "./components/engagement/ManagementDashboard";
 import { ExportModal } from "./components/engagement/ExportModal";
 import type { Highlight as HighlightItem, Note as NoteItem } from "./types/engagement";
 
@@ -405,11 +403,11 @@ export default function App() {
     setIsDragging(false);
   };
 
-  const [isNotesOpen, setIsNotesOpen] = useState(false);
   const [isDashboardOpen, setIsDashboardOpen] = useState(false);
-  const [activeLeftPanel, setActiveLeftPanel] = useState<"theme" | "size" | "line" | "font" | "mode" | null>(null);
+  const [isAppearanceOpen, setIsAppearanceOpen] = useState(false);
   const [isExportOpen, setIsExportOpen] = useState(false);
   const [ttsPlaying, setTtsPlaying] = useState(false);
+  const [isAccessibilityOpen, setIsAccessibilityOpen] = useState(false);
 
   // Cancel TTS when the page changes
   useEffect(() => {
@@ -540,15 +538,14 @@ export default function App() {
           currentPage={currentPage}
           totalPages={pages.length}
           isBookmarked={state.bookmarks.includes(currentPage)}
-          hasFigure={hasFigure}
           onNext={nextPage}
           onPrev={prevPage}
-          onOpenToc={() => setIsTocOpen(true)}
+          onOpenContents={() => setIsTocOpen(true)}
           onOpenSearch={() => setIsSearchOpen(true)}
-          onOpenGoTo={handleGoTo}
           onToggleBookmark={() => toggleBookmark(currentPage)}
-          onOpenFigures={() => setIsFiguresOpen(true)}
-          onZoomFigure={() => setViewerFigure(currentFigure ?? { number: 0, title: currentPageEntry.name.replace(/ - Page \d+$/i, "").replace(/ \(\d+\/\d+\)$/i, ""), caption: "", pageIndex: currentPage, pageName: currentPageEntry.name })}
+          onOpenAppearance={() => setIsAppearanceOpen(!isAppearanceOpen)}
+          onOpenAccessibility={() => setIsAccessibilityOpen(!isAccessibilityOpen)}
+          onOpenNotebook={() => setIsDashboardOpen(true)}
         />
 
         {/* Book page + floating sidebar buttons */}
@@ -605,6 +602,21 @@ export default function App() {
               </div>
             )}
           </div>
+
+          {/* Floating Video Watch Button */}
+          {currentVideo && (
+            <div className="absolute top-[88px] right-4 z-50">
+              <button
+                type="button"
+                onClick={(e) => { e.stopPropagation(); setViewerVideo(currentVideo); }}
+                className="flex items-center gap-1.5 rounded-full bg-black/60 px-3 py-1.5 text-[#d4af37] shadow-xl backdrop-blur-md transition-all hover:bg-black/80 hover:scale-105"
+                title="Watch Video"
+              >
+                <PlayCircle className="h-4 w-4" />
+                <span className="text-[10px] font-bold uppercase tracking-wider">Watch</span>
+              </button>
+            </div>
+          )}
 
           {shouldShowGlobalChrome(currentPageEntry) && (
             <>
@@ -685,310 +697,259 @@ export default function App() {
             </div>
           )}
         </div>
-        {/* end page container */}
-
-        {/* Floating sidebar — top-right: Marks + Notes */}
-        <div className="absolute right-[-46px] top-0 flex flex-col gap-1.5">
-          <button
-            type="button"
-            onClick={() => setIsDashboardOpen(true)}
-            className="flex w-[38px] flex-col items-center gap-0.5 rounded-lg bg-[#111827] px-1 py-2.5 shadow-[0_4px_16px_rgba(0,0,0,0.5)] transition-all hover:bg-[#27375A]"
-            title="Highlights dashboard"
-          >
-            <Highlighter className="h-3.5 w-3.5 text-[#6883ac]" />
-            <span className="text-center text-[7px] font-bold uppercase leading-none tracking-wide text-[#6883ac]" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
-              Marks
-            </span>
-            {highlights.length > 0 && (
-              <span className="flex h-4 w-4 items-center justify-center rounded-full bg-[#6883ac] text-[7px] font-bold text-white leading-none">
-                {highlights.length}
-              </span>
-            )}
-          </button>
-          <button
-            type="button"
-            onClick={() => setIsNotesOpen(true)}
-            className="flex w-[38px] flex-col items-center gap-0.5 rounded-lg bg-[#111827] px-1 py-2.5 shadow-[0_4px_16px_rgba(0,0,0,0.5)] transition-all hover:bg-[#27375A]"
-            title="Reading notes"
-          >
-            <StickyNote className="h-3.5 w-3.5 text-[#6883ac]" />
-            <span className="text-center text-[7px] font-bold uppercase leading-none tracking-wide text-[#6883ac]" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
-              Notes
-            </span>
-            {notes.length > 0 && (
-              <span className="flex h-4 w-4 items-center justify-center rounded-full bg-[#6883ac] text-[7px] font-bold text-white leading-none">
-                {notes.length}
-              </span>
-            )}
-          </button>
-          {/* Watch video — only shown when this page has an associated video */}
-          {currentVideo && (
-            <button
-              type="button"
-              onClick={() => setViewerVideo(currentVideo)}
-              className="flex w-[38px] flex-col items-center gap-0.5 rounded-lg bg-[#111827] px-1 py-2.5 shadow-[0_4px_16px_rgba(0,0,0,0.5)] transition-all hover:bg-[#27375A]"
-              title={`Watch: ${currentVideo.title}`}
-            >
-              <PlayCircle className="h-3.5 w-3.5 text-[#d4af37]" />
-              <span className="text-center text-[7px] font-bold uppercase leading-none tracking-wide text-[#d4af37]" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
-                Watch
-              </span>
-            </button>
-          )}
-        </div>
-
-        {/* Left floating icons — all reading controls */}
-        <div className="absolute left-[-46px] top-0 flex flex-col gap-1">
-          {([
-            { id: "theme" as const, icon: <Palette className="h-3.5 w-3.5 text-[#6883ac]" />, label: "Theme", active: settings.theme !== "light" },
-            { id: "size" as const, icon: <Type className="h-3.5 w-3.5 text-[#6883ac]" />, label: "Size", active: settings.fontSize !== 100 },
-            { id: "line" as const, icon: <AlignJustify className="h-3.5 w-3.5 text-[#6883ac]" />, label: "Line", active: settings.lineHeight !== "normal" },
-            { id: "font" as const, icon: <Baseline className="h-3.5 w-3.5 text-[#6883ac]" />, label: "Font", active: settings.fontFamily !== "original" },
-            { id: "mode" as const, icon: <Layers className="h-3.5 w-3.5 text-[#6883ac]" />, label: "Mode", active: settings.readingMode !== "normal" },
-          ]).map(({ id, icon, label, active: isActive }) => (
-            <button
-              key={id}
-              type="button"
-              onClick={() => setActiveLeftPanel(activeLeftPanel === id ? null : id)}
-              className={`flex w-[38px] flex-col items-center gap-0.5 rounded-lg px-1 py-2 transition-all shadow-[0_4px_16px_rgba(0,0,0,0.5)] ${
-                activeLeftPanel === id
-                  ? "bg-[#27375A] ring-1 ring-[#6883ac]"
-                  : "bg-[#111827] hover:bg-[#27375A]"
-              }`}
-            >
-              {icon}
-              <span className="text-center text-[7px] font-bold uppercase leading-none tracking-wide text-[#6883ac]" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
-                {label}
-              </span>
-              {isActive && activeLeftPanel !== id && (
-                <span className="h-1 w-1 rounded-full bg-[#6883ac]" />
-              )}
-            </button>
-          ))}
-          {/* High contrast — direct toggle */}
-          <button
-            type="button"
-            onClick={() => updateSettings({ accessibility: { ...settings.accessibility, highContrast: !settings.accessibility.highContrast } })}
-            className={`flex w-[38px] flex-col items-center gap-0.5 rounded-lg px-1 py-2 shadow-[0_4px_16px_rgba(0,0,0,0.5)] transition-all ${
-              settings.accessibility.highContrast ? "bg-[#27375A] ring-1 ring-[#6883ac]" : "bg-[#111827] hover:bg-[#27375A]"
-            }`}
-            title="High contrast"
-          >
-            <Eye className="h-3.5 w-3.5 text-[#6883ac]" />
-            <span className="text-center text-[7px] font-bold uppercase leading-none tracking-wide text-[#6883ac]" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>View</span>
-          </button>
-          {/* TTS — read page aloud */}
-          <button
-            type="button"
-            onClick={toggleTts}
-            className={`flex w-[38px] flex-col items-center gap-0.5 rounded-lg px-1 py-2 shadow-[0_4px_16px_rgba(0,0,0,0.5)] transition-all ${
-              ttsPlaying ? "bg-[#27375A] ring-1 ring-[#6883ac]" : "bg-[#111827] hover:bg-[#27375A]"
-            }`}
-            title={ttsPlaying ? "Stop reading" : "Read page aloud"}
-          >
-            {ttsPlaying
-              ? <VolumeX className="h-3.5 w-3.5 text-[#6883ac]" />
-              : <Volume2 className="h-3.5 w-3.5 text-[#6883ac]" />}
-            <span className="text-center text-[7px] font-bold uppercase leading-none tracking-wide text-[#6883ac]" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>Read</span>
-          </button>
-        </div>
-
-        {/* Click-outside backdrop */}
-        {activeLeftPanel && (
-          <div className="absolute inset-0 z-40" onClick={() => setActiveLeftPanel(null)} />
+        {/* end         {/* Click-outside backdrop */}
+        {isAppearanceOpen && (
+          <div className="absolute inset-0 z-40" onClick={() => setIsAppearanceOpen(false)} />
         )}
 
-        {/* Inline panel — overlays left portion of book */}
-        {activeLeftPanel && (
+        {/* Unified Appearance Panel */}
+        {isAppearanceOpen && (
           <div
-            className="absolute left-0 top-0 h-full z-50 flex flex-col overflow-y-auto"
-            style={{ width: 100, background: "rgba(17,24,39,0.97)", backdropFilter: "blur(10px)", borderRight: "1px solid rgba(104,131,172,0.15)" }}
+            className="absolute left-0 top-0 h-full z-50 flex flex-col overflow-hidden shadow-2xl"
+            style={{ width: 140, background: "rgba(17,24,39,0.97)", backdropFilter: "blur(10px)", borderRight: "1px solid rgba(104,131,172,0.15)" }}
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="flex shrink-0 items-center justify-between px-2.5 pt-3 pb-2">
-              <span className="text-[8px] font-bold uppercase tracking-[0.12em] text-[#6883ac]" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
-                {activeLeftPanel === "theme" && "THEME"}
-                {activeLeftPanel === "size" && "FONT SIZE"}
-                {activeLeftPanel === "line" && "LINE HEIGHT"}
-                {activeLeftPanel === "font" && "FONT"}
-                {activeLeftPanel === "mode" && "MODE"}
+            <div className="flex shrink-0 items-center justify-between px-2.5 pt-3 pb-2 mb-2">
+              <span className="text-[9px] font-bold uppercase tracking-[0.12em] text-[#6883ac]" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
+                Display
               </span>
-              <button type="button" onClick={() => setActiveLeftPanel(null)} className="text-[#4a5568] hover:text-[#8ca0bc] transition-colors">
+              <button type="button" onClick={() => setIsAppearanceOpen(false)} className="text-[#4a5568] hover:text-[#8ca0bc] transition-colors">
                 <X className="h-3 w-3" />
               </button>
             </div>
 
-            <div className="flex flex-col gap-1.5 px-2 pb-4">
-              {activeLeftPanel === "theme" && (["light", "dark", "sepia"] as const).map((t) => (
-                <button key={t} type="button"
-                  onClick={() => { updateSettings({ theme: t }); setActiveLeftPanel(null); }}
-                  className={`w-full rounded px-2 py-2 text-left text-[9px] font-bold uppercase tracking-wide transition-all ${
-                    settings.theme === t ? "bg-[#27375A] text-white ring-1 ring-[#6883ac]" : "bg-[#1a2b3c] text-[#8ca0bc] hover:bg-[#27375A] hover:text-white"
-                  }`}
-                  style={{ fontFamily: "'Space Grotesk', sans-serif" }}
-                >
-                  {t === "light" ? "☀ Light" : t === "dark" ? "◑ Dark" : "▤ Sepia"}
-                </button>
-              ))}
+            <div className="flex flex-col gap-3 px-2 pb-2">
+              
+              {/* Theme Settings */}
+              <div className="flex flex-col gap-1">
+                <span className="text-[7px] font-bold uppercase tracking-widest text-[#4a5568] px-1" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>Theme</span>
+                <div className="flex gap-1">
+                  {(["light", "sepia", "dark"] as const).map((t) => (
+                    <button key={t} type="button"
+                      onClick={() => updateSettings({ theme: t })}
+                      className={`flex-1 rounded py-1.5 flex justify-center items-center transition-all ${
+                        settings.theme === t ? "bg-[#27375A] text-white ring-1 ring-[#6883ac]" : "bg-[#1a2b3c] text-[#8ca0bc] hover:bg-[#27375A] hover:text-white"
+                      }`}
+                      title={t === "light" ? "Light Mode" : t === "sepia" ? "Sepia" : "Dark Mode"}
+                    >
+                      {t === "light" ? <Sun className="h-3 w-3"/> : t === "sepia" ? <Coffee className="h-3 w-3 text-[#d1b06b]"/> : <Moon className="h-3 w-3"/>}
+                    </button>
+                  ))}
+                </div>
+              </div>
 
-              {activeLeftPanel === "size" && ([80, 90, 100, 110, 120, 130] as const).map((n) => (
-                <button key={n} type="button"
-                  onClick={() => { updateSettings({ fontSize: n }); setActiveLeftPanel(null); }}
-                  className={`w-full rounded px-2 py-2 text-left text-[9px] font-bold tracking-wide transition-all ${
-                    settings.fontSize === n ? "bg-[#27375A] text-white ring-1 ring-[#6883ac]" : "bg-[#1a2b3c] text-[#8ca0bc] hover:bg-[#27375A] hover:text-white"
-                  }`}
-                  style={{ fontFamily: "'Space Grotesk', sans-serif" }}
-                >
-                  {n}%
-                </button>
-              ))}
+              {/* Font Size */}
+              <div className="flex flex-col gap-1">
+                <span className="text-[7px] font-bold uppercase tracking-widest text-[#4a5568] px-1" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>Text Size</span>
+                <div className="grid grid-cols-3 gap-1">
+                  {([80, 90, 100, 110, 120, 130] as const).map((n) => (
+                    <button key={n} type="button"
+                      onClick={() => updateSettings({ fontSize: n })}
+                      className={`rounded px-1 py-1 text-center text-[9px] font-bold tracking-wide transition-all ${
+                        settings.fontSize === n ? "bg-[#27375A] text-white ring-1 ring-[#6883ac]" : "bg-[#1a2b3c] text-[#8ca0bc] hover:bg-[#27375A] hover:text-white"
+                      }`}
+                      style={{ fontFamily: "'Space Grotesk', sans-serif" }}
+                    >
+                      {n}%
+                    </button>
+                  ))}
+                </div>
+              </div>
 
-              {activeLeftPanel === "line" && (["normal", "relaxed", "spacious"] as const).map((l) => (
-                <button key={l} type="button"
-                  onClick={() => { updateSettings({ lineHeight: l }); setActiveLeftPanel(null); }}
-                  className={`w-full rounded px-2 py-2 text-left text-[9px] font-bold uppercase tracking-wide transition-all ${
-                    settings.lineHeight === l ? "bg-[#27375A] text-white ring-1 ring-[#6883ac]" : "bg-[#1a2b3c] text-[#8ca0bc] hover:bg-[#27375A] hover:text-white"
-                  }`}
-                  style={{ fontFamily: "'Space Grotesk', sans-serif" }}
-                >
-                  {l}
-                </button>
-              ))}
+              {/* Layout Base */}
+              <div className="flex flex-col gap-1">
+                <span className="text-[7px] font-bold uppercase tracking-widest text-[#4a5568] px-1" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>Layout</span>
+                <div className="flex flex-col gap-1">
+                  <div className="flex gap-1" title="Line Height">
+                    {(["normal", "relaxed", "spacious"] as const).map((l, index) => (
+                      <button key={l} type="button"
+                        onClick={() => updateSettings({ lineHeight: l })}
+                        className={`flex-1 rounded py-1 flex justify-center items-center transition-all ${
+                          settings.lineHeight === l ? "bg-[#27375A] text-white ring-1 ring-[#6883ac]" : "bg-[#1a2b3c] text-[#8ca0bc] hover:bg-[#27375A] hover:text-white"
+                        }`}
+                      >
+                       <AlignJustify className="h-3 w-3" style={{ transform: index === 1 ? 'scaleY(1.2)' : index === 2 ? 'scaleY(1.5)' : 'scaleY(1)'}} />
+                      </button>
+                    ))}
+                  </div>
+                  <div className="flex gap-1" title="Font Family">
+                   {(["original", "sans", "serif"] as const).map((f) => (
+                      <button key={f} type="button"
+                        onClick={() => updateSettings({ fontFamily: f })}
+                        className={`flex-1 rounded px-1 py-1 text-center text-[8px] font-bold uppercase tracking-wide transition-all ${
+                          settings.fontFamily === f ? "bg-[#27375A] text-white ring-1 ring-[#6883ac]" : "bg-[#1a2b3c] text-[#8ca0bc] hover:bg-[#27375A] hover:text-white"
+                        }`}
+                        style={{ fontFamily: "'Space Grotesk', sans-serif" }}
+                      >
+                        {f === "original" ? "Orig" : f}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              </div>
 
-              {activeLeftPanel === "font" && (["original", "sans", "serif"] as const).map((f) => (
-                <button key={f} type="button"
-                  onClick={() => { updateSettings({ fontFamily: f }); setActiveLeftPanel(null); }}
-                  className={`w-full rounded px-2 py-2 text-left text-[9px] font-bold uppercase tracking-wide transition-all ${
-                    settings.fontFamily === f ? "bg-[#27375A] text-white ring-1 ring-[#6883ac]" : "bg-[#1a2b3c] text-[#8ca0bc] hover:bg-[#27375A] hover:text-white"
-                  }`}
-                  style={{ fontFamily: f === "sans" ? "'Inter', sans-serif" : f === "serif" ? "'Newsreader', serif" : "'Space Grotesk', sans-serif" }}
-                >
-                  {f}
-                </button>
-              ))}
+              {/* Modifier */}
+               <div className="flex flex-col gap-1 mb-2">
+                 <span className="text-[7px] font-bold uppercase tracking-widest text-[#4a5568] px-1" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>Modifiers</span>
+                 <div className="grid grid-cols-2 gap-1 mb-1">
+                  {(["normal", "zen", "study"] as const).map((m) => (
+                    <button key={m} type="button"
+                      onClick={() => updateSettings({ readingMode: m })}
+                      className={`rounded px-1 py-1.5 text-center text-[8px] font-bold uppercase tracking-wide transition-all ${
+                        settings.readingMode === m ? "bg-[#27375A] text-white ring-1 ring-[#6883ac]" : "bg-[#1a2b3c] text-[#8ca0bc] hover:bg-[#27375A] hover:text-white"
+                      }`}
+                      style={{ fontFamily: "'Space Grotesk', sans-serif" }}
+                    >
+                      {m}
+                    </button>
+                  ))}
+                </div>
+              </div>
 
-              {activeLeftPanel === "mode" && (["normal", "zen", "study"] as const).map((m) => (
-                <button key={m} type="button"
-                  onClick={() => { updateSettings({ readingMode: m }); setActiveLeftPanel(null); }}
-                  className={`w-full rounded px-2 py-2 text-left text-[9px] font-bold uppercase tracking-wide transition-all ${
-                    settings.readingMode === m ? "bg-[#27375A] text-white ring-1 ring-[#6883ac]" : "bg-[#1a2b3c] text-[#8ca0bc] hover:bg-[#27375A] hover:text-white"
-                  }`}
-                  style={{ fontFamily: "'Space Grotesk', sans-serif" }}
-                >
-                  {m === "normal" ? "Normal" : m === "zen" ? "Zen" : "Study"}
-                </button>
-              ))}
             </div>
           </div>
+        )}
+
+        {/* Accessibility Panel (Aids) */}
+        {isAccessibilityOpen && (
+          <div
+            className="absolute left-0 top-0 h-full z-50 flex flex-col overflow-hidden shadow-2xl"
+            style={{ width: 140, background: "rgba(17,24,39,0.97)", backdropFilter: "blur(10px)", borderRight: "1px solid rgba(104,131,172,0.15)" }}
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="flex shrink-0 items-center justify-between px-2.5 pt-3 pb-2 mb-2">
+              <span className="text-[9px] font-bold uppercase tracking-[0.12em] text-[#6883ac]" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
+                Aids
+              </span>
+              <button type="button" onClick={() => setIsAccessibilityOpen(false)} className="text-[#4a5568] hover:text-[#8ca0bc] transition-colors">
+                <X className="h-3 w-3" />
+              </button>
+            </div>
+            <div className="flex flex-col gap-2 px-2 pb-2">
+              <button onClick={() => { setViewerFigure(currentFigure ?? { number: 0, title: currentPageEntry.name.replace(/ - Page \d+$/i, "").replace(/ \(\d+\/\d+\)$/i, ""), caption: "", pageIndex: currentPage, pageName: currentPageEntry.name }); setIsAccessibilityOpen(false); }} className="w-full rounded px-2 py-2 flex items-center justify-start gap-2 bg-[#1a2b3c] text-[#8ca0bc] hover:bg-[#27375A] hover:text-white transition-all text-[9px] font-bold uppercase tracking-wide">
+                  <ZoomIn className="h-3.5 w-3.5" />
+                  Magnify Page
+              </button>
+              <button onClick={() => { toggleTts(); setIsAccessibilityOpen(false); }} className={`w-full rounded px-2 py-2 flex items-center justify-start gap-2 transition-all text-[9px] font-bold uppercase tracking-wide ${ttsPlaying ? "bg-[#d4af37] text-black" : "bg-[#1a2b3c] text-[#8ca0bc] hover:bg-[#27375A] hover:text-white"}`}>
+                  {ttsPlaying ? <VolumeX className="h-3.5 w-3.5" /> : <Volume2 className="h-3.5 w-3.5" />}
+                  {ttsPlaying ? "Stop Audio" : "Read Aloud"}
+              </button>
+              <button onClick={() => updateSettings({ accessibility: { ...settings.accessibility, highContrast: !settings.accessibility.highContrast } })} className={`w-full rounded px-2 py-2 flex items-center justify-start gap-2 transition-all text-[9px] font-bold uppercase tracking-wide ${settings.accessibility.highContrast ? "bg-[#27375A] text-white ring-1 ring-[#6883ac]" : "bg-[#1a2b3c] text-[#8ca0bc] hover:bg-[#27375A] hover:text-white" }`}>
+                  <Eye className="h-3.5 w-3.5" />
+                  High Contrast
+              </button>
+            </div>
+          </div>
+        )}
+        {/* Phase 4: Unified Contents Panel */}
+        {isTocOpen && (
+          <div
+            className="absolute left-0 top-0 h-full w-full z-50 flex flex-col overflow-hidden shadow-2xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <ContentsPanel
+              tocItems={tocItems}
+              currentPage={currentPage}
+              onNavigate={(pageIndex) => {
+                goToPage(pageIndex);
+                setIsTocOpen(false);
+              }}
+              onViewFigure={(fig) => {
+                setViewerFigure(fig);
+                setIsTocOpen(false);
+              }}
+              onPlayVideo={(video) => {
+                setViewerVideo(video);
+                setIsTocOpen(false);
+              }}
+              onClose={() => setIsTocOpen(false)}
+            />
+          </div>
+        )}
+
+        {/* Search Panel */}
+        {isSearchOpen && (
+          <div
+            className="absolute left-0 top-0 h-full w-full z-50 flex flex-col overflow-hidden shadow-2xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <SearchModal
+              open={isSearchOpen}
+              onOpenChange={setIsSearchOpen}
+              query={searchQuery}
+              onQueryChange={setSearchQuery}
+              results={searchResults}
+              recentTerms={state.searchHistory}
+              onUseTerm={setSearchQuery}
+              onSelectResult={(result) => {
+                addSearchTerm(searchQuery);
+                goToPage(result.pageIndex);
+                setIsSearchOpen(false);
+              }}
+            />
+          </div>
+        )}
+
+        {/* Phase 5: Notebook Premium Panel */}
+        {isDashboardOpen && (
+          <div
+            className="absolute left-0 top-0 h-full w-full z-50 flex flex-col overflow-hidden shadow-2xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <NotebookPanel
+              bookmarks={state.bookmarks}
+              highlights={allHighlights}
+              notes={allNotes}
+              pageNames={pageNames}
+              currentPage={currentPage}
+              onNavigate={(pageIndex) => {
+                goToPage(pageIndex);
+                setIsDashboardOpen(false);
+              }}
+              onToggleBookmark={toggleBookmark}
+              onDeleteHighlight={removeHighlight}
+              onDeleteNote={removeNote}
+              onAddNote={() => {
+                setNoteEditorState({});
+                setIsDashboardOpen(false);
+              }}
+              onEditNote={(note) => {
+                setNoteEditorState({ existingNote: note });
+                setIsDashboardOpen(false);
+              }}
+              onClose={() => setIsDashboardOpen(false)}
+            />
+          </div>
+        )}
+
+        {/* Figure / image lightbox — opens when user clicks a figure or zoomable image */}
+        {figLightboxOpen && activeZoomBounds && (
+          <FigureLightbox
+            pageComponent={pages[currentPage].component}
+            bounds={activeZoomBounds}
+            figure={hasFigure ? currentFigure ?? undefined : undefined}
+            label={currentExtraZoom?.label}
+            onClose={() => setFigLightboxOpen(false)}
+          />
         )}
       </div>
       {/* end relative book wrapper */}
 
-        <BookNav
-          variant="bottom"
-          currentPage={currentPage}
-          totalPages={pages.length}
-          isBookmarked={state.bookmarks.includes(currentPage)}
-          hasFigure={hasFigure}
-          onNext={nextPage}
-          onPrev={prevPage}
-          onOpenToc={() => setIsTocOpen(true)}
-          onOpenSearch={() => setIsSearchOpen(true)}
-          onOpenGoTo={handleGoTo}
-          onToggleBookmark={() => toggleBookmark(currentPage)}
-          onOpenFigures={() => setIsFiguresOpen(true)}
-          onZoomFigure={() => setViewerFigure(currentFigure ?? { number: 0, title: currentPageEntry.name.replace(/ - Page \d+$/i, "").replace(/ \(\d+\/\d+\)$/i, ""), caption: "", pageIndex: currentPage, pageName: currentPageEntry.name })}
-        />
-      </div>
-
-      <Dialog open={isTocOpen} onOpenChange={setIsTocOpen}>
-        <DialogContent className="border-neutral-700 bg-neutral-900 text-neutral-100 !max-w-[360px] !rounded-xl gap-3 !p-0">
-          <DialogHeader className="px-4 pt-4 pb-0">
-            <DialogTitle className="text-[11px] font-bold tracking-widest text-neutral-400 uppercase">Contents</DialogTitle>
-          </DialogHeader>
-          <TableOfContents
-            tocItems={tocItems}
-            currentPage={currentPage}
-            onNavigate={(pageIndex) => {
-              goToPage(pageIndex);
-              setIsTocOpen(false);
-            }}
-          />
-        </DialogContent>
-      </Dialog>
-
-      <SearchModal
-        open={isSearchOpen}
-        onOpenChange={setIsSearchOpen}
-        query={searchQuery}
-        onQueryChange={setSearchQuery}
-        results={searchResults}
-        recentTerms={state.searchHistory}
-        onUseTerm={setSearchQuery}
-        onSelectResult={(result) => {
-          addSearchTerm(searchQuery);
-          goToPage(result.pageIndex);
-          setIsSearchOpen(false);
-        }}
+      <BookNav
+        variant="bottom"
+        currentPage={currentPage}
+        totalPages={pages.length}
+        isBookmarked={state.bookmarks.includes(currentPage)}
+        onNext={nextPage}
+        onPrev={prevPage}
+        onOpenContents={() => setIsTocOpen(true)}
+        onOpenSearch={() => setIsSearchOpen(true)}
+        onToggleBookmark={() => toggleBookmark(currentPage)}
+        onOpenAppearance={() => setIsAppearanceOpen(!isAppearanceOpen)}
+        onOpenAccessibility={() => setIsAccessibilityOpen(!isAccessibilityOpen)}
+        onOpenNotebook={() => setIsDashboardOpen(true)}
       />
-
-      <Dialog open={isBookmarksOpen} onOpenChange={setIsBookmarksOpen}>
-        <DialogContent className="border-neutral-700 bg-neutral-900 text-neutral-100 sm:max-w-xl">
-          <DialogHeader>
-            <DialogTitle>Bookmarks</DialogTitle>
-            <DialogDescription className="text-neutral-400">
-              Saved bookmarks are stored in your browser local storage.
-            </DialogDescription>
-          </DialogHeader>
-          <BookmarksPanel
-            bookmarks={state.bookmarks
-              .slice()
-              .sort((a, b) => a - b)
-              .map((pageIndex) => ({
-                pageIndex,
-                name: pages[pageIndex]?.name ?? `Page ${pageIndex + 1}`,
-              }))}
-            onNavigate={(pageIndex) => {
-              goToPage(pageIndex);
-              setIsBookmarksOpen(false);
-            }}
-            onRemove={toggleBookmark}
-          />
-        </DialogContent>
-      </Dialog>
-
-      {/* Media Gallery Dialog */}
-      <Dialog open={isFiguresOpen} onOpenChange={setIsFiguresOpen}>
-        <DialogContent className="border-neutral-700 bg-neutral-900 text-neutral-100 !max-w-[360px] !rounded-xl gap-3 !p-0">
-          <DialogHeader className="px-4 pt-4 pb-0">
-            <DialogTitle className="text-[11px] font-bold tracking-widest text-neutral-400 uppercase">Media</DialogTitle>
-          </DialogHeader>
-          <FigureGallery
-            onViewFigure={(fig) => {
-              setViewerFigure(fig);
-              setIsFiguresOpen(false);
-            }}
-            onNavigate={(pageIndex) => {
-              goToPage(pageIndex);
-            }}
-            onPlayVideo={(video) => {
-              setViewerVideo(video);
-            }}
-            onClose={() => setIsFiguresOpen(false)}
-          />
-        </DialogContent>
-      </Dialog>
-
-      {/* Figure / image lightbox — opens when user clicks a figure or zoomable image */}
-      {figLightboxOpen && activeZoomBounds && (
-        <FigureLightbox
-          pageComponent={pages[currentPage].component}
-          bounds={activeZoomBounds}
-          figure={hasFigure ? currentFigure ?? undefined : undefined}
-          label={currentExtraZoom?.label}
-          onClose={() => setFigLightboxOpen(false)}
-        />
-      )}
+      </div>
 
       {/* Figure Viewer (full-screen zoom/pan) */}
       {viewerFigure && (
@@ -1024,73 +985,6 @@ export default function App() {
           </div>
         </div>
       )}
-
-      {/* Phase 3: Notes Panel */}
-      <Dialog open={isNotesOpen} onOpenChange={setIsNotesOpen}>
-        <DialogContent className="border-[rgba(104,131,172,0.15)] bg-[#111827] text-[#e8edf4] sm:max-w-md max-h-[80vh] flex flex-col">
-          <DialogHeader className="shrink-0">
-            <DialogTitle className="text-[#e8edf4]">Notes</DialogTitle>
-            <DialogDescription className="text-[#8ca0bc]">
-              Your reading notes across all pages.
-            </DialogDescription>
-          </DialogHeader>
-          <div className="flex-1 overflow-hidden">
-            <NotesPanel
-              notes={allNotes}
-              pageNames={pageNames}
-              currentPage={currentPage}
-              onNavigate={(pageIndex) => {
-                goToPage(pageIndex);
-                setIsNotesOpen(false);
-              }}
-              onEdit={(note) => {
-                setNoteEditorState({ existingNote: note });
-                setIsNotesOpen(false);
-              }}
-              onDelete={removeNote}
-              onAddPageNote={() => {
-                setNoteEditorState({});
-                setIsNotesOpen(false);
-              }}
-              onClose={() => setIsNotesOpen(false)}
-            />
-          </div>
-        </DialogContent>
-      </Dialog>
-
-      {/* Phase 3: Management Dashboard */}
-      <Dialog open={isDashboardOpen} onOpenChange={setIsDashboardOpen}>
-        <DialogContent className="border-[rgba(104,131,172,0.15)] bg-[#111827] text-[#e8edf4] sm:max-w-lg max-h-[85vh] flex flex-col">
-          <DialogHeader className="shrink-0">
-            <DialogTitle className="text-[#e8edf4]">Highlights & Notes</DialogTitle>
-            <DialogDescription className="text-[#8ca0bc]">
-              Manage and review all your annotations.
-            </DialogDescription>
-          </DialogHeader>
-          <div className="flex-1 overflow-hidden">
-            <ManagementDashboard
-              highlights={allHighlights}
-              notes={allNotes}
-              pageNames={pageNames}
-              onNavigate={(pageIndex) => {
-                goToPage(pageIndex);
-                setIsDashboardOpen(false);
-              }}
-              onDeleteHighlight={removeHighlight}
-              onDeleteNote={removeNote}
-              onEditNote={(note) => {
-                setNoteEditorState({ existingNote: note });
-                setIsDashboardOpen(false);
-              }}
-              onOpenExport={() => {
-                setIsExportOpen(true);
-                setIsDashboardOpen(false);
-              }}
-              onClose={() => setIsDashboardOpen(false)}
-            />
-          </div>
-        </DialogContent>
-      </Dialog>
 
       {/* Phase 3: Export / Import Modal */}
       <Dialog open={isExportOpen} onOpenChange={setIsExportOpen}>

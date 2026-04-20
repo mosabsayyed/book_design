@@ -8,7 +8,7 @@ export default function P34Ch6P() {
         <div className="absolute font-['Inria_Serif:Regular',sans-serif] leading-[0] left-[40px] not-italic text-[#000000] text-[10px] text-justify top-[95px] w-[340px] whitespace-pre-wrap">
           <p className="font-['Inria_Serif:Bold',sans-serif] leading-[13px] mb-0">A government cannot share intelligence unless it first shares meaning.</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
-          <p className="leading-[13px] mb-0">At the center of any credible AI operating system is one foundational element: the common reference model. If the AI OS is the public sector’s intelligence environment, then the common reference model is the structure that gives that environment meaning.</p>
+          <p className="leading-[13px] mb-0">At the center of any credible AI operating system is the common reference model. If the AI OS is the public sector’s intelligence environment, the common reference model is the structure that gives that environment meaning.</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
           <p className="leading-[13px] mb-0">Most AI discussions start with models, prompts, or applications because those are the visible parts. But in government, the hardest challenge is not generation. It is alignment.</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
@@ -18,7 +18,7 @@ export default function P34Ch6P() {
           <p className="leading-[13px] mb-0">&nbsp;</p>
           <p className="leading-[13px] mb-0">Why does that matter? Because government is full of words that seem straightforward but vary in practice. What counts as a project? A beneficiary? A completion milestone? A regulated entity? A complaint? A service disruption? Which geography matters in one service but not another? What qualifies as evidence? Which source is authoritative for an organization’s current mandate?</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
-          <p className="leading-[13px] mb-0">When humans reconcile those differences manually in meetings, the problem is manageable. When AI begins acting on those differences at scale, it becomes dangerous.</p>
+          <p className="leading-[13px] mb-0">When humans reconcile these differences in meetings, the problem is manageable. When AI begins acting on those differences at scale, it becomes dangerous.</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
           <p className="font-['Inria_Serif:Bold',sans-serif] leading-[13px]">In the Saudi public sector, these are not theoretical questions.</p>
         </div>

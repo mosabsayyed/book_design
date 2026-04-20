@@ -13,7 +13,7 @@ export default function P9Ch1P() {
           <p className="leading-[13px] mb-0">&nbsp;</p>
           <p className="leading-[13px] mb-0">That is what makes this moment different from earlier phases of digital government. In the past, fragmentation usually showed up as missing integration or inconsistent reporting. Now it can show up as sophisticated intelligence. The more polished the output becomes, the easier it is to mistake local optimization for national coherence. Public-sector leaders therefore need to shift the core question.</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
-          <p className="leading-[13px] mb-0">The question is no longer, “Where can we use AI?” It is now, “What kind of operating environment must exist so AI behaves coherently across government?”</p>
+          <p className="leading-[13px] mb-0">{`The core question is no longer, "Where can we use AI?" It is now, "What kind of operating environment must exist so AI behaves coherently across government?"`}</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
           <p className="font-['Inria_Serif:Bold',sans-serif] leading-[13px] mb-0">That is a very different question.</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>

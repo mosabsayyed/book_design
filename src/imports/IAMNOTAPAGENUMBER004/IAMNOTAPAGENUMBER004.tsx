@@ -27,7 +27,7 @@ export default function P4Preface() {
             <div className="h-px bg-[#d4af37] mt-[2px]" />
           </div>
           <p className="leading-[13px] mb-0 text-[10px] whitespace-pre-wrap">&nbsp;</p>
-          <p className="leading-[13px] mb-0 text-[10px] whitespace-pre-wrap">{`The book is divided into five parts. `}</p>
+          <p className="leading-[13px] mb-0 text-[10px] whitespace-pre-wrap">The book is divided into five parts:</p>
           <ul className="list-disc mb-0">
             <li className="mb-[4px] ms-[calc(var(--list-marker-font-size,0)*1.5*1)]">
               <span className="leading-[13px] text-[10px]">Part 1 explains why the current pattern of AI adoption, fast, fragmented, and ministry by ministry, can create a form of progress that looks impressive while weakening coordination.</span>

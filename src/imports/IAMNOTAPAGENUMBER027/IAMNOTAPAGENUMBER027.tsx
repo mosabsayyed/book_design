@@ -5,8 +5,7 @@ export default function P26Ch4P() {
         <div className="absolute bg-[rgba(17,24,39,0.15)] h-px left-[40px] top-[30px] w-[340px]" data-name="Rectangle" />
         <p className="absolute font-['Public_Sans:Regular',sans-serif] font-normal leading-[normal] left-[375px] text-[#27375a] text-[8px] top-[572px] whitespace-nowrap">26</p>
         <div className="absolute font-['Inria_Serif:Regular',sans-serif] leading-[0] left-[40px] not-italic text-[#000000] text-[10px] text-justify top-[55px] w-[340px]">
-          <p className="leading-[13px] mb-0 whitespace-pre-wrap">functions into one giant application. The Ministry of Municipalities and Housing, the Ministry of Transport and Logistic Services, the Ministry of Health, and other bodies would still use specialized systems.</p>
-          <p className="leading-[13px] mb-0 whitespace-pre-wrap">&nbsp;</p>
+          
           <p className="font-['Inria_Serif:Bold',sans-serif] leading-[13px] mb-0 whitespace-pre-wrap">The AI OS would give them a common environment in which their intelligence can be interpreted together.</p>
           <p className="leading-[13px] mb-0 whitespace-pre-wrap">&nbsp;</p>
           <p className="font-['Inria_Serif:Bold',sans-serif] leading-[13px] mb-0 whitespace-pre-wrap">In practice, a government AI OS usually includes six layers:</p>

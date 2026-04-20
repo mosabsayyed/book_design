@@ -7,7 +7,7 @@ export default function P7Ch1P() {
         <div className="absolute bg-[rgba(17,24,39,0.15)] h-px left-[40px] top-[30px] w-[340px]" data-name="Rectangle" />
         <p className="absolute font-['Public_Sans:Regular',sans-serif] font-normal leading-[normal] left-[375px] text-[#27375a] text-[8px] top-[572px] whitespace-nowrap">7</p>
         <div className="absolute font-['Inria_Serif:Regular',sans-serif] leading-[0] left-[40px] not-italic text-[#000000] text-[10px] text-justify top-[95px] w-[340px] whitespace-pre-wrap">
-          <p className="font-['Inria_Serif:Bold',sans-serif] leading-[13px] mb-0">A deputy minister in Riyadh may begin the morning with three briefings that all claim urgency.</p>
+          <p className="font-['Inria_Serif:Bold',sans-serif] leading-[13px] mb-0">A deputy minister in Riyadh might start the morning with three urgent briefings.</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
           <p className="leading-[13px] mb-0">One update shows investor activity in an industrial area slowing and recommends immediate intervention. A second warns that a digital service milestone is slipping and asks for executive escalation. A third shows rising complaints in a frontline service and calls for operational action.</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>

@@ -14,7 +14,7 @@ export default function P84Ch16P() {
           <p className="leading-[13px] mb-0">After ten years of tracking predicted effects against actual results, the AI OS would possess a national-scale feedback loop. Policy teams would not merely hypothesize about the consequences of regulatory changes, subsidy adjustments, or infrastructure investments. They would have a decade of empirical evidence showing what actually happened last time a similar intervention was attempted in a comparable context. The quality of scenario analysis and forecasting would improve not because models became smarter, but because the evidence base became deeper.</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
           <div className="w-fit">
-            <p className="font-['Inria_Serif:Bold',sans-serif] text-[13px] leading-[16px] mb-0 not-italic whitespace-nowrap">Phase 2: Institutional Advantage</p>
+            <p className="font-['Inria_Serif:Bold',sans-serif] text-[13px] leading-[16px] mb-0 not-italic whitespace-nowrap">Phase 2: Institutional Advantage (Years 3-7)</p>
             <div className="h-px bg-[#d4af37] mt-[2px]" />
           </div>
           <p className="leading-[13px] mb-0">&nbsp;</p>

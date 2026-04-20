@@ -13,7 +13,7 @@ export default function P3Preface() {
           <p className="leading-[13px] mb-0 text-[10px]">&nbsp;</p>
           <p className="leading-[13px] mb-0 text-[10px]">This handbook is written for ministers, deputy ministers, senior advisers, digital government leaders, professionals in strategy, transformation, PMO, and policy, public-sector CIOs, CDOs, and AI leaders, and regulators and delivery leaders across ministries and authorities.</p>
           <p className="leading-[13px] mb-0 text-[10px]">&nbsp;</p>
-          <p className="leading-[13px] mb-0 text-[10px]">It is written for readers who already carry institutional responsibility and need a practical way to think about AI inside government, not as a trend, but as an operating problem.</p>
+          <p className="leading-[13px] mb-0 text-[10px]">It is written for readers who already carry institutional responsibility and need a practical way to think about AI inside government—not as a technology trend, but as an operating problem.</p>
           <p className="leading-[13px] mb-0 text-[10px]">&nbsp;</p>
           <div className="w-fit">
             <p className="font-['Inria_Serif:Bold',sans-serif] text-[13px] leading-[16px] mb-0 not-italic whitespace-nowrap">Why This Matters Now</p>

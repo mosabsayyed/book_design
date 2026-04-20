@@ -102,13 +102,13 @@ export default function P25Ch4P() {
         <div className="absolute bg-[rgba(17,24,39,0.15)] h-px left-[40px] top-[30px] w-[340px]" data-name="Rectangle" />
         <p className="absolute font-['Public_Sans:Regular',sans-serif] font-normal leading-[normal] left-[375px] text-[#27375a] text-[8px] top-[572px] whitespace-nowrap">25</p>
         <div className="absolute font-['Inria_Serif:Regular',sans-serif] leading-[0] left-[40px] not-italic text-[#000000] text-[10px] text-justify top-[55px] w-[340px] whitespace-pre-wrap">
-          <p className="leading-[13px] mb-0">enables multiple public-sector systems, users, and AI services to reason, act, and learn from a shared model of institutional reality.</p>
+          <p className="leading-[13px] mb-0">A government AI OS is a governed, interoperable intelligence layer that enables multiple public-sector systems, users, and AI services to reason, act, and learn from a shared model of institutional reality.</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
           <p className="leading-[13px] mb-0">The phrase AI OS is used here as a public-sector framing within a broader family of ideas already visible in policy and industry debates around sovereign AI, national digital operating models, and shared intelligence architectures. In policy work, the Tony Blair Institute has argued for a new operating model for the state in the age of AI. In industry, firms such as Palantir and GovWell use operating-system language in very different ways. The contribution here is narrower and more institutional: the AI OS is treated as a governed public architecture, not a software category.</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
           <p className="leading-[13px] mb-0">This is not really about a vendor platform. It is about a governed architecture that allows many tools to operate against the same institutional understanding.</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
-          <p className="leading-[13px]">In the Saudi context, that shared model might connect a municipal permit, a housing project milestone, a utility readiness signal, a road-access dependency, and a clinic staffing forecast without forcing those</p>
+          <p className="leading-[13px]">In the Saudi context, this shared model connects a municipal permit, a housing project milestone, a utility readiness signal, a road-access dependency, and a clinic staffing forecast—without forcing the Ministries of Municipalities, Transport, and Health into one giant application. They still use specialized systems. The AI OS just gives them a common environment to interpret their intelligence together.</p>
         </div>
         <div className="absolute h-0 left-[40px] top-[567px] w-[340px]" data-name="Footer Divider">
           <div className="absolute inset-[-1px_0_0_0]">

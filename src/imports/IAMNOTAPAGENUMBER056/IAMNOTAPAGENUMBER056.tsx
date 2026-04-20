@@ -166,7 +166,7 @@ export default function P52Ch10P() {
         <p className="absolute font-['Inria_Serif:Italic',sans-serif] h-[12px] italic leading-[normal] left-[248px] text-[#6883ac] text-[6px] top-[21px] w-[108px]">WHEN SECTORS SPEAK TO EACH OTHER</p>
         <div className="absolute bg-[rgba(17,24,39,0.15)] h-px left-[40px] top-[30px] w-[340px]" data-name="Rectangle" />
         <div className="absolute font-['Inria_Serif:Regular',sans-serif] leading-[0] left-[40px] not-italic text-[#000000] text-[10px] text-justify top-[384px] w-[340px] whitespace-pre-wrap">
-          <p className="leading-[13px] mb-0">An AI OS becomes real when leaders can see how it applies to actual government work. Architecture matters, but the public sector adopts new models when they solve visible problems.</p>
+          <p className="leading-[13px] mb-0">An AI OS becomes tangible when leaders see how it improves actual government work. Architecture matters, but institutions adopt new models when they solve visible problems.</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
           <p className="leading-[13px]">{`Across the sectors most relevant to governments in the Middle East, the architecture delivers consistent and practical value. In investment and economic development, it maps the investor journey and detects where permit delays or policy changes affect outcomes — giving leaders visibility into bottlenecks before they become missed targets. In urban development and municipalities, it connects development approvals with service readiness and interprets complaints as structural signals rather  than isolated incidents. In water, energy, and infrastructure, it reveals `}</p>
         </div>

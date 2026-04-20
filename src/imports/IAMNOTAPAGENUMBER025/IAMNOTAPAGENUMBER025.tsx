@@ -3,7 +3,7 @@ export default function P24Ch4P() {
     <div className="bg-[#f8f9fa] relative size-full" data-name="P24 Ch4 p2">
       <div className="relative size-full">
         <div className="absolute font-['Inria_Serif:Regular',sans-serif] leading-[0] left-[40px] not-italic text-[#000000] text-[10px] text-justify top-[95px] w-[340px] whitespace-pre-wrap">
-          <p className="leading-[13px] mb-0">An AI operating system is not a giant platform meant to replace everything. It is the shared intelligence environment that allows many systems to work together coherently.</p>
+          <p className="leading-[13px] mb-0">An AI operating system is not a giant software platform meant to replace everything. It is the shared intelligence environment that allows many systems to work together coherently.</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
           <p className="leading-[13px] mb-0">The term AI operating system can sound abstract, especially in public-sector discussions. Some people hear it and imagine a single mega-platform that replaces every existing system. Others hear it as marketing language for another AI product suite. Both interpretations miss the point.</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
@@ -15,7 +15,7 @@ export default function P24Ch4P() {
           <p className="leading-[13px] mb-0">&nbsp;</p>
           <p className="font-['Inria_Serif:Bold',sans-serif] leading-[13px] mb-0">A useful definition is this:</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
-          <p className="leading-[13px]">A government AI OS is a governed, interoperable intelligence layer that</p>
+          
         </div>
         <p className="absolute font-['Public_Sans:Regular',sans-serif] font-normal h-[11px] leading-[normal] left-[40px] text-[#808080] text-[6px] top-[21px] w-[102px]">NATIONAL AI OPERATING SYSTEM</p>
         <p className="-translate-x-full absolute font-['Inria_Serif:Italic',sans-serif] h-[12px] italic leading-[normal] left-[380px] text-[#808080] text-[6px] text-right top-[21px] w-[88px]">A NATION’S OPERATING SYSTEM</p>
