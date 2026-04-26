@@ -1,7 +1,7 @@
 export default function IAMNOTAPAGENUMBER009() {
   return (
     <div className="relative size-full bg-white">
-      <div className="absolute left-[40px] top-[28px] w-[340px] text-[#111827]">
+      <div className="absolute left-[40px] top-[28px] w-[340px] text-[#000000]">
         <p className="text-[7px] tracking-[0.8px] uppercase text-[#6883ac]" style={{ fontFamily: "Public Sans" }}>
           Chapter 1 · Master Case Study
         </p>
@@ -11,7 +11,7 @@ export default function IAMNOTAPAGENUMBER009() {
         </div>
       </div>
 
-      <div className="absolute left-[40px] top-[92px] h-[470px] w-[340px] pr-2 text-[10px] leading-[13px] text-[#111827] text-justify" style={{ fontFamily: "Inria Serif" }}>
+      <div className="absolute left-[40px] top-[92px] h-[470px] w-[340px] pr-2 text-[10px] leading-[13px] text-[#000000] text-justify" style={{ fontFamily: "Inria Serif" }}>
         <div className="border-l-[3px] border-[#27375a] bg-[rgba(39,55,90,0.04)] p-3">
           <h3 className="text-[11px] font-bold text-[#27375a] mb-2 mt-0" style={{ fontFamily: "Inria Serif" }}>
             The Municipal Permit Cascade

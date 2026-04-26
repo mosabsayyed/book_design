@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 334 320" fill="none">
+  <style>
+    text { font-family: 'Inter', 'Helvetica Neue', sans-serif; }
+    .title { font-size: 6.5px; font-weight: 700; fill: #1e3455; letter-spacing: 0.8px; }
+    .subtitle { font-size: 4.5px; font-weight: 400; fill: #5a7898; }
+    .layer-label { font-size: 5.2px; font-weight: 700; fill: white; }
+    .layer-desc { font-size: 4.2px; font-weight: 400; fill: white; opacity: 0.85; }
+    .layer-num { font-size: 8px; font-weight: 700; fill: white; opacity: 0.15; }
+    .bracket-label { font-size: 4px; font-weight: 700; fill: #728eaa; letter-spacing: 1px; }
+  </style>
+
+  <!-- Title -->
+  <text x="167" y="16" text-anchor="middle" class="title">SIX LAYERS OF THE AI OS</text>
+  <text x="167" y="26" text-anchor="middle" class="subtitle">A full-stack architecture for national intelligence coherence</text>
+
+  <!-- Layer 6 (top) - Developer & Ecosystem Layer -->
+  <rect x="18" y="40" width="298" height="38" rx="4" fill="#8ca0bc"/>
+  <text x="30" y="51" class="layer-num">6</text>
+  <text x="44" y="55" class="layer-label">Developer &amp; Ecosystem Layer</text>
+  <text x="44" y="65" class="layer-desc">Enables specialized tools to be built without creating</text>
+  <text x="44" y="72" class="layer-desc">new semantic silos</text>
+
+  <!-- Layer 5 - User Layer -->
+  <rect x="18" y="82" width="298" height="38" rx="4" fill="#728eaa"/>
+  <text x="30" y="93" class="layer-num">5</text>
+  <text x="44" y="97" class="layer-label">User Layer</text>
+  <text x="44" y="107" class="layer-desc">Role-specific interfaces and experiences built</text>
+  <text x="44" y="114" class="layer-desc">on the same foundation</text>
+
+  <!-- Layer 4 - Intelligence Services Layer -->
+  <rect x="18" y="124" width="298" height="38" rx="4" fill="#5a7898"/>
+  <text x="30" y="135" class="layer-num">4</text>
+  <text x="44" y="139" class="layer-label">Intelligence Services Layer</text>
+  <text x="44" y="149" class="layer-desc">Reasoning models and agents operating safely</text>
+  <text x="44" y="156" class="layer-desc">within the governed context</text>
+
+  <!-- Layer 3 - Governance & Policy Layer -->
+  <rect x="18" y="166" width="298" height="38" rx="4" fill="#3f5c7a"/>
+  <text x="30" y="177" class="layer-num">3</text>
+  <text x="44" y="181" class="layer-label">Governance &amp; Policy Layer</text>
+  <text x="44" y="191" class="layer-desc">Controls access, enforces evidence standards, and</text>
+  <text x="44" y="198" class="layer-desc">implements accountability triggers</text>
+
+  <!-- Layer 2 - Common Reference Model (CRM) -->
+  <rect x="18" y="208" width="298" height="38" rx="4" fill="#2c4766"/>
+  <text x="30" y="219" class="layer-num">2</text>
+  <text x="44" y="223" class="layer-label">Common Reference Model (CRM)</text>
+  <text x="44" y="233" class="layer-desc">The core of coherence. Defines the canonical entities</text>
+  <text x="44" y="240" class="layer-desc">the government must reason across</text>
+
+  <!-- Layer 1 (bottom) - Integration Layer -->
+  <rect x="18" y="250" width="298" height="38" rx="4" fill="#1e3455"/>
+  <text x="30" y="261" class="layer-num">1</text>
+  <text x="44" y="265" class="layer-label">Integration Layer</text>
+  <text x="44" y="275" class="layer-desc">Connects legacy systems, normalizes critical signals</text>
+  <text x="44" y="282" class="layer-desc">into the shared environment</text>
+
+  <!-- Right-side bracket indicator -->
+  <line x1="322" y1="44" x2="326" y2="44" stroke="#728eaa" stroke-width="0.5"/>
+  <line x1="326" y1="44" x2="326" y2="284" stroke="#728eaa" stroke-width="0.5"/>
+  <line x1="322" y1="284" x2="326" y2="284" stroke="#728eaa" stroke-width="0.5"/>
+
+  <!-- Bracket label -->
+  <text x="330" y="168" class="bracket-label" transform="rotate(90, 330, 168)">FULL STACK</text>
+
+  <!-- Bottom arrows showing direction -->
+  <text x="167" y="302" text-anchor="middle" class="subtitle">Foundation (bottom) to Surface (top)</text>
+
+  <!-- Upward arrow -->
+  <line x1="167" y1="310" x2="167" y2="294" stroke="#728eaa" stroke-width="0.6"/>
+  <polygon points="167,294 164,299 170,299" fill="#728eaa"/>
+</svg>

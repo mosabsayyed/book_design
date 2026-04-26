@@ -6,7 +6,7 @@ export default function P77Ch15P() {
         <p className="-translate-x-full absolute font-['Inria_Serif:Italic',sans-serif] h-[12px] italic leading-[normal] left-[380px] text-[#808080] text-[6px] text-right top-[21px] w-[124px]">A TEN-POINT AGENDA FOR PUBLIC-SECTOR AI</p>
         <div className="absolute bg-[rgba(17,24,39,0.15)] h-px left-[40px] top-[30px] w-[340px]" data-name="Rectangle" />
         <p className="absolute font-['Public_Sans:Regular',sans-serif] font-normal leading-[normal] left-[375px] text-[#27375a] text-[8px] top-[572px] whitespace-nowrap">77</p>
-        <div className="absolute font-['Inria_Serif:Regular',sans-serif] leading-[0] left-[40px] not-italic text-[#111827] text-[10px] text-justify top-[95px] w-[340px] whitespace-pre-wrap">
+        <div className="absolute font-['Inria_Serif:Regular',sans-serif] leading-[0] left-[40px] not-italic text-[#000000] text-[10px] text-justify top-[95px] w-[340px] whitespace-pre-wrap">
           <p className="leading-[13px] mb-0">The Middle East is not entering the AI era from a neutral starting point. Across the region, governments are already engaged in large national transformations — modernizing services, reforming regulation, building digital infrastructure, developing sovereign capabilities, and pursuing long-term economic and social agendas at a scale that few regions are attempting simultaneously. That context makes AI unusually consequential.</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
           <p className="leading-[13px] mb-0">In a slower-moving environment, fragmented AI adoption may remain an efficiency problem for some years before its structural costs become obvious. In the Middle East, the cost can appear much sooner. A policy change in one area can affect investment, labor, municipal planning, health demand, education capacity, and citizen experience in rapid succession. A delayed project can distort multiple sectors. An institutional blind spot can become a national coordination problem. This is why the region should think of AI not only as a toolset, but as a state capability challenge.</p>
@@ -28,7 +28,7 @@ export default function P77Ch15P() {
         <div className="absolute h-0 left-[40px] top-[567px] w-[340px]" data-name="Footer Divider">
           <div className="absolute inset-[-1px_0_0_0]">
             <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 340 1">
-              <line id="Footer Divider" stroke="var(--stroke-0, #111827)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} x2="340" y1="0.5" y2="0.5" />
+              <line id="Footer Divider" stroke="var(--stroke-0, #000000)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} x2="340" y1="0.5" y2="0.5" />
             </svg>
           </div>
         </div>

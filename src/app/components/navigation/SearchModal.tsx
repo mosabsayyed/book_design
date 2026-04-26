@@ -1,14 +1,5 @@
 import { useMemo } from "react";
 import type { SearchResult } from "../../types/bookReader";
-import { Button } from "../ui/button";
-import {
-  Dialog,
-  DialogContent,
-  DialogDescription,
-  DialogHeader,
-  DialogTitle,
-} from "../ui/dialog";
-import { Input } from "../ui/input";
 
 interface SearchModalProps {
   open: boolean;
@@ -34,65 +25,72 @@ export function SearchModal({
   const showRecent = useMemo(() => query.trim().length === 0, [query]);
 
   return (
-    <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="border-white/15 bg-[linear-gradient(160deg,rgba(10,15,25,0.96),rgba(20,27,39,0.94))] text-neutral-100 shadow-[0_24px_70px_rgba(0,0,0,0.5)] sm:max-w-xl">
-        <DialogHeader>
-          <DialogTitle className="text-xl tracking-tight text-white">Search Book</DialogTitle>
-          <DialogDescription className="text-neutral-300">
-            Search across page titles, chapters, and key book concepts.
-          </DialogDescription>
-        </DialogHeader>
+    <div className="flex flex-col h-full bg-[#0a1223] text-[#e6edf7]" style={{ fontFamily: "Inter" }}>
+      {/* Header */}
+      <div className="flex flex-col shrink-0 px-4 pt-4 pb-3 border-b border-[#1f3b63]/50">
+         <div className="flex items-center justify-between mb-3">
+             <span className="text-[14px] font-bold uppercase tracking-widest text-[#d4af37]">Search</span>
+             <button onClick={() => onOpenChange(false)} className="p-1 text-[#8ca0bc] transition-colors hover:text-[#fff] hover:bg-[#1a2b3c] rounded-full">
+               <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+             </button>
+         </div>
+        
+        <div className="relative">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="absolute left-3 top-1/2 -translate-y-1/2 text-[#6883ac]"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input
+            autoFocus
+            value={query}
+            onChange={(event) => onQueryChange(event.target.value)}
+            placeholder="Search chapters, parts, or concepts..."
+            className="w-full rounded-md bg-[#15243b] py-2 pl-9 pr-3 text-[12px] text-[#e8edf4] placeholder:text-[#6883ac] outline-none border border-[#1f3b63] focus:border-[#d4af37]"
+          />
+        </div>
+      </div>
 
-        <Input
-          autoFocus
-          value={query}
-          onChange={(event) => onQueryChange(event.target.value)}
-          placeholder="Search chapters, parts, or appendices"
-          className="h-10 border-white/15 bg-white/10 text-neutral-100 placeholder:text-neutral-400"
-        />
-
+      <div className="flex-1 overflow-y-auto px-4 py-3">
         {showRecent ? (
-          <div className="space-y-2">
-            <p className="text-xs uppercase tracking-[0.14em] text-neutral-400">Recent</p>
+          <div className="space-y-3">
+            <p className="text-[10px] font-bold uppercase tracking-wider text-[#6883ac]">Recent Searches</p>
             <div className="flex flex-wrap gap-2">
               {recentTerms.length === 0 && (
-                <p className="text-sm text-neutral-400">No recent searches yet.</p>
+                <p className="text-[11px] text-[#4a5568]">No recent searches yet.</p>
               )}
               {recentTerms.map((term) => (
-                <Button
+                <button
                   key={term}
                   type="button"
-                  variant="secondary"
-                  size="sm"
-                  className="border border-white/10 bg-white/10 text-neutral-100 hover:bg-white/20"
+                  className="rounded px-3 py-1.5 bg-[#15243b] text-[11px] text-[#8ca0bc] hover:bg-[#1f3b63] hover:text-[#d4af37] border border-[#1f3b63] transition-colors"
                   onClick={() => onUseTerm(term)}
                 >
                   {term}
-                </Button>
+                </button>
               ))}
             </div>
           </div>
         ) : (
-          <div className="max-h-[45vh] space-y-2 overflow-auto pr-1">
+          <div className="space-y-1">
             {results.length === 0 ? (
-              <p className="text-sm text-neutral-400">No results.</p>
+              <p className="text-[11px] text-[#4a5568] py-4 text-center">No results found.</p>
             ) : (
               results.map((result) => (
-                <Button
+                <button
                   key={`${result.pageIndex}-${result.title}`}
                   type="button"
-                  variant="ghost"
-                  className="h-auto w-full justify-between border border-white/5 bg-white/[0.03] py-2 text-left hover:bg-white/[0.08]"
+                  className="group flex w-full items-start gap-3 rounded-md px-3 py-2 text-left transition-colors bg-[#15243b] hover:bg-[#1f3b63] border border-transparent hover:border-[#6883ac]"
                   onClick={() => onSelectResult(result)}
                 >
-                  <span className="truncate text-sm text-neutral-100">{result.title}</span>
-                  <span className="text-xs text-neutral-300">Page {result.pageIndex + 1}</span>
-                </Button>
+                  <span className="min-w-0 flex-1">
+                     <span className="block text-[12px] leading-tight text-[#e8edf4] group-hover:text-white">
+                       {result.title}
+                     </span>
+                  </span>
+                  <span className="mt-0.5 shrink-0 text-[10px] text-[#6883ac]">Page {result.pageIndex + 1}</span>
+                </button>
               ))
             )}
           </div>
         )}
-      </DialogContent>
-    </Dialog>
+      </div>
+    </div>
   );
 }

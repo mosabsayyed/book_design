@@ -1,0 +1,53 @@
+- generic [ref=e4]:
+  - generic [ref=e6]:
+    - button "Bookmark" [ref=e7]:
+      - img [ref=e8]
+      - text: Bookmark
+    - button "Search" [ref=e10]:
+      - img [ref=e11]
+      - text: Search
+    - button "TOC" [ref=e14]:
+      - img [ref=e15]
+      - text: TOC
+    - button "Media" [ref=e16]:
+      - img [ref=e17]
+      - text: Media
+  - generic [ref=e23]:
+    - generic [ref=e26]:
+      - paragraph [ref=e28]: "44"
+      - generic [ref=e29]:
+        - paragraph [ref=e30]: "It should mean the architecture knows where judgment is non-delegable: final approval of official publication, overrides of evidence status, high-sensitivity escalations, access to restricted combinations of data, and consequential recommendations should remain bounded by human authority. A good test: if the system made a mistake here, who would be publicly accountable? If the answer is a named official or institution, then the workflow should reflect that accountability explicitly."
+        - paragraph [ref=e31]
+        - paragraph [ref=e32]: Leaders should also recognize that governance is one of the strongest enablers of scale. When teams trust that AI behavior is bounded, visible, and reviewable, adoption improves. Without trust, pilots remain isolated because institutions fear consequences. Governance is not the price of scale. It is the condition for scale.
+        - paragraph [ref=e33]
+        - paragraph [ref=e34]: "In the Middle East, where governments are often pursuing large transformation agendas with significant executive oversight, this is particularly relevant. AI systems that cannot support formal reporting, structured escalation, or auditable review will struggle to become part of mainstream governance. Those that can will be far more valuable. Several practical mechanisms help: role-based access control, data lineage tracking, review queues, versioned outputs, immutable logs for material events, policy-based routing, and explicit override records. These may sound technical, but at their core they answer simple leadership questions: Who saw this? Who changed it? What evidence supported it? Why did the system recommend this? Who approved release? What happened when the evidence was weak? Can we reconstruct the sequence later? If a government cannot answer those questions, it does not yet have governable AI."
+        - paragraph [ref=e35]
+        - paragraph [ref=e36]: The larger lesson is that public-sector AI should not aim first for autonomy. It should aim first for reliability under accountability. Once that foundation is in place, selective automation becomes safer and more valuable. Governance as a core function may seem less glamorous than advanced models, but in government it is what separates novelty from institutional capability. A strong AI OS is not the one that speaks most impressively. It is the one that can be trusted under pressure.
+      - generic [ref=e37]:
+        - img [ref=e38]
+        - paragraph [ref=e39]: End of Chapter Seven
+        - img [ref=e40]
+      - img [ref=e42]
+      - paragraph [ref=e43]: NATIONAL AI OPERATING SYSTEM
+      - paragraph [ref=e44]: ACCOUNTABILITY BUILT IN, NOT BOLTED ON
+    - generic:
+      - paragraph: CHAPTER 7
+      - paragraph: ACCOUNTABILITY BUILT IN, NOT BOLTED ON
+      - paragraph: NATIONAL AI OPERATING SYSTEM
+      - paragraph: "44"
+  - generic [ref=e46]:
+    - button "Prev" [ref=e47]:
+      - img [ref=e48]
+      - text: Prev
+    - button "Settings" [ref=e50]:
+      - img [ref=e51]
+      - text: Settings
+    - button "Listen" [ref=e54]:
+      - img [ref=e55]
+      - text: Listen
+    - button "Engage" [ref=e57]:
+      - img [ref=e58]
+      - text: Engage
+    - button "Next" [ref=e63]:
+      - text: Next
+      - img [ref=e64]

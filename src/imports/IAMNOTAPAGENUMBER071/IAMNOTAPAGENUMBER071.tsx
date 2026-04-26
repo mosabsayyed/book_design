@@ -57,13 +57,13 @@ export default function P67Ch13P() {
         <div className="absolute bg-[rgba(128,128,128,0.13)] border-[0.5px] border-black border-solid h-[182px] left-[36px] rounded-[6px] top-[60px] w-[349px]" />
         <div className="absolute bg-[rgba(17,24,39,0.15)] h-px left-[40px] top-[30px] w-[340px]" data-name="Rectangle" />
         <p className="absolute font-['Public_Sans:Regular',sans-serif] font-normal leading-[normal] left-[375px] text-[#27375a] text-[8px] top-[572px] whitespace-nowrap">67</p>
-        <div className="absolute font-['Inria_Serif:Regular',sans-serif] leading-[0] left-[40px] not-italic text-[#111827] text-[10px] text-justify top-[283px] w-[340px] whitespace-pre-wrap">
+        <div className="absolute font-['Inria_Serif:Regular',sans-serif] leading-[0] left-[40px] not-italic text-[#000000] text-[10px] text-justify top-[283px] w-[340px] whitespace-pre-wrap">
           <p className="leading-[13px] mb-0">Governments need a new class of public-sector professionals who can operate between policy, operations, and architecture — people who are not only data scientists, not only policy analysts, and not only enterprise architects, but translators of institutional logic into governable digital intelligence.</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
           <p className="leading-[13px] mb-[6px]">Five capabilities become especially important:</p>
         </div>
         {/* Five capabilities — inline numbered list */}
-        <div className="absolute left-[40px] top-[374px] w-[340px] font-['Inria_Serif:Regular',sans-serif] text-[10px] leading-[0] text-[#111827]">
+        <div className="absolute left-[40px] top-[374px] w-[340px] font-['Inria_Serif:Regular',sans-serif] text-[10px] leading-[0] text-[#000000]">
           <p className="leading-[13px] mb-[5px]"><span className="font-['Inria_Serif:Bold',sans-serif] not-italic text-[#27375a]">1. Semantic Stewardship — </span>{"Understanding how official terms are defined and where meanings conflict across ministries."}</p>
           <p className="leading-[13px] mb-[5px]"><span className="font-['Inria_Serif:Bold',sans-serif] not-italic text-[#27375a]">2. Governance Design — </span>{"Translating legal, policy, and accountability requirements into operational controls."}</p>
           <p className="leading-[13px] mb-[5px]"><span className="font-['Inria_Serif:Bold',sans-serif] not-italic text-[#27375a]">3. Workflow Intelligence Design — </span>{"Knowing how intelligence enters real work — who sees it, when, with what evidence, and with what escalation path."}</p>
@@ -73,7 +73,7 @@ export default function P67Ch13P() {
         <div className="absolute h-0 left-[40px] top-[567px] w-[340px]" data-name="Footer Divider">
           <div className="absolute inset-[-1px_0_0_0]">
             <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 340 1">
-              <line id="Footer Divider" stroke="var(--stroke-0, #111827)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} x2="340" y1="0.5" y2="0.5" />
+              <line id="Footer Divider" stroke="var(--stroke-0, #000000)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} x2="340" y1="0.5" y2="0.5" />
             </svg>
           </div>
         </div>

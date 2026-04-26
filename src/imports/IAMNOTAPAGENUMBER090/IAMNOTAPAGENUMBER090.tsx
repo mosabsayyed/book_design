@@ -33,7 +33,7 @@ export default function IAMNOTAPAGENUMBER090() {
       </div>
 
       <div className="absolute left-[40px] top-[86px] w-[340px]" style={{ fontFamily: "Inria Serif" }}>
-        <p className="text-[8.5px] leading-[12px] text-[#111827] mb-[8px]">
+        <p className="text-[8.5px] leading-[12px] text-[#000000] mb-[8px]">
           Answer each statement honestly. Count the number of statements that are <strong>true</strong> for your agency, then find your score in the key below.
         </p>
 

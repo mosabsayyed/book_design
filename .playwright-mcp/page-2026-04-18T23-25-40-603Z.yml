@@ -1,0 +1,80 @@
+- generic [ref=e4]:
+  - generic [ref=e6]:
+    - button "Bookmark" [ref=e7]:
+      - img [ref=e8]
+      - text: Bookmark
+    - button "Go To" [ref=e10]:
+      - img [ref=e11]
+      - text: Go To
+    - button "Search" [ref=e13]:
+      - img [ref=e14]
+      - text: Search
+  - generic [ref=e17]:
+    - generic [ref=e18]:
+      - generic [ref=e21]:
+        - paragraph [ref=e23]: "74"
+        - generic [ref=e24]:
+          - paragraph [ref=e25]: Translating these principles into practice requires more than well-written contracts. It requires an operational discipline that runs throughout the entire procurement lifecycle — from strategic planning through vendor selection, post-award governance, and final closure.
+          - paragraph [ref=e26]
+          - paragraph [ref=e27]: 1. The Master Roadmap & Proactive Procurement
+          - paragraph [ref=e28]
+          - paragraph [ref=e29]: "The journey to an AI OS requires a cross-functional roadmap committee — operating outside of procurement — to define the \"to-be\" state. This roadmap dictates which items will be built, and in what order, based on two strict criteria: architectural dependencies and immediate business needs. This becomes the operating model for the entire organization."
+          - paragraph [ref=e30]
+          - paragraph [ref=e31]: Procurement is the first entity tasked with ensuring this roadmap is applied. Traditionally, procurement has been reactive — simply receiving disparate requirements from different units and processing them. In the AI OS era, they must be proactive. They ensure incoming RFPs are aligned with the master plan and have the necessary funds. If a department is falling behind, procurement must actively intervene, offer support, or escalate the delay to keep the overarching plan on track.
+          - paragraph [ref=e32]
+          - paragraph [ref=e33]: 2. Architecture-Guided Acquisition & MoF Alignment
+          - paragraph [ref=e34]
+          - paragraph [ref=e35]: Operating from a unified, prioritized roadmap goes a long way in discussions with the Ministry of Finance (MoF). Having a structural plan helps secure funds, defend against budget cuts, accelerate unique priorities, and obtain approvals for large batches. The government rewards entities that effectively deploy funds against a structured vision rather than merely holding onto them.
+        - img [ref=e37]
+        - paragraph [ref=e38]: NATIONAL AI OPERATING SYSTEM
+        - paragraph [ref=e39]: LOCKING STRATEGY INTO CONTRACT
+      - generic:
+        - paragraph: CHAPTER 14
+        - paragraph: LOCKING STRATEGY INTO CONTRACT
+        - paragraph: NATIONAL AI OPERATING SYSTEM
+        - paragraph: "74"
+    - generic [ref=e40]:
+      - button "Marks" [ref=e41]:
+        - img [ref=e42]
+        - generic [ref=e45]: Marks
+      - button "Notes" [ref=e46]:
+        - img [ref=e47]
+        - generic [ref=e50]: Notes
+    - generic [ref=e51]:
+      - button "Theme" [ref=e52]:
+        - img [ref=e53]
+        - generic [ref=e59]: Theme
+      - button "Size" [ref=e60]:
+        - img [ref=e61]
+        - generic [ref=e63]: Size
+      - button "Line" [ref=e64]:
+        - img [ref=e65]
+        - generic [ref=e66]: Line
+      - button "Font" [ref=e67]:
+        - img [ref=e68]
+        - generic [ref=e70]: Font
+      - button "Mode" [ref=e71]:
+        - img [ref=e72]
+        - generic [ref=e76]: Mode
+      - button "View" [ref=e77]:
+        - img [ref=e78]
+        - generic [ref=e81]: View
+      - button "Read" [ref=e82]:
+        - img [ref=e83]
+        - generic [ref=e87]: Read
+  - generic [ref=e89]:
+    - button "Prev" [ref=e90]:
+      - img [ref=e91]
+      - text: Prev
+    - button "TOC" [ref=e93]:
+      - img [ref=e94]
+      - text: TOC
+    - button "Zoom" [ref=e95]:
+      - img [ref=e96]
+      - text: Zoom
+    - button "Media" [ref=e99]:
+      - img [ref=e100]
+      - text: Media
+    - button "Next" [ref=e105]:
+      - text: Next
+      - img [ref=e106]

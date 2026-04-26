@@ -1,0 +1,84 @@
+- generic [ref=e4]:
+  - generic [ref=e6]:
+    - button "Bookmark" [ref=e7]:
+      - img [ref=e8]
+      - text: Bookmark
+    - button "Go To" [ref=e10]:
+      - img [ref=e11]
+      - text: Go To
+    - button "Search" [ref=e13]:
+      - img [ref=e14]
+      - text: Search
+  - generic [ref=e17]:
+    - generic [ref=e18]:
+      - generic [ref=e21]:
+        - generic [ref=e22]:
+          - paragraph [ref=e23]: An AI operating system is not a giant software platform meant to replace everything. It is the shared intelligence environment that allows many systems to work together coherently.
+          - paragraph [ref=e24]
+          - paragraph [ref=e25]: The term AI operating system can sound abstract, especially in public-sector discussions. Some people hear it and imagine a single mega-platform that replaces every existing system. Others hear it as marketing language for another AI product suite. Both interpretations miss the point.
+          - paragraph [ref=e26]
+          - paragraph [ref=e27]: A government AI OS is not one application. It is not a chatbot, a dashboard, a vendor stack, or a national data lake. It is a shared intelligence environment that allows different systems, users, and AI services to work from compatible context.
+          - paragraph [ref=e28]
+          - paragraph [ref=e29]: A computer's operating system doesn't write your document or send your email. It creates the governed environment where those applications can function. It manages permissions, files, and rules. The applications remain different, but they rely on shared foundations. Government needs the exact same foundation for AI.
+          - paragraph [ref=e30]
+          - paragraph [ref=e31]: Currently, many public-sector deployments behave like separate applications trying to invent their own environments. One defines its own entities. Another creates its own permissions logic. That may work in a narrow context, but it does not scale.
+          - paragraph [ref=e32]
+          - paragraph [ref=e33]: "A useful definition is this:"
+          - paragraph [ref=e34]
+        - paragraph [ref=e35]: NATIONAL AI OPERATING SYSTEM
+        - paragraph [ref=e36]: A NATION’S OPERATING SYSTEM
+        - paragraph [ref=e38]: "24"
+        - img [ref=e40]
+        - paragraph [ref=e41]: Chapter 4
+        - paragraph [ref=e42]: A Nation's Operating System
+        - img [ref=e44]
+      - generic:
+        - paragraph: CHAPTER 4
+        - paragraph: A NATION'S OPERATING SYSTEM
+        - paragraph: NATIONAL AI OPERATING SYSTEM
+        - paragraph: "24"
+    - generic [ref=e45]:
+      - button "Marks" [ref=e46]:
+        - img [ref=e47]
+        - generic [ref=e50]: Marks
+      - button "Notes" [ref=e51]:
+        - img [ref=e52]
+        - generic [ref=e55]: Notes
+    - generic [ref=e56]:
+      - button "Theme" [ref=e57]:
+        - img [ref=e58]
+        - generic [ref=e64]: Theme
+      - button "Size" [ref=e65]:
+        - img [ref=e66]
+        - generic [ref=e68]: Size
+      - button "Line" [ref=e69]:
+        - img [ref=e70]
+        - generic [ref=e71]: Line
+      - button "Font" [ref=e72]:
+        - img [ref=e73]
+        - generic [ref=e75]: Font
+      - button "Mode" [ref=e76]:
+        - img [ref=e77]
+        - generic [ref=e81]: Mode
+      - button "View" [ref=e82]:
+        - img [ref=e83]
+        - generic [ref=e86]: View
+      - button "Read" [ref=e87]:
+        - img [ref=e88]
+        - generic [ref=e92]: Read
+  - generic [ref=e94]:
+    - button "Prev" [ref=e95]:
+      - img [ref=e96]
+      - text: Prev
+    - button "TOC" [ref=e98]:
+      - img [ref=e99]
+      - text: TOC
+    - button "Zoom" [ref=e100]:
+      - img [ref=e101]
+      - text: Zoom
+    - button "Media" [ref=e104]:
+      - img [ref=e105]
+      - text: Media
+    - button "Next" [ref=e110]:
+      - text: Next
+      - img [ref=e111]

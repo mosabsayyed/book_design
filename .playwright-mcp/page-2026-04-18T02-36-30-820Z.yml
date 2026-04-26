@@ -1,0 +1,10 @@
+- generic [active] [ref=e1]:
+  - heading "Diagram Samples" [level=1] [ref=e2]
+  - generic [ref=e3]:
+    - 'heading "Sample 1: SVG Recreation (Lock-In Escalation Ladder)" [level=2] [ref=e4]'
+    - paragraph [ref=e5]: Recreated in the book's navy/steel-blue Gartner style
+    - img [ref=e7]
+  - generic [ref=e8]:
+    - 'heading "Sample 2: Cropped from PPT (Five Sources of Compounding Memory)" [level=2] [ref=e9]'
+    - paragraph [ref=e10]: Cropped directly from The_Public_AI_Operating_System.pptx â†’ image14.png
+    - img [ref=e12]

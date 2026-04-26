@@ -1,0 +1,150 @@
+- generic [ref=e4]:
+  - generic [ref=e6]:
+    - button "Bookmark" [ref=e7]:
+      - img [ref=e8]
+      - text: Bookmark
+    - button "Go To" [ref=e10]:
+      - img [ref=e11]
+      - text: Go To
+    - button "Search" [ref=e13]:
+      - img [ref=e14]
+      - text: Search
+  - generic [ref=e17]:
+    - generic [ref=e18]:
+      - generic [ref=e19]:
+        - generic [ref=e21]:
+          - paragraph [ref=e22]: NATIONAL AI OPERATING SYSTEM
+          - paragraph [ref=e23]: "GUIDED ACCELERATION: FIVE PHASES TO NATIONAL CAPABILITY"
+          - generic [ref=e25]:
+            - paragraph [ref=e26]: A national AI operating system succeeds through staged, practical proof, not through one giant abstract program. Public-sector leaders need a roadmap that is credible, phased, and operationally grounded.
+            - paragraph [ref=e27]
+            - paragraph [ref=e28]: Implementation must address standards, governance, workflow, ownership, procurement, and use-case sequencing together.
+            - paragraph [ref=e29]
+            - paragraph [ref=e30]: "Phase one is mandate and design. Leadership must define the direction clearly: public-sector AI will be built on shared principles of interoperability, governance, evidence, and common context. This phase should establish the sponsoring authority, the cross-government steering group, and the architecture team. It should also identify the first target use cases and define the minimum common entities needed to support them."
+            - paragraph [ref=e31]
+            - paragraph [ref=e32]: Phase two is thin-slice proof. Governments should resist trying to launch the full architecture across all ministries at once.
+          - generic [ref=e33]:
+            - img [ref=e35]
+            - img [ref=e38]
+            - img [ref=e41]
+            - img [ref=e44]
+            - img [ref=e47]
+            - paragraph [ref=e50]: GUIDED ACCELERATION ROADMAP
+            - paragraph [ref=e51]: MANDATE
+            - generic [ref=e52]:
+              - paragraph [ref=e53]: Establish authority,
+              - paragraph [ref=e54]: define cross-
+              - paragraph [ref=e55]: government AI
+              - paragraph [ref=e56]: governance
+            - generic [ref=e57]:
+              - generic [ref=e58]:
+                - paragraph [ref=e59]: THIN-SLICE
+                - paragraph [ref=e60]: PROOF
+              - generic [ref=e61]:
+                - paragraph [ref=e62]: Deploy one cross-
+                - paragraph [ref=e63]: sector use case that
+                - paragraph [ref=e64]: proves shared
+                - paragraph [ref=e65]: context value
+            - generic [ref=e66]:
+              - generic [ref=e67]:
+                - paragraph [ref=e68]: FOUNDATION
+                - paragraph [ref=e69]: EXPANSION
+              - generic [ref=e70]:
+                - paragraph [ref=e71]: Extend reference
+                - paragraph [ref=e72]: model, formalize
+                - paragraph [ref=e73]: governance controls,
+                - paragraph [ref=e74]: build reusable services
+            - generic [ref=e75]:
+              - generic [ref=e76]:
+                - paragraph [ref=e77]: ECOSYSTEM
+                - paragraph [ref=e78]: GROWTH
+              - generic [ref=e79]:
+                - paragraph [ref=e80]: Enable ministries
+                - paragraph [ref=e81]: and partners to build
+                - paragraph [ref=e82]: on shared foundation
+            - generic [ref=e83]:
+              - generic [ref=e84]:
+                - paragraph [ref=e85]: INSTITUTION-
+                - paragraph [ref=e86]: ALIZATION
+              - generic [ref=e87]:
+                - paragraph [ref=e88]: AI OS becomes
+                - paragraph [ref=e89]: standard machinery
+                - paragraph [ref=e90]: of state
+            - generic [ref=e92]:
+              - paragraph [ref=e93]: Political mandate
+              - paragraph [ref=e94]: secured
+            - generic [ref=e96]:
+              - paragraph [ref=e97]: First cross-sector
+              - paragraph [ref=e98]: value demonstrated
+            - generic [ref=e100]:
+              - paragraph [ref=e101]: Core platform available
+              - paragraph [ref=e102]: to all ministries
+            - generic [ref=e104]:
+              - paragraph [ref=e105]: Ecosystem adoption
+              - paragraph [ref=e106]: exceeds 5 authorities
+            - generic [ref=e108]:
+              - paragraph [ref=e109]: Architecture outlasts
+              - paragraph [ref=e110]: any single program
+          - generic [ref=e112]:
+            - generic [ref=e113]:
+              - paragraph [ref=e114]: Figure
+              - paragraph [ref=e115]: "14"
+            - paragraph [ref=e116]: "Guided acceleration roadmap: five phases from mandate to institutionalization."
+          - paragraph [ref=e117]: "60"
+          - img [ref=e119]
+          - paragraph [ref=e120]: Chapter 12
+          - paragraph [ref=e121]: "Guided Acceleration: Five Phases to National Capability"
+          - img [ref=e123]
+        - generic [ref=e124]:
+          - generic:
+            - generic: ⊕ Zoom
+      - generic:
+        - paragraph: CHAPTER 12
+        - paragraph: "GUIDED ACCELERATION: FIVE PHASES"
+        - paragraph: NATIONAL AI OPERATING SYSTEM
+        - paragraph: "60"
+    - generic [ref=e125]:
+      - button "Marks" [ref=e126]:
+        - img [ref=e127]
+        - generic [ref=e130]: Marks
+      - button "Notes" [ref=e131]:
+        - img [ref=e132]
+        - generic [ref=e135]: Notes
+    - generic [ref=e136]:
+      - button "Theme" [ref=e137]:
+        - img [ref=e138]
+        - generic [ref=e144]: Theme
+      - button "Size" [ref=e145]:
+        - img [ref=e146]
+        - generic [ref=e148]: Size
+      - button "Line" [ref=e149]:
+        - img [ref=e150]
+        - generic [ref=e151]: Line
+      - button "Font" [ref=e152]:
+        - img [ref=e153]
+        - generic [ref=e155]: Font
+      - button "Mode" [ref=e156]:
+        - img [ref=e157]
+        - generic [ref=e161]: Mode
+      - button "View" [ref=e162]:
+        - img [ref=e163]
+        - generic [ref=e166]: View
+      - button "Read" [ref=e167]:
+        - img [ref=e168]
+        - generic [ref=e172]: Read
+  - generic [ref=e174]:
+    - button "Prev" [ref=e175]:
+      - img [ref=e176]
+      - text: Prev
+    - button "TOC" [ref=e178]:
+      - img [ref=e179]
+      - text: TOC
+    - button "Zoom" [ref=e180]:
+      - img [ref=e181]
+      - text: Zoom
+    - button "Media" [ref=e184]:
+      - img [ref=e185]
+      - text: Media
+    - button "Next" [ref=e190]:
+      - text: Next
+      - img [ref=e191]

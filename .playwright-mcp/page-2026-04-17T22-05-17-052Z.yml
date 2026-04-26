@@ -1,0 +1,54 @@
+- generic [ref=e4]:
+  - generic [ref=e6]:
+    - button "Bookmark" [ref=e7]:
+      - img [ref=e8]
+      - text: Bookmark
+    - button "Search" [ref=e10]:
+      - img [ref=e11]
+      - text: Search
+    - button "TOC" [ref=e14]:
+      - img [ref=e15]
+      - text: TOC
+    - button "Media" [ref=e16]:
+      - img [ref=e17]
+      - text: Media
+  - generic [ref=e23]:
+    - generic [ref=e26]:
+      - paragraph [ref=e27]: NATIONAL AI OPERATING SYSTEM
+      - paragraph [ref=e28]: THE SEMANTIC CONSTITUTION OF THE STATE
+      - paragraph [ref=e30]: "38"
+      - generic [ref=e31]:
+        - paragraph [ref=e32]: treated like a one-time standard instead of an evolving operational asset. The common reference model also has a human function.
+        - paragraph [ref=e33]
+        - paragraph [ref=e34]: It creates a shared language for collaboration. Policy teams, digital teams, data teams, regulators, delivery units, and executive offices can begin working from the same conceptual map.
+        - paragraph [ref=e35]
+        - paragraph [ref=e36]: In a fast-moving environment like Saudi Arabia, that is not a minor technical gain. It is the difference between integrating systems and integrating meaning.
+        - paragraph [ref=e37]
+        - paragraph [ref=e38]: The public sector does not need perfect semantic precision. It needs enough governed shared meaning to make cross-government intelligence real. That is what the common reference model provides. It is not a background artifact. It is the semantic constitution of the AI OS. The phrase semantic constitution is used here to describe the common reference model’s function as the authoritative meaning structure of the state. Related ideas appear in digital constitutionalism literature (Celeste, 2019) and in more recent discussion of algorithmic constitutionalism (Oxford Law Blog, 2023), but the specific application to a machine-interpretable ontology governing public-sector AI reasoning is, to the author’s knowledge, a new formulation.
+        - paragraph [ref=e39]
+        - paragraph [ref=e40]: For non-technical leaders, one simple contrast helps. Data tells you what happened in one place.
+      - generic [ref=e41]:
+        - img [ref=e42]
+        - paragraph [ref=e43]: End of Chapter Six
+      - img [ref=e45]
+    - generic:
+      - paragraph: CHAPTER 6
+      - paragraph: THE SEMANTIC CONSTITUTION OF THE STATE
+      - paragraph: NATIONAL AI OPERATING SYSTEM
+      - paragraph: "38"
+  - generic [ref=e47]:
+    - button "Prev" [ref=e48]:
+      - img [ref=e49]
+      - text: Prev
+    - button "Settings" [ref=e51]:
+      - img [ref=e52]
+      - text: Settings
+    - button "Listen" [ref=e55]:
+      - img [ref=e56]
+      - text: Listen
+    - button "Engage" [ref=e58]:
+      - img [ref=e59]
+      - text: Engage
+    - button "Next" [ref=e64]:
+      - text: Next
+      - img [ref=e65]

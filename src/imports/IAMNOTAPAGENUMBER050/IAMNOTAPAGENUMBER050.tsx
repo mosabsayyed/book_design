@@ -83,7 +83,7 @@ export default function P47Ch8P() {
     <div className="bg-[#f8f9fa] relative size-full" data-name="P47 Ch8 p3">
       <div className="relative size-full">
         <div className="absolute bg-[rgba(17,24,39,0.15)] h-px left-[40px] top-[30px] w-[340px]" data-name="Rectangle" />
-        <div className="absolute font-['Inria_Serif:Regular',sans-serif] h-[282px] leading-[0] left-[40px] not-italic text-[#111827] text-[10px] text-justify top-[261px] w-[340px] whitespace-pre-wrap">
+        <div className="absolute font-['Inria_Serif:Regular',sans-serif] h-[282px] leading-[0] left-[40px] not-italic text-[#000000] text-[10px] text-justify top-[261px] w-[340px] whitespace-pre-wrap">
           <p className="leading-[13px] mb-0">helps because it produces outputs that feel institutionally legible. A PMO officer is more likely to trust a system that cites the accepted project record, shows the dependency path, identifies the policy condition, and flags the confidence level than one that simply says “Priority should change.”</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
           <p className="leading-[13px] mb-0">This trust becomes especially important in multilingual environments, which are common across the Middle East. Intelligence services may need to work across Arabic and English, sometimes within the same workflow. Shared context reduces ambiguity because the underlying entities remain governed even when surface language varies.</p>
@@ -96,7 +96,7 @@ export default function P47Ch8P() {
         <div className="absolute h-0 left-[40px] top-[567px] w-[340px]" data-name="Footer Divider">
           <div className="absolute inset-[-1px_0_0_0]">
             <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 340 1">
-              <line id="Footer Divider" stroke="var(--stroke-0, #111827)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} x2="340" y1="0.5" y2="0.5" />
+              <line id="Footer Divider" stroke="var(--stroke-0, #000000)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} x2="340" y1="0.5" y2="0.5" />
             </svg>
           </div>
         </div>

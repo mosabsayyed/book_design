@@ -71,7 +71,7 @@ export default function P35Ch6P() {
   return (
     <div className="bg-[#f8f9fa] relative size-full" data-name="P35 Ch6 p2">
       <div className="relative size-full">
-        <p className="absolute font-['Inria_Serif:Regular',sans-serif] leading-[13px] left-[40px] not-italic text-[#27375a] text-[10px] text-justify top-[55px] w-[340px]">A “site readiness” label used by one delivery team may refer to land availability, while another uses it to mean utility connection, and a third treats it as full operational readiness. A “beneficiary” in a social context may not map neatly to a “user” in a digital-service context or a “worker” in a labor-market context. If those terms are left loose, AI will appear fluent while reasoning across unstable meaning.</p>
+        <p className="absolute font-['Inria_Serif:Regular',sans-serif] leading-[13px] left-[40px] not-italic text-[#000000] text-[10px] text-justify top-[55px] w-[340px]">A “site readiness” label used by one delivery team may refer to land availability, while another uses it to mean utility connection, and a third treats it as full operational readiness. A “beneficiary” in a social context may not map neatly to a “user” in a digital-service context or a “worker” in a labor-market context. If those terms are left loose, AI will appear fluent while reasoning across unstable meaning.</p>
         <p className="absolute font-['Public_Sans:Bold',sans-serif] font-bold h-[20px] leading-[normal] left-[40px] text-[#999] text-[6px] top-[22px] w-[102px]">NATIONAL AI OPERATING SYSTEM</p>
         <p className="-translate-x-full absolute font-['Inria_Serif:Italic',sans-serif] h-[20px] italic leading-[normal] left-[380px] text-[#999] text-[6px] text-right top-[22px] w-[124px]">THE SEMANTIC CONSTITUTION OF THE STATE</p>
         <div className="absolute bg-[rgba(17,24,39,0.15)] h-px left-[40px] top-[30px] w-[340px]" data-name="Rectangle" />
@@ -79,7 +79,7 @@ export default function P35Ch6P() {
         <div className="absolute h-0 left-[40px] top-[567px] w-[340px]" data-name="Footer Divider">
           <div className="absolute inset-[-1px_0_0_0]">
             <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 340 1">
-              <line id="Footer Divider" stroke="var(--stroke-0, #111827)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} x2="340" y1="0.5" y2="0.5" />
+              <line id="Footer Divider" stroke="var(--stroke-0, #000000)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} x2="340" y1="0.5" y2="0.5" />
             </svg>
           </div>
         </div>

@@ -6,7 +6,7 @@ export default function P12Ch2P() {
         <p className="-translate-x-full absolute font-['Inria_Serif:Italic',sans-serif] h-[20px] italic leading-[normal] left-[380px] text-[#6883ac] text-[6px] text-right top-[12.5px] w-[102px]">THE RISE OF THE INTELLIGENT SILO</p>
         <div className="absolute bg-[rgba(17,24,39,0.15)] h-px left-[40px] top-[30px] w-[340px]" data-name="Rectangle" />
         <p className="absolute font-['Public_Sans:Regular',sans-serif] font-normal leading-[normal] left-[375px] text-[#27375a] text-[8px] top-[572px] whitespace-nowrap">12</p>
-        <div className="absolute font-['Inria_Serif:Regular',sans-serif] leading-[0] left-[40px] not-italic text-[#111827] text-[10px] text-justify top-[95px] w-[340px] whitespace-pre-wrap">
+        <div className="absolute font-['Inria_Serif:Regular',sans-serif] leading-[0] left-[40px] not-italic text-[#000000] text-[10px] text-justify top-[95px] w-[340px] whitespace-pre-wrap">
           <p className="leading-[13px] mb-0">For years, public-sector transformation teams have used the word silo as a diagnosis. It appeared in strategy decks, PMO reports, capability reviews, and reform programs. Silos explained why one department did not share data with another, why one team optimized for its own KPI while weakening broader outcomes, and why citizens often experienced government as fragmented even when leaders talked about integration.</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
           <p className="leading-[13px] mb-0">Traditional silos were a serious problem, but they had one advantage: they were visible. Most people understood that a department’s report reflected that department’s own perspective. A minister knew that finance, operations, and regulation did not always see the same picture. The limits of each viewpoint were obvious, even when they were not resolved. AI changes that.</p>
@@ -20,7 +20,7 @@ export default function P12Ch2P() {
         <div className="absolute h-0 left-[40px] top-[567px] w-[340px]" data-name="Footer Divider">
           <div className="absolute inset-[-1px_0_0_0]">
             <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 340 1">
-              <line id="Footer Divider" stroke="var(--stroke-0, #111827)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} x2="340" y1="0.5" y2="0.5" />
+              <line id="Footer Divider" stroke="var(--stroke-0, #000000)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} x2="340" y1="0.5" y2="0.5" />
             </svg>
           </div>
         </div>

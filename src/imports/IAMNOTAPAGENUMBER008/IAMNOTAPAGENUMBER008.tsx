@@ -66,7 +66,7 @@ export default function P8Ch1P() {
       <div className="relative size-full">
         <div className="absolute bg-[rgba(17,24,39,0.15)] h-px left-[40px] top-[30px] w-[340px]" data-name="Rectangle" />
         <p className="absolute font-['Public_Sans:Regular',sans-serif] font-normal leading-[normal] left-[375px] text-[#27375a] text-[8px] top-[572px] whitespace-nowrap">8</p>
-        <div className="absolute font-['Inria_Serif:Regular',sans-serif] leading-[0] left-[40px] not-italic text-[#111827] text-[10px] text-justify top-[269px] w-[340px] whitespace-pre-wrap">
+        <div className="absolute font-['Inria_Serif:Regular',sans-serif] leading-[0] left-[40px] not-italic text-[#000000] text-[10px] text-justify top-[269px] w-[340px] whitespace-pre-wrap">
           <p className="leading-[13px] mb-0">That shift creates both opportunity and risk. The opportunity is clear.</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
           <p className="leading-[13px] mb-0">Governments in the Middle East are being asked to deliver more, faster, and with better coordination. In Saudi Arabia, labor-market reform, housing expansion, logistics growth, digital government integration, social-sector modernization, water resilience, and service quality all require institutions to act across interconnected realities. AI can help lower the cost of analysis, broaden access to information, improve service responsiveness, and detect risks earlier than manual systems can.</p>
@@ -76,7 +76,7 @@ export default function P8Ch1P() {
         <div className="absolute h-0 left-[40px] top-[567px] w-[340px]" data-name="Footer Divider">
           <div className="absolute inset-[-1px_0_0_0]">
             <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 340 1">
-              <line id="Footer Divider" stroke="var(--stroke-0, #111827)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} x2="340" y1="0.5" y2="0.5" />
+              <line id="Footer Divider" stroke="var(--stroke-0, #000000)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} x2="340" y1="0.5" y2="0.5" />
             </svg>
           </div>
         </div>

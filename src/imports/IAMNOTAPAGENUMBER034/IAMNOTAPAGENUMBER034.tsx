@@ -37,7 +37,7 @@ export default function P33Ch5P() {
         <p className="absolute font-['Public_Sans:Bold',sans-serif] font-bold h-[20px] leading-[normal] left-[40px] text-[#808080] text-[6px] top-[22px] w-[102px]">NATIONAL AI OPERATING SYSTEM</p>
         <p className="-translate-x-full absolute font-['Inria_Serif:Italic',sans-serif] h-[20px] italic leading-[normal] left-[380px] text-[#999] text-[6px] text-right top-[22px] w-[133px]">THE SIXTH PILLAR OF NATIONAL INDEPENDENCE</p>
         <div className="absolute bg-[rgba(17,24,39,0.15)] h-px left-[40px] top-[30px] w-[340px]" data-name="Rectangle" />
-        <p className="absolute font-['Inria_Serif:Regular',sans-serif] leading-[13px] left-[40px] not-italic text-[#27375a] text-[10px] text-justify top-[279px] w-[340px]">Sovereignty, in other words, is not only about what a government owns. It is about what a government can understand, govern, and sustain without permission from others.</p>
+        <p className="absolute font-['Inria_Serif:Regular',sans-serif] leading-[13px] left-[40px] not-italic text-[#000000] text-[10px] text-justify top-[279px] w-[340px]">Sovereignty, in other words, is not only about what a government owns. It is about what a government can understand, govern, and sustain without permission from others.</p>
         {/* End of Chapter Five */}
         <div className="absolute left-[40px] top-[330px] w-[340px] flex flex-col items-center gap-[5px]">
           <svg width="50" height="1" viewBox="0 0 50 1"><line x1="0" y1="0.5" x2="50" y2="0.5" stroke="#d4af37" strokeOpacity="0.6" /></svg>
@@ -49,7 +49,7 @@ export default function P33Ch5P() {
         <div className="absolute h-0 left-[40px] top-[567px] w-[340px]" data-name="Footer Divider">
           <div className="absolute inset-[-1px_0_0_0]">
             <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 340 1">
-              <line id="Footer Divider" stroke="var(--stroke-0, #111827)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} x2="340" y1="0.5" y2="0.5" />
+              <line id="Footer Divider" stroke="var(--stroke-0, #000000)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} x2="340" y1="0.5" y2="0.5" />
             </svg>
           </div>
         </div>

@@ -19,7 +19,7 @@ export default function IAMNOTAPAGENUMBER104() {
         <p className="-translate-x-full absolute font-['Inria_Serif:Bold_Italic',sans-serif] h-[12px] italic leading-[normal] left-[380px] text-[#808080] text-[6px] text-right top-[21px] w-[121px]">SELECTED SOURCE NOTES</p>
         <div className="absolute bg-[rgba(17,24,39,0.15)] h-px left-[40px] top-[30px] w-[340px]" data-name="Rectangle" />
         <p className="absolute font-['Public_Sans:Regular',sans-serif] font-normal leading-[normal] left-[375px] text-[#27375a] text-[8px] top-[572px] whitespace-nowrap">91</p>
-        <div className="absolute font-['Inria_Serif:Regular',sans-serif] h-[500px] leading-[0] left-[40px] not-italic text-[#111827] text-[10px] text-justify top-[65px] w-[340px] whitespace-pre-wrap">
+        <div className="absolute font-['Inria_Serif:Regular',sans-serif] h-[500px] leading-[0] left-[40px] not-italic text-[#000000] text-[10px] text-justify top-[65px] w-[340px] whitespace-pre-wrap">
           <p className="leading-[13px] mb-0 italic text-[#808080]">The following sources informed the research, evidence base, and framing of arguments presented throughout this handbook. They are listed in the order in which their contributions are most relevant to the text.</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
           <p className="leading-[13px] mb-0">{` Gartner (2024). Forecast that at least 30 percent of generative AI projects would be abandoned after proof of concept by end-2025. `}</p>
@@ -43,7 +43,7 @@ export default function IAMNOTAPAGENUMBER104() {
         <div className="absolute h-0 left-[40px] top-[567px] w-[340px]" data-name="Footer Divider">
           <div className="absolute inset-[-1px_0_0_0]">
             <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 340 1">
-              <line id="Footer Divider" stroke="var(--stroke-0, #111827)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} x2="340" y1="0.5" y2="0.5" />
+              <line id="Footer Divider" stroke="var(--stroke-0, #000000)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} x2="340" y1="0.5" y2="0.5" />
             </svg>
           </div>
         </div>

@@ -21,13 +21,13 @@ export default function P4Preface() {
         <p className="absolute font-['Public_Sans:Bold',sans-serif] font-bold h-[14px] leading-[normal] left-[40px] text-[#27375a] text-[6px] top-[18px] tracking-[1px] w-[129px]">NATIONAL AI OPERATING SYSTEM</p>
         <p className="absolute font-['Inria_Serif:Italic',sans-serif] h-[14px] italic leading-[normal] left-[351px] text-[#27375a] text-[8px] top-[18px] w-[28px]">Preface</p>
         <div className="absolute bg-[#27375a] h-[0.5px] left-[40px] opacity-15 top-[30px] w-[340px]" data-name="Rectangle" />
-        <div className="absolute font-['Inria_Serif:Regular',sans-serif] h-[500px] leading-[0] left-[40px] not-italic text-[#111827] text-[0px] text-justify top-[55px] w-[340px]">
+        <div className="absolute font-['Inria_Serif:Regular',sans-serif] h-[500px] leading-[0] left-[40px] not-italic text-[#000000] text-[0px] text-justify top-[55px] w-[340px]">
           <div className="w-fit">
             <p className="font-['Inria_Serif:Bold',sans-serif] text-[13px] leading-[16px] mb-0 not-italic whitespace-nowrap">How To Read This Book</p>
             <div className="h-px bg-[#d4af37] mt-[2px]" />
           </div>
           <p className="leading-[13px] mb-0 text-[10px] whitespace-pre-wrap">&nbsp;</p>
-          <p className="leading-[13px] mb-0 text-[10px] whitespace-pre-wrap">{`The book is divided into five parts. `}</p>
+          <p className="leading-[13px] mb-0 text-[10px] whitespace-pre-wrap">The book is divided into five parts:</p>
           <ul className="list-disc mb-0">
             <li className="mb-[4px] ms-[calc(var(--list-marker-font-size,0)*1.5*1)]">
               <span className="leading-[13px] text-[10px]">Part 1 explains why the current pattern of AI adoption, fast, fragmented, and ministry by ministry, can create a form of progress that looks impressive while weakening coordination.</span>
@@ -50,19 +50,19 @@ export default function P4Preface() {
         <div className="absolute h-0 left-[40px] top-[567px] w-[340px]" data-name="Footer Divider">
           <div className="absolute inset-[-0.5px_0]">
             <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 340 1">
-              <path d="M0 0.5H340" id="Footer Divider" stroke="var(--stroke-0, #111827)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} />
+              <path d="M0 0.5H340" id="Footer Divider" stroke="var(--stroke-0, #000000)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} />
             </svg>
           </div>
         </div>
         <div className="absolute h-0 left-[40px] top-[567px] w-[340px]" data-name="Footer Divider">
           <div className="absolute inset-[-0.5px_0]">
             <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 340 1">
-              <path d="M0 0.5H340" id="Footer Divider" stroke="var(--stroke-0, #111827)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} />
+              <path d="M0 0.5H340" id="Footer Divider" stroke="var(--stroke-0, #000000)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} />
             </svg>
           </div>
         </div>
         <Figure01Caption />
-        <div className="absolute font-['Inria_Serif:Regular',sans-serif] left-[40px] not-italic text-[#111827] text-[10px] text-justify top-[492px] w-[340px]">
+        <div className="absolute font-['Inria_Serif:Regular',sans-serif] left-[40px] not-italic text-[#000000] text-[10px] text-justify top-[492px] w-[340px]">
           <p className="leading-[13px]">The goal of this handbook is to help leaders see AI not as a loose collection of tools or a universal platform, but as an operating model challenge. Governments that move early and build well can strengthen coordination, preserve institutional memory, and create lasting national capability.</p>
         </div>
       </div>

@@ -11,7 +11,7 @@ export default function IAMNOTAPAGENUMBER047() {
         </div>
       </div>
 
-      <div className="absolute left-[40px] top-[92px] h-[470px] w-[340px] pr-2 text-[10px] leading-[13px] text-[#111827] text-justify" style={{ fontFamily: "Inria Serif" }}>
+      <div className="absolute left-[40px] top-[92px] h-[470px] w-[340px] pr-2 text-[10px] leading-[13px] text-[#000000] text-justify" style={{ fontFamily: "Inria Serif" }}>
         <p className="mb-3">
           Before examining the specific intelligence services and institutional disciplines required to govern
           this architecture, we must understand how these conceptual layers interact dynamically. Let us walk

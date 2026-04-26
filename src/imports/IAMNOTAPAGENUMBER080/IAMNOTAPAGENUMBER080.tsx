@@ -26,7 +26,7 @@ export default function IAMNOTAPAGENUMBER080() {
           {/* Blockquote */}
           <blockquote className="border-l-[3px] border-[#27375a] bg-[rgba(39,55,90,0.04)] px-[12px] py-[10px]">
             <p
-              className="text-[9px] leading-[13px] text-[#111827] italic mb-[8px]"
+              className="text-[9px] leading-[13px] text-[#000000] italic mb-[8px]"
               style={{ fontFamily: "Inria Serif" }}
             >
               &ldquo;The Vendor acknowledges that the procured system will operate as a node within the
@@ -35,7 +35,7 @@ export default function IAMNOTAPAGENUMBER080() {
               interoperable with the State&apos;s Common Reference Model.
             </p>
             <p
-              className="text-[9px] leading-[13px] text-[#111827] italic mb-[8px]"
+              className="text-[9px] leading-[13px] text-[#000000] italic mb-[8px]"
               style={{ fontFamily: "Inria Serif" }}
             >
               The system must expose secure, standardised APIs to the national Integration Layer, allowing
@@ -43,7 +43,7 @@ export default function IAMNOTAPAGENUMBER080() {
               without compromising underlying departmental data sovereignty.
             </p>
             <p
-              className="text-[9px] leading-[13px] text-[#111827] italic mb-0"
+              className="text-[9px] leading-[13px] text-[#000000] italic mb-0"
               style={{ fontFamily: "Inria Serif" }}
             >
               Systems that operate as closed &lsquo;black boxes&rsquo;, fail to provide strict Knowledge

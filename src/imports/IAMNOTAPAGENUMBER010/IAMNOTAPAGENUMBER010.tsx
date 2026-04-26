@@ -4,7 +4,7 @@ export default function P9Ch1P() {
       <div className="relative size-full">
         <div className="absolute bg-[rgba(17,24,39,0.15)] h-px left-[40px] top-[30px] w-[340px]" data-name="Rectangle" />
         <p className="absolute font-['Public_Sans:Regular',sans-serif] font-normal leading-[normal] left-[375px] text-[#27375a] text-[8px] top-[572px] whitespace-nowrap">9</p>
-        <div className="absolute font-['Inria_Serif:Regular',sans-serif] leading-[0] left-[40px] not-italic text-[#111827] text-[10px] text-justify top-[55px] w-[340px] whitespace-pre-wrap">
+        <div className="absolute font-['Inria_Serif:Regular',sans-serif] leading-[0] left-[40px] not-italic text-[#000000] text-[10px] text-justify top-[55px] w-[340px] whitespace-pre-wrap">
           <p className="leading-[13px] mb-0">The Ministry of Transport and Logistic Services uses AI to optimize access and traffic flows. The Ministry of Health uses AI to estimate clinic demand and staffing pressure.</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
           <p className="leading-[13px] mb-0">Each model may work well inside its own domain. Each system may have data. Each may even be auditable within its own boundary.</p>
@@ -13,7 +13,7 @@ export default function P9Ch1P() {
           <p className="leading-[13px] mb-0">&nbsp;</p>
           <p className="leading-[13px] mb-0">That is what makes this moment different from earlier phases of digital government. In the past, fragmentation usually showed up as missing integration or inconsistent reporting. Now it can show up as sophisticated intelligence. The more polished the output becomes, the easier it is to mistake local optimization for national coherence. Public-sector leaders therefore need to shift the core question.</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
-          <p className="leading-[13px] mb-0">The question is no longer, “Where can we use AI?” It is now, “What kind of operating environment must exist so AI behaves coherently across government?”</p>
+          <p className="leading-[13px] mb-0">{`The core question is no longer, "Where can we use AI?" It is now, "What kind of operating environment must exist so AI behaves coherently across government?"`}</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
           <p className="font-['Inria_Serif:Bold',sans-serif] leading-[13px] mb-0">That is a very different question.</p>
           <p className="leading-[13px] mb-0">&nbsp;</p>
@@ -25,7 +25,7 @@ export default function P9Ch1P() {
         <div className="absolute h-0 left-[40px] top-[567px] w-[340px]" data-name="Footer Divider">
           <div className="absolute inset-[-1px_0_0_0]">
             <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 340 1">
-              <line id="Footer Divider" stroke="var(--stroke-0, #111827)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} x2="340" y1="0.5" y2="0.5" />
+              <line id="Footer Divider" stroke="var(--stroke-0, #000000)" strokeOpacity="0.15" style={{ stroke: "color(display-p3 0.0670 0.0940 0.1530)", strokeOpacity: "0.15" }} x2="340" y1="0.5" y2="0.5" />
             </svg>
           </div>
         </div>

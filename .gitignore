@@ -1,0 +1,64 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+
+# Production
+dist/
+build/
+
+# Misc
+.DS_Store
+*.pem
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE
+.vscode/
+.idea/
+
+# Project Specific
+# Exclude verification screenshots and temporary images
+verify-*.png
+ch*-verify.png
+manuscript-*-verify.png
+p*-check.png
+p*-final.png
+p*-fixed.png
+p*-before-fix.png
+p*-after-fix.png
+be-*.png
+diagram-samples-preview.png
+svg-batch1-preview.png
+original-cover.png
+cover_clean.png
+pptimages/
+pptx-diagrams/
+extracted_book_text.txt
+manuscript.txt
+part*_*.txt
+.playwright-mcp/
+scan_layout.js
+fast_scan.js
+static_scan.js
+p*-fig*.png
+p*-try*.png
+p*-v*.png
+p*-with-fig*.png
+
+# Ignore vite artifacts
+.vite/

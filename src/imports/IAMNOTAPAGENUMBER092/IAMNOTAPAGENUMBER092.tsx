@@ -11,7 +11,7 @@ export default function IAMNOTAPAGENUMBER092() {
         </div>
       </div>
 
-      <div className="absolute left-[40px] top-[92px] h-[470px] w-[340px] pr-2 text-[10px] leading-[13px] text-[#111827] text-justify" style={{ fontFamily: "Inria Serif" }}>
+      <div className="absolute left-[40px] top-[92px] h-[470px] w-[340px] pr-2 text-[10px] leading-[13px] text-[#000000] text-justify" style={{ fontFamily: "Inria Serif" }}>
         <p className="mb-3">
           Understanding the necessity of a National AI OS is insufficient. Leaders must lock this strategy
           into institutional contracts immediately. Change must begin inside the RFP process. If it is not in
